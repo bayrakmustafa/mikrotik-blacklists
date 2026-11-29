@@ -44,7 +44,6 @@
 127.0.0.1 9790515.fls.doubleclick.net
 127.0.0.1 aksigorta.api.useinsider.com
 127.0.0.1 ams.creativecdn.com
-127.0.0.1 api.btloader.com
 127.0.0.1 api.luckyorange.com
 127.0.0.1 api.mouseflow.com
 127.0.0.1 arabam.api.useinsider.com

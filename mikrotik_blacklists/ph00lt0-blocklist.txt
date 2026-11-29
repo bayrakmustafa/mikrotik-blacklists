@@ -50,7 +50,6 @@
 0.0.0.0 011x.casino
 0.0.0.0 0121.casino
 0.0.0.0 0123.casino
-0.0.0.0 012349410.cfd
 0.0.0.0 0123tt.ru
 0.0.0.0 0128.casino
 0.0.0.0 0129g98349129.rest
@@ -159,6 +158,7 @@
 0.0.0.0 0493.casino
 0.0.0.0 0494.casino
 0.0.0.0 0495.casino
+0.0.0.0 049lfm2s8rezerwacja.top
 0.0.0.0 04g.casino
 0.0.0.0 05-01.casino
 0.0.0.0 05-02.casino
@@ -229,6 +229,7 @@
 0.0.0.0 0910.casino
 0.0.0.0 091a.casino
 0.0.0.0 091n.casino
+0.0.0.0 0921.casino
 0.0.0.0 0938.casino
 0.0.0.0 0950.casino
 0.0.0.0 0959.casino
@@ -331,7 +332,6 @@
 0.0.0.0 108h.casino
 0.0.0.0 108w.casino
 0.0.0.0 1096.casino
-0.0.0.0 109644coinbase.com
 0.0.0.0 1097.casino
 0.0.0.0 1098.casino
 0.0.0.0 10bet-casino.org
@@ -394,7 +394,6 @@
 0.0.0.0 116o.casino
 0.0.0.0 117.casino
 0.0.0.0 117d.casino
-0.0.0.0 118462.xyz
 0.0.0.0 1185.casino
 0.0.0.0 11880.com
 0.0.0.0 118n.casino
@@ -473,6 +472,7 @@
 0.0.0.0 127m.casino
 0.0.0.0 1284.casino
 0.0.0.0 1287.casino
+0.0.0.0 128ddd4.pro
 0.0.0.0 128l.casino
 0.0.0.0 128r.casino
 0.0.0.0 129.casino
@@ -483,6 +483,7 @@
 0.0.0.0 12casino.cfd
 0.0.0.0 12e0.casino
 0.0.0.0 12flirt.com
+0.0.0.0 12ft.site
 0.0.0.0 12gobiking.nl
 0.0.0.0 12h.casino
 0.0.0.0 12hp.ch
@@ -637,8 +638,6 @@
 0.0.0.0 16436.casino
 0.0.0.0 1652.casino
 0.0.0.0 1655.casino
-0.0.0.0 16653311.com
-0.0.0.0 16654422.com
 0.0.0.0 1673.casino
 0.0.0.0 1674.casino
 0.0.0.0 1678.casino
@@ -760,7 +759,6 @@
 0.0.0.0 1918.casino
 0.0.0.0 1939.casino
 0.0.0.0 19504jjb.com
-0.0.0.0 196o2o.info
 0.0.0.0 1972.casino
 0.0.0.0 1976casino.team
 0.0.0.0 198-macros.com
@@ -768,6 +766,7 @@
 0.0.0.0 1982.casino
 0.0.0.0 198348.gl
 0.0.0.0 1985.casino
+0.0.0.0 198macros.org
 0.0.0.0 199.casino
 0.0.0.0 1990.casino
 0.0.0.0 1995.casino
@@ -782,6 +781,7 @@
 0.0.0.0 1a900239-fa24-48b2-a8c9-2816d477ef40.edge.permutive.app
 0.0.0.0 1aautoimages.com
 0.0.0.0 1and1-data.host
+0.0.0.0 1and1.info
 0.0.0.0 1bahis.app
 0.0.0.0 1bahis.bet
 0.0.0.0 1bahis1.com
@@ -820,6 +820,7 @@
 0.0.0.0 1pishbini.com
 0.0.0.0 1plusx.com
 0.0.0.0 1profitdeal.com
+0.0.0.0 1protestorecife.com
 0.0.0.0 1qr.no
 0.0.0.0 1qu.casino
 0.0.0.0 1red-casino.me.uk
@@ -1012,6 +1013,7 @@
 0.0.0.0 1xjet.casino
 0.0.0.0 1xjet.pro
 0.0.0.0 1xlite-12947.pro
+0.0.0.0 1xlite-2781.pro
 0.0.0.0 1xlite-41992.com
 0.0.0.0 1xlite-73828.pro
 0.0.0.0 1xlite-78173.com
@@ -1170,6 +1172,7 @@
 0.0.0.0 21stcenturytoys.com
 0.0.0.0 21t.casino
 0.0.0.0 21u8.casino
+0.0.0.0 21wd8.com
 0.0.0.0 21xx.casino
 0.0.0.0 22.at.atwola.com
 0.0.0.0 220.casino
@@ -1291,6 +1294,7 @@
 0.0.0.0 23rdbromleyscouts.org
 0.0.0.0 23zerkalo.casino
 0.0.0.0 24-casinos.se
+0.0.0.0 24-hourservice.com
 0.0.0.0 24.co.za
 0.0.0.0 24.com
 0.0.0.0 240.casino
@@ -1380,9 +1384,7 @@
 0.0.0.0 262m.casino
 0.0.0.0 263.casino
 0.0.0.0 2635.casino
-0.0.0.0 26372987.app
 0.0.0.0 265.com
-0.0.0.0 268365x.com
 0.0.0.0 2684.casino
 0.0.0.0 2698.casino
 0.0.0.0 26bonus.casino
@@ -1436,7 +1438,6 @@
 0.0.0.0 28345.ase.aidcgroup.net
 0.0.0.0 28349.casino
 0.0.0.0 2836329394730822598.click
-0.0.0.0 2856164.cc
 0.0.0.0 287z.casino
 0.0.0.0 2881.casino
 0.0.0.0 28acglz.com
@@ -1493,7 +1494,6 @@
 0.0.0.0 2h.ae
 0.0.0.0 2hgu1.com
 0.0.0.0 2hmes.com
-0.0.0.0 2hnsfm.info
 0.0.0.0 2homebrews.com
 0.0.0.0 2img.net
 0.0.0.0 2ip.ua
@@ -1511,6 +1511,7 @@
 0.0.0.0 2pf.casino
 0.0.0.0 2po.info
 0.0.0.0 2pq.casino
+0.0.0.0 2protestodesalvador.com
 0.0.0.0 2spin.casino
 0.0.0.0 2su.cc
 0.0.0.0 2trk.info
@@ -1836,12 +1837,13 @@
 0.0.0.0 365bet511.com
 0.0.0.0 365bet6.com
 0.0.0.0 365bet866.com
-0.0.0.0 365bet944.com
 0.0.0.0 365bibi.com
 0.0.0.0 365dagensuccesvol.nl
 0.0.0.0 365f.casino
 0.0.0.0 365ittictic.com
 0.0.0.0 365k614.com
+0.0.0.0 365kor.site
+0.0.0.0 365kora.online
 0.0.0.0 365safeoffice.com
 0.0.0.0 365securitydevices.com
 0.0.0.0 366.fr
@@ -1887,6 +1889,7 @@
 0.0.0.0 3803.casino
 0.0.0.0 381m.casino
 0.0.0.0 3820.casino
+0.0.0.0 3825.rest
 0.0.0.0 3830scores.com
 0.0.0.0 3834.casino
 0.0.0.0 3839168.com
@@ -1980,12 +1983,20 @@
 0.0.0.0 3ke.casino
 0.0.0.0 3kv.casino
 0.0.0.0 3la.casino
+0.0.0.0 3lanemarketing.com
 0.0.0.0 3lc.casino
+0.0.0.0 3leap.com
 0.0.0.0 3lib.net
+0.0.0.0 3marketeers.com
+0.0.0.0 3mc.agency
+0.0.0.0 3mnhfoqm.ru
+0.0.0.0 3planeten.de
 0.0.0.0 3playmedia.com
 0.0.0.0 3plearning.net
 0.0.0.0 3pointdata.com
+0.0.0.0 3points-ad.com
 0.0.0.0 3pqow.lat
+0.0.0.0 3pxx.com
 0.0.0.0 3q.video
 0.0.0.0 3qd.casino
 0.0.0.0 3qmh.com
@@ -1994,6 +2005,7 @@
 0.0.0.0 3rder.com
 0.0.0.0 3reyes-casino.top
 0.0.0.0 3reyes.casino
+0.0.0.0 3rsppty.cn
 0.0.0.0 3si.com
 0.0.0.0 3si.com.sg
 0.0.0.0 3si.es
@@ -2001,6 +2013,8 @@
 0.0.0.0 3sitracking.com
 0.0.0.0 3snet.co
 0.0.0.0 3sw.casino
+0.0.0.0 3wavesagency.com
+0.0.0.0 3wavesmedia.com
 0.0.0.0 3way.pl
 0.0.0.0 3xc.casino
 0.0.0.0 3xpl.stream
@@ -2034,6 +2048,8 @@
 0.0.0.0 404y.casino
 0.0.0.0 4050q.casino
 0.0.0.0 4055q.casino
+0.0.0.0 405ads.com
+0.0.0.0 405kk.com
 0.0.0.0 405m.casino
 0.0.0.0 405s.casino
 0.0.0.0 4060ti.casino
@@ -2067,6 +2083,7 @@
 0.0.0.0 4159.casino
 0.0.0.0 415z.casino
 0.0.0.0 4162.casino
+0.0.0.0 416trk.com
 0.0.0.0 4183.casino
 0.0.0.0 4186.casino
 0.0.0.0 41i4.casino
@@ -2138,7 +2155,6 @@
 0.0.0.0 4527.casino
 0.0.0.0 4529.casino
 0.0.0.0 4533.casino
-0.0.0.0 45367294.cfd
 0.0.0.0 4553.casino
 0.0.0.0 4555.casino
 0.0.0.0 4559.casino
@@ -2186,6 +2202,7 @@
 0.0.0.0 472v.casino
 0.0.0.0 473.casino
 0.0.0.0 474.casino
+0.0.0.0 4769375930296.cfd
 0.0.0.0 4774.casino
 0.0.0.0 4775.casino
 0.0.0.0 477w.casino
@@ -2256,6 +2273,7 @@
 0.0.0.0 4ji.casino
 0.0.0.0 4kfinder.com
 0.0.0.0 4kvideodownloader.ru
+0.0.0.0 4kwallpapers.top
 0.0.0.0 4lima.at
 0.0.0.0 4mn.casino
 0.0.0.0 4mv.casino
@@ -2453,6 +2471,7 @@
 0.0.0.0 563.casino
 0.0.0.0 5630.casino
 0.0.0.0 5631.casino
+0.0.0.0 56399459303.cfd
 0.0.0.0 5663.casino
 0.0.0.0 566m.casino
 0.0.0.0 566n.casino
@@ -2527,10 +2546,12 @@
 0.0.0.0 5j3l.casino
 0.0.0.0 5jo.casino
 0.0.0.0 5ka.casino
+0.0.0.0 5ma4v.com
 0.0.0.0 5mcl.fr
 0.0.0.0 5milesapp.com
 0.0.0.0 5min.com
 0.0.0.0 5mp.eu
+0.0.0.0 5myerhizmetleri.com
 0.0.0.0 5normcasino-ax.win
 0.0.0.0 5normcasino-fx.win
 0.0.0.0 5rw.casino
@@ -2598,6 +2619,9 @@
 0.0.0.0 6204.casino
 0.0.0.0 6210.casino
 0.0.0.0 6211.casino
+0.0.0.0 621dzg-kaiyun.cyou
+0.0.0.0 621ebr-kaiyun.cyou
+0.0.0.0 621trl-kaiyun.cyou
 0.0.0.0 6220.casino
 0.0.0.0 6221.casino
 0.0.0.0 6222.casino
@@ -2630,6 +2654,7 @@
 0.0.0.0 633x.casino
 0.0.0.0 6340.casino
 0.0.0.0 6350.casino
+0.0.0.0 6352738.com
 0.0.0.0 6355.casino
 0.0.0.0 6358.casino
 0.0.0.0 637c776880248f000163c8de.click
@@ -2640,6 +2665,7 @@
 0.0.0.0 63k.casino
 0.0.0.0 63n.casino
 0.0.0.0 63t.casino
+0.0.0.0 63tk8.com
 0.0.0.0 6401.casino
 0.0.0.0 6412.casino
 0.0.0.0 6459.casino
@@ -2657,7 +2683,6 @@
 0.0.0.0 651c4138-94f4e-90784-9167-81s7528d91b4-67lc6hj.com
 0.0.0.0 6522.casino
 0.0.0.0 6523.casino
-0.0.0.0 65248.xyz
 0.0.0.0 6525.casino
 0.0.0.0 6531.casino
 0.0.0.0 653beezyspin.com
@@ -2677,6 +2702,7 @@
 0.0.0.0 6620.casino
 0.0.0.0 6640s.casino
 0.0.0.0 66466.casino
+0.0.0.0 66506.cc
 0.0.0.0 6651.casino
 0.0.0.0 665w.casino
 0.0.0.0 665x.casino
@@ -2688,7 +2714,6 @@
 0.0.0.0 666s.casino
 0.0.0.0 666x.casino
 0.0.0.0 666y.casino
-0.0.0.0 6686-vn.net
 0.0.0.0 66f.casino
 0.0.0.0 66ghz.com
 0.0.0.0 66lottery.vip
@@ -2737,6 +2762,7 @@
 0.0.0.0 6cjiuc.info
 0.0.0.0 6ck3.casino
 0.0.0.0 6cudc5cqa2bjpwdhcwm2lj6dbqejjjqzeo6ipwvmbazr6cgu7vfk3dad.onion
+0.0.0.0 6czpv1rp4f3503z7jbv.online
 0.0.0.0 6dad.com
 0.0.0.0 6df.casino
 0.0.0.0 6doekh.info
@@ -2866,7 +2892,6 @@
 0.0.0.0 7223.casino
 0.0.0.0 7227.casino
 0.0.0.0 722x.casino
-0.0.0.0 723467278234573.sbs
 0.0.0.0 7243.casino
 0.0.0.0 7244.casino
 0.0.0.0 7247.casino
@@ -2890,14 +2915,7 @@
 0.0.0.0 7289.casino
 0.0.0.0 7298.casino
 0.0.0.0 72a.casino
-0.0.0.0 72oesp.bond
 0.0.0.0 72x.casino
-0.0.0.0 72xdvk.bond
-0.0.0.0 72xlxj.bond
-0.0.0.0 73143.xyz
-0.0.0.0 73150.xyz
-0.0.0.0 73151.xyz
-0.0.0.0 73153.xyz
 0.0.0.0 7316.casino
 0.0.0.0 7318.casino
 0.0.0.0 732.casino
@@ -2935,14 +2953,12 @@
 0.0.0.0 7412.casino
 0.0.0.0 7428.casino
 0.0.0.0 7449.casino
-0.0.0.0 7455436741.cfd
 0.0.0.0 745i.casino
 0.0.0.0 745j.casino
 0.0.0.0 745k.casino
 0.0.0.0 7462.casino
 0.0.0.0 7470.casino
 0.0.0.0 747livecasinos.net
-0.0.0.0 748248379.sbs
 0.0.0.0 7484.casino
 0.0.0.0 7485.casino
 0.0.0.0 7501.casino
@@ -2958,6 +2974,7 @@
 0.0.0.0 7563.casino
 0.0.0.0 757185151.click
 0.0.0.0 7578.casino
+0.0.0.0 7589022.lat
 0.0.0.0 7593.casino
 0.0.0.0 75995.click
 0.0.0.0 75b.casino
@@ -3055,7 +3072,6 @@
 0.0.0.0 7823.casino
 0.0.0.0 7829.casino
 0.0.0.0 783.casino
-0.0.0.0 78439.sbs
 0.0.0.0 7852.casino
 0.0.0.0 785s.casino
 0.0.0.0 7862.casino
@@ -3139,6 +3155,7 @@
 0.0.0.0 7nb.casino
 0.0.0.0 7no9.net
 0.0.0.0 7pass.de
+0.0.0.0 7poly.icu
 0.0.0.0 7px.casino
 0.0.0.0 7qk.casino
 0.0.0.0 7ru.casino
@@ -3162,6 +3179,7 @@
 0.0.0.0 7z7z.casino
 0.0.0.0 7zzz.casino
 0.0.0.0 8-casino.de
+0.0.0.0 8-digital.net
 0.0.0.0 800876.xyz
 0.0.0.0 8009.casino
 0.0.0.0 800fs.casino
@@ -3221,6 +3239,7 @@
 0.0.0.0 8185.casino
 0.0.0.0 8186.casino
 0.0.0.0 8195.casino
+0.0.0.0 81by.top
 0.0.0.0 81c.cn
 0.0.0.0 81d.casino
 0.0.0.0 81f.casino
@@ -3253,6 +3272,7 @@
 0.0.0.0 83670536365.com
 0.0.0.0 836px.casino
 0.0.0.0 8373.casino
+0.0.0.0 83rq5.com
 0.0.0.0 8418.casino
 0.0.0.0 841v.casino
 0.0.0.0 8420.casino
@@ -3283,10 +3303,10 @@
 0.0.0.0 8533.casino
 0.0.0.0 8535.casino
 0.0.0.0 8536.casino
-0.0.0.0 854938-icloud.com
 0.0.0.0 854beezyspin.com
 0.0.0.0 8572.casino
 0.0.0.0 857235.sbs
+0.0.0.0 8574839.com
 0.0.0.0 8587.casino
 0.0.0.0 8588912591.click
 0.0.0.0 859377.com
@@ -3362,6 +3382,7 @@
 0.0.0.0 888slots.de
 0.0.0.0 888sport.se
 0.0.0.0 888starz-casino.io
+0.0.0.0 888starz-casino5.top
 0.0.0.0 888starz-egypt-casino.com
 0.0.0.0 888starz-slots4.top
 0.0.0.0 888starzcasinos.com
@@ -3419,6 +3440,7 @@
 0.0.0.0 8fg.casino
 0.0.0.0 8fw.casino
 0.0.0.0 8h01.com
+0.0.0.0 8itk5k-3n302ot5eo.store
 0.0.0.0 8jy.casino
 0.0.0.0 8kflikz.com
 0.0.0.0 8ktd.nl
@@ -3442,6 +3464,7 @@
 0.0.0.0 8xo.casino
 0.0.0.0 8xy.casino
 0.0.0.0 8zr.casino
+0.0.0.0 9-9-11.com
 0.0.0.0 900599.cc
 0.0.0.0 900c.casino
 0.0.0.0 900fs.casino
@@ -3701,14 +3724,21 @@
 0.0.0.0 9yx.casino
 0.0.0.0 9znn.net
 0.0.0.0 a-1appliancerepairservice.com
+0.0.0.0 a-apple4.xyz
+0.0.0.0 a-apple5.xyz
+0.0.0.0 a-apple6.xyz
+0.0.0.0 a-apple7.xyz
+0.0.0.0 a-apple9.xyz
 0.0.0.0 a-artisan.ru
 0.0.0.0 a-beautifulwoman.net
+0.0.0.0 a-dog.top
 0.0.0.0 a-hentai.tv
 0.0.0.0 a-iec.ru
 0.0.0.0 a-kmtkmg.net
 0.0.0.0 a-lehdet.fi
 0.0.0.0 a-mimarte.com
 0.0.0.0 a-mpd.com
+0.0.0.0 a-track-au.com
 0.0.0.0 a.80982.org
 0.0.0.0 a.agoradesk.com
 0.0.0.0 a.aomeisoftware.com
@@ -3782,6 +3812,7 @@
 0.0.0.0 aa-solutions.de
 0.0.0.0 aa.google.com
 0.0.0.0 aa.jiankang.com
+0.0.0.0 aa222.shop
 0.0.0.0 aa2xx.xyz
 0.0.0.0 aa86a52a98162b7d.com
 0.0.0.0 aaa.artefact.com
@@ -3789,7 +3820,6 @@
 0.0.0.0 aaasouth.com
 0.0.0.0 aaaviplimos.com
 0.0.0.0 aaawebstore.com
-0.0.0.0 aabbos.shop
 0.0.0.0 aabdmn.com
 0.0.0.0 aabenrapharma.de
 0.0.0.0 aachem-za.co
@@ -3828,6 +3858,7 @@
 0.0.0.0 aax.media
 0.0.0.0 aaxdetect.com
 0.0.0.0 ab-api.tracxn.com
+0.0.0.0 ab124.live
 0.0.0.0 ab45.mktossl.com
 0.0.0.0 abacast.com
 0.0.0.0 abacuscloud.uk
@@ -3845,6 +3876,7 @@
 0.0.0.0 abc.esprit.es
 0.0.0.0 abc.esprit.nl
 0.0.0.0 abc.espritshop.it
+0.0.0.0 abc2222.net
 0.0.0.0 abcdngo.org
 0.0.0.0 abcgil.com
 0.0.0.0 abcmedia.no
@@ -3917,6 +3949,7 @@
 0.0.0.0 ac90bet.net
 0.0.0.0 ac90bet.org
 0.0.0.0 academiadedaytrading.com
+0.0.0.0 academiadoviolao.com
 0.0.0.0 academiecmm.com
 0.0.0.0 acadiamechanical.ca
 0.0.0.0 acadv.net
@@ -3956,7 +3989,6 @@
 0.0.0.0 accorhotels.com
 0.0.0.0 accorhotels.ws
 0.0.0.0 account-issues.net
-0.0.0.0 account-sync-data.com
 0.0.0.0 account.admiralx-pnv.top
 0.0.0.0 account.squadata.net
 0.0.0.0 accountable2you.com
@@ -4225,11 +4257,13 @@
 0.0.0.0 addliqs.com
 0.0.0.0 addliqw.com
 0.0.0.0 addliqz.com
-0.0.0.0 addlla.com
+0.0.0.0 addliwf.com
+0.0.0.0 addliwg.com
+0.0.0.0 addliwr.com
+0.0.0.0 addliws.com
 0.0.0.0 addllr.com
 0.0.0.0 addmilk.nl
 0.0.0.0 addmypasskey.com
-0.0.0.0 addobe.biz
 0.0.0.0 addons.business
 0.0.0.0 addonslab.com
 0.0.0.0 addqo.com
@@ -4463,7 +4497,6 @@
 0.0.0.0 adobetm.com
 0.0.0.0 adocean-global.com
 0.0.0.0 adoducvew.com
-0.0.0.0 adomd.net
 0.0.0.0 adomv.com
 0.0.0.0 adopdf.shop
 0.0.0.0 adopenstatic.com
@@ -4493,7 +4526,6 @@
 0.0.0.0 ads-api.ft.com
 0.0.0.0 ads-api.ru
 0.0.0.0 ads-bidfuse.com
-0.0.0.0 ads-claude-beta.com
 0.0.0.0 ads-claude.com
 0.0.0.0 ads-click.top
 0.0.0.0 ads-collect.com
@@ -4572,7 +4604,6 @@
 0.0.0.0 adsaw.cfd
 0.0.0.0 adsb.lol
 0.0.0.0 adsbhub.org
-0.0.0.0 adsbillinghub.com
 0.0.0.0 adsblocks.com
 0.0.0.0 adsbridge.com
 0.0.0.0 adsbymediavine.com
@@ -4905,8 +4936,6 @@
 0.0.0.0 advertis1.com
 0.0.0.0 advertise-solution.nl
 0.0.0.0 advertisercommunity.com
-0.0.0.0 advertising-chatgpt.com
-0.0.0.0 advertising-gemini.com
 0.0.0.0 advertising.amazon.dev
 0.0.0.0 advertising.apple.com
 0.0.0.0 advertising.cn
@@ -4964,6 +4993,8 @@
 0.0.0.0 aec944b68370194a50.link
 0.0.0.0 aecert.org
 0.0.0.0 aedialer.com
+0.0.0.0 aegeneair.com
+0.0.0.0 aegtecnoservice.it
 0.0.0.0 aem-ingest.onkakao.net
 0.0.0.0 aem.dentsuchina.cn
 0.0.0.0 aeplled.cfd
@@ -4975,7 +5006,6 @@
 0.0.0.0 aeroleads.com
 0.0.0.0 aeronationaviation.com
 0.0.0.0 aeroports-voyages.fr
-0.0.0.0 aeseurak.buzz
 0.0.0.0 aestatic.net
 0.0.0.0 aetherius.live
 0.0.0.0 aetherone.su
@@ -5043,9 +5073,11 @@
 0.0.0.0 afroempiredance.com
 0.0.0.0 afroteaonline.com
 0.0.0.0 afs.googleusercontent.com
+0.0.0.0 afshisabkitab.com
 0.0.0.0 afterbrunch.com
 0.0.0.0 afterpay.com
 0.0.0.0 aftersell.app
+0.0.0.0 afwwx.lol
 0.0.0.0 ag-techs.com
 0.0.0.0 agapehomecarepa.com
 0.0.0.0 agarwalfinserv.com
@@ -5059,6 +5091,7 @@
 0.0.0.0 agency-aurora.com
 0.0.0.0 agencyanalytics.app
 0.0.0.0 agencyanalytics.com
+0.0.0.0 agencyconnectnetwork.com
 0.0.0.0 agentandcomarketing.com
 0.0.0.0 agentforce.cc
 0.0.0.0 agenticayurveda.com
@@ -5094,10 +5127,13 @@
 0.0.0.0 agrovelca.com
 0.0.0.0 agsonictec.com
 0.0.0.0 agua-assassina.com
+0.0.0.0 agua.org.uy
 0.0.0.0 aguacalientecasinos.com
+0.0.0.0 agvsz.com
 0.0.0.0 agw.casino
 0.0.0.0 ahad-cn.com
 0.0.0.0 ahanim.com
+0.0.0.0 ahc.com
 0.0.0.0 ahhuazhen.com
 0.0.0.0 ahlalnashama.com
 0.0.0.0 ahml.info
@@ -5107,7 +5143,6 @@
 0.0.0.0 ahqcsl.com
 0.0.0.0 ahsniper.com
 0.0.0.0 ahtigames.de
-0.0.0.0 ai-ads-platform.com
 0.0.0.0 ai-analytics.org
 0.0.0.0 ai-brand-safety.com
 0.0.0.0 ai-news.ru
@@ -5161,7 +5196,9 @@
 0.0.0.0 aiq.school
 0.0.0.0 air-coupons.com
 0.0.0.0 air-rhonealpes.fr
+0.0.0.0 airbnbhk.top
 0.0.0.0 airbnbvip.com
+0.0.0.0 airbnbvip.top
 0.0.0.0 airbrake.io
 0.0.0.0 aircaraibes.com
 0.0.0.0 airchecklist.com
@@ -5175,7 +5212,6 @@
 0.0.0.0 airllquide.live
 0.0.0.0 airmantest.com
 0.0.0.0 airnet.org.au
-0.0.0.0 airplaneiron.xyz
 0.0.0.0 airplanemodesales.net
 0.0.0.0 airport.ai
 0.0.0.0 airproducts.ink
@@ -5240,6 +5276,7 @@
 0.0.0.0 akroseniorhigh.com
 0.0.0.0 aktion-mensch.de
 0.0.0.0 aktualisierungid.info
+0.0.0.0 akupteraz.shop
 0.0.0.0 akussedu.com
 0.0.0.0 akwaaba.tv
 0.0.0.0 alabuga.ru
@@ -5266,6 +5303,7 @@
 0.0.0.0 albert.nkl.de
 0.0.0.0 albertamo.com
 0.0.0.0 albertmovingandstorage.com
+0.0.0.0 albumpipe.xyz
 0.0.0.0 alc-crm.com
 0.0.0.0 alc.ca
 0.0.0.0 alceris.com
@@ -5284,7 +5322,6 @@
 0.0.0.0 alerts.pinup-fsz.top
 0.0.0.0 alerts.riobet-mpb.top
 0.0.0.0 alerts.thedailystar.net
-0.0.0.0 alertxen.store
 0.0.0.0 alescodata.com
 0.0.0.0 alevcasino.bet
 0.0.0.0 alevcasinogiris2025.com
@@ -5314,6 +5351,7 @@
 0.0.0.0 aliceadsl.fr
 0.0.0.0 alicloudapi.com
 0.0.0.0 alida.com
+0.0.0.0 alidown3.com
 0.0.0.0 alie.kr
 0.0.0.0 alightmtion.com
 0.0.0.0 alignedconsultants.com
@@ -5333,6 +5371,7 @@
 0.0.0.0 aliyuncs.com
 0.0.0.0 aljfarainternational.ly
 0.0.0.0 alkaramfurnitureworld.com
+0.0.0.0 alkhalidtours.com
 0.0.0.0 alkhateeb.ae
 0.0.0.0 alkhateebholding.com
 0.0.0.0 alknene.shop
@@ -5348,6 +5387,7 @@
 0.0.0.0 allcasino.org
 0.0.0.0 alldatazz.com
 0.0.0.0 allegrolokalnie-pinduoduo-bancogalicia.ph
+0.0.0.0 allegrolokalnie.top
 0.0.0.0 allegroreg.com
 0.0.0.0 allendaltonproduction.com
 0.0.0.0 allesoverlithium.nl
@@ -5745,6 +5785,7 @@
 0.0.0.0 anexia-it.com
 0.0.0.0 angelnidoresort.com
 0.0.0.0 angelorosapires.pt
+0.0.0.0 angelpaper.net
 0.0.0.0 anglerfox.com
 0.0.0.0 anglictina-doucovani.cz
 0.0.0.0 anglingforimages.com
@@ -5785,6 +5826,7 @@
 0.0.0.0 anodaz.vip
 0.0.0.0 anodot.com
 0.0.0.0 anon1.gt162037.com
+0.0.0.0 anonrdp.com
 0.0.0.0 anonymco.com
 0.0.0.0 anotherangle.biz
 0.0.0.0 anotherlongdrive.com
@@ -5802,11 +5844,7 @@
 0.0.0.0 anthonyspizzeriainc.com
 0.0.0.0 anthracite-global.com
 0.0.0.0 anthrazit.ch
-0.0.0.0 anthropic-ads-beta.com
-0.0.0.0 anthropic-ads-marketing.com
 0.0.0.0 anthropic-ads.com
-0.0.0.0 anthropic-beta-ads.com
-0.0.0.0 anthropic-sponsored.com
 0.0.0.0 anthropiv.com
 0.0.0.0 antiavast.com
 0.0.0.0 anticondensationspecialist.com
@@ -5837,8 +5875,8 @@
 0.0.0.0 aoe-aws.com
 0.0.0.0 aoetal.com
 0.0.0.0 aog777.agency
+0.0.0.0 aolade.cn
 0.0.0.0 aolcdn.com
-0.0.0.0 aolgepacklng.com
 0.0.0.0 aori.com
 0.0.0.0 aoueh.com
 0.0.0.0 aovlienquan-garena.com
@@ -5846,6 +5884,7 @@
 0.0.0.0 ap3prod.com
 0.0.0.0 apa.at
 0.0.0.0 apachecon.com
+0.0.0.0 apapg.com
 0.0.0.0 apartments-review8509831.sbs
 0.0.0.0 apasi.ph
 0.0.0.0 apcreativehub.com
@@ -5992,7 +6031,6 @@
 0.0.0.0 app-analytics-services-att.com
 0.0.0.0 app-cdn.minepi.com
 0.0.0.0 app-celularseguro.com
-0.0.0.0 app-conbase.pro
 0.0.0.0 app-easy-product-downloads.fr
 0.0.0.0 app-eu.richcall.io
 0.0.0.0 app-kleinanzeigen.de
@@ -6068,14 +6106,17 @@
 0.0.0.0 apphq.co
 0.0.0.0 appier.com
 0.0.0.0 appinfo.usebruno.com
+0.0.0.0 appiosmapsfind.rest
 0.0.0.0 applause.com
 0.0.0.0 apple-career.com
 0.0.0.0 apple-device.live
+0.0.0.0 apple-devicefind.com
 0.0.0.0 apple-googleapi.com
 0.0.0.0 apple-iforgetid.click
 0.0.0.0 apple-login-imaps.com
 0.0.0.0 apple-map.live
 0.0.0.0 apple-maps.info
+0.0.0.0 apple-supportt.click
 0.0.0.0 apple-unlock.com
 0.0.0.0 apple-verify.us
 0.0.0.0 apple.news
@@ -6086,21 +6127,21 @@
 0.0.0.0 applefotos.support
 0.0.0.0 appleid-suporte.com
 0.0.0.0 appleimagens.com
-0.0.0.0 appleoficial.com
 0.0.0.0 applepaycasino.nz
 0.0.0.0 applepaycasinosite.com
 0.0.0.0 appletime.in
 0.0.0.0 appletv.ceo
 0.0.0.0 appletv.ink
-0.0.0.0 appletv.me
 0.0.0.0 appleverify.shop
 0.0.0.0 application.com
+0.0.0.0 applicationformsubmit.me
 0.0.0.0 applicationinsights.io
 0.0.0.0 applies.goldenbees.fr
 0.0.0.0 appliesdl.com
 0.0.0.0 applift.com
 0.0.0.0 applinear.com
 0.0.0.0 applovin.io
+0.0.0.0 apply-passkey.com
 0.0.0.0 appmate.io
 0.0.0.0 appmeasurements.com
 0.0.0.0 appmobilecasino.online
@@ -6110,6 +6151,7 @@
 0.0.0.0 appradar.com
 0.0.0.0 appreciate.mobi
 0.0.0.0 approvalrequest-api.com
+0.0.0.0 apps-tangem.com
 0.0.0.0 apps.bazaarvoice.com
 0.0.0.0 apps.elfsight.com
 0.0.0.0 apps.mypurecloud.com
@@ -6157,7 +6199,6 @@
 0.0.0.0 apt.techtarget.com
 0.0.0.0 apthisa.com
 0.0.0.0 aptien.com
-0.0.0.0 aptim.us
 0.0.0.0 aptiv.io
 0.0.0.0 aptrinsic.com
 0.0.0.0 apuestacoolbet.com
@@ -6295,6 +6336,7 @@
 0.0.0.0 arvax.xyz
 0.0.0.0 arveilo-reviews.com
 0.0.0.0 arvenscans.net
+0.0.0.0 arvolitha.vip
 0.0.0.0 aryanjalan.com
 0.0.0.0 aryel.io
 0.0.0.0 arzhost.com
@@ -6323,7 +6365,6 @@
 0.0.0.0 ashampoo.com
 0.0.0.0 ashenravenfort.top
 0.0.0.0 asheritorty.com
-0.0.0.0 ashevilleroofingcontractor.com
 0.0.0.0 ashland-energy.com
 0.0.0.0 ashly.store
 0.0.0.0 ashoo.casino
@@ -6332,6 +6373,7 @@
 0.0.0.0 asiandate.com
 0.0.0.0 asiapacificrefinery.com
 0.0.0.0 asiaskytel.com
+0.0.0.0 asicssoutlet.pl
 0.0.0.0 asictonline.org
 0.0.0.0 asifdental.com
 0.0.0.0 asimgs.pplive.cn
@@ -6340,7 +6382,6 @@
 0.0.0.0 askanxiety.com
 0.0.0.0 askattest.com
 0.0.0.0 askgamblers.com
-0.0.0.0 aski.help
 0.0.0.0 asksid.ai
 0.0.0.0 askyourself.app
 0.0.0.0 asllancorporation.com
@@ -6373,11 +6414,11 @@
 0.0.0.0 assets.strossle.com
 0.0.0.0 assets.ubembed.com
 0.0.0.0 assets.zephr.com
-0.0.0.0 assign.help
 0.0.0.0 assis-programupdate.top
 0.0.0.0 assist.zoho.eu
 0.0.0.0 assist.zoho.in
 0.0.0.0 assist.zoho.jp
+0.0.0.0 assistance-ui.info
 0.0.0.0 assistant-lcloud.help
 0.0.0.0 assistente-pj.app
 0.0.0.0 asso-1901.fr
@@ -6386,8 +6427,11 @@
 0.0.0.0 asteriobid.com
 0.0.0.0 astorialaza.com
 0.0.0.0 astralis-7.com
+0.0.0.0 astralune.vip
 0.0.0.0 astratech.global
+0.0.0.0 astravell.vip
 0.0.0.0 astravioncapital.site
+0.0.0.0 astro-net.net
 0.0.0.0 astro-selections.com
 0.0.0.0 astrocasinostudio.nl
 0.0.0.0 astroliper.ac
@@ -6398,7 +6442,6 @@
 0.0.0.0 astrosukhh.in
 0.0.0.0 astutebot.com
 0.0.0.0 asud.org
-0.0.0.0 asuremaladie-sante.com
 0.0.0.0 aswlx.cn
 0.0.0.0 aswpsdkeu.com
 0.0.0.0 at-band-camp.net
@@ -6419,10 +6462,12 @@
 0.0.0.0 atendimento-juridico-pj.click
 0.0.0.0 atendimento-juridico-pj.digital
 0.0.0.0 atendimento-juridico-pj.live
+0.0.0.0 atendimento-juridico.com
 0.0.0.0 atendimento-juridicopj.click
 0.0.0.0 atendimentodigital.app.br
 0.0.0.0 atendimentojuridi.pro
 0.0.0.0 atendimentopjonline.com
+0.0.0.0 atendimentos-pj.com
 0.0.0.0 atgsvcs.com
 0.0.0.0 athago.com
 0.0.0.0 atheist.com
@@ -6430,6 +6475,7 @@
 0.0.0.0 athlet.ge
 0.0.0.0 ati-host.com
 0.0.0.0 ativacaobiaonline.info
+0.0.0.0 ativatg.shop
 0.0.0.0 atlaerial.com
 0.0.0.0 atlantacustomtailors.com
 0.0.0.0 atlantalifeviet.com
@@ -6488,6 +6534,7 @@
 0.0.0.0 attyvangijssel.nl
 0.0.0.0 atuaistributos.com
 0.0.0.0 atualizacao-netempresasonline.digital
+0.0.0.0 atualizacaonetempresaspj.online
 0.0.0.0 atualizacaoparanetempresas.digital
 0.0.0.0 atualizar-net-empresa.digital
 0.0.0.0 au-freshbots.ai
@@ -6498,6 +6545,7 @@
 0.0.0.0 aucasinoslist.com
 0.0.0.0 auctionexport.com
 0.0.0.0 auctionit.vip
+0.0.0.0 auctionrequest.com
 0.0.0.0 audet.club
 0.0.0.0 audev.zeit.de
 0.0.0.0 audex.userreport.com
@@ -6517,15 +6565,18 @@
 0.0.0.0 audiomob.io
 0.0.0.0 audionow.de
 0.0.0.0 audioscrobbler.com
+0.0.0.0 audiotechnique.top
 0.0.0.0 auditedmedia.com
 0.0.0.0 auditentrix.com
 0.0.0.0 auditmessages.eu
 0.0.0.0 auditormadrid.es
 0.0.0.0 aue.casino
+0.0.0.0 auf-casino-0y4e6.top
 0.0.0.0 auge.com
 0.0.0.0 augeomarketing.com
 0.0.0.0 auggieeats.com
-0.0.0.0 aukcja-2411586.cfd
+0.0.0.0 aukcja55.shop
+0.0.0.0 aukcja758487593.top
 0.0.0.0 aumentable.com
 0.0.0.0 aunica.com
 0.0.0.0 aura-analytics-backend-default-rtdb.europe-west1.firebasedatabase.app
@@ -6539,6 +6590,8 @@
 0.0.0.0 aureonplay.shop
 0.0.0.0 auroraepeakty.click
 0.0.0.0 auroravaultgame.com
+0.0.0.0 aurum8.shop
+0.0.0.0 aurum9.shop
 0.0.0.0 auryc.com
 0.0.0.0 auscasinosites.net
 0.0.0.0 ausgezeichnet.org
@@ -6557,12 +6610,14 @@
 0.0.0.0 auth-ms-service.site
 0.0.0.0 auth-secure.me
 0.0.0.0 auth-session-login.com
+0.0.0.0 auth-sso.com
 0.0.0.0 auth.properties
 0.0.0.0 auth.re
 0.0.0.0 auth2api.site
 0.0.0.0 authconsole.com
 0.0.0.0 authentication-user-log.com
 0.0.0.0 authentication.ms
+0.0.0.0 authentication24.cfd
 0.0.0.0 authgpt.info
 0.0.0.0 authmy.co
 0.0.0.0 authorisation.grupaonet.pl
@@ -6598,6 +6653,7 @@
 0.0.0.0 automotiverebates.net
 0.0.0.0 autopilothq.com
 0.0.0.0 autorepairpalmetto.com
+0.0.0.0 autoscoutverif.online
 0.0.0.0 autosecure.cy
 0.0.0.0 autotransportspecialty.com
 0.0.0.0 autoverify.com
@@ -6629,6 +6685,7 @@
 0.0.0.0 avayacloud.com
 0.0.0.0 avcdn.net
 0.0.0.0 aveirwirless.com
+0.0.0.0 avela.top
 0.0.0.0 aven0.casino
 0.0.0.0 aven3.casino
 0.0.0.0 avenga.cloud
@@ -6667,6 +6724,8 @@
 0.0.0.0 awesomemarketingservices.com
 0.0.0.0 awesomeopensource.com
 0.0.0.0 awesomeoval.info
+0.0.0.0 awin.com
+0.0.0.0 awin.link
 0.0.0.0 awin.my.salesforce.com
 0.0.0.0 awoy02.info
 0.0.0.0 awqhnjewqjkl.icu
@@ -6674,12 +6733,12 @@
 0.0.0.0 awsmpsa.com
 0.0.0.0 awvn.nl
 0.0.0.0 awwmemes.com
+0.0.0.0 awwx.lol
 0.0.0.0 awxcdn.com
 0.0.0.0 ax500.casino
 0.0.0.0 ax82.casino
 0.0.0.0 axe-net.com
 0.0.0.0 axecasino.com
-0.0.0.0 axecasino.io
 0.0.0.0 axelcasinos.com
 0.0.0.0 axept.io
 0.0.0.0 axeptio.eu
@@ -6704,6 +6763,7 @@
 0.0.0.0 ayt-live.fra1.digitaloceanspaces.com
 0.0.0.0 ayucasino1a.com
 0.0.0.0 ayucasinorv.space
+0.0.0.0 ayunpay.com
 0.0.0.0 ayurshop.com
 0.0.0.0 ayvazbouw.nl
 0.0.0.0 azabu-u.ac.jp
@@ -6804,14 +6864,15 @@
 0.0.0.0 azino777-zxp.top
 0.0.0.0 azino777casinotop.top
 0.0.0.0 azmotorparts.com
-0.0.0.0 azogue.org
 0.0.0.0 azonnalifizetes.hu
 0.0.0.0 azpincocasino.com
 0.0.0.0 azuravenue.com
 0.0.0.0 azurcasino2.com
-0.0.0.0 azurcasinos.org
 0.0.0.0 azurenetfiles.net
 0.0.0.0 azurevillasibiza.com
+0.0.0.0 b-apple11.xyz
+0.0.0.0 b-apple5.xyz
+0.0.0.0 b-apple9.xyz
 0.0.0.0 b-ok.cc
 0.0.0.0 b-op.com
 0.0.0.0 b-ring.msedge.net
@@ -6842,6 +6903,10 @@
 0.0.0.0 b2metric.com
 0.0.0.0 b322ew1.casino
 0.0.0.0 b33.asia
+0.0.0.0 b3503.com
+0.0.0.0 b35cc.com
+0.0.0.0 b35oo.com
+0.0.0.0 b35r.com
 0.0.0.0 b35xxx.com
 0.0.0.0 b4392.casino
 0.0.0.0 b61.casino
@@ -6946,6 +7011,7 @@
 0.0.0.0 bahzani.net
 0.0.0.0 baidu.com
 0.0.0.0 baiduads.com
+0.0.0.0 baidubot.com
 0.0.0.0 baidustatic.com
 0.0.0.0 baijiexiang.com
 0.0.0.0 baikebcs.bdimg.com
@@ -6954,7 +7020,6 @@
 0.0.0.0 bakenbitebd.com
 0.0.0.0 bakht.cm
 0.0.0.0 baking-tales.com
-0.0.0.0 bakinsedensi.com
 0.0.0.0 balaji.com
 0.0.0.0 balalaika.click
 0.0.0.0 balanceadvisors242.com
@@ -7006,6 +7071,7 @@
 0.0.0.0 bankofmaeica.com
 0.0.0.0 bankonbet-casino.si
 0.0.0.0 bankrolla.com
+0.0.0.0 bankruptcyrhodeisland.com
 0.0.0.0 banksecurity.ws
 0.0.0.0 banksgreenanimals.com
 0.0.0.0 bannedbook.org
@@ -7017,6 +7083,7 @@
 0.0.0.0 bannerstartpagina.nl
 0.0.0.0 bannertracker.org
 0.0.0.0 bannerwise.io
+0.0.0.0 banonzo.com
 0.0.0.0 banque-online.com
 0.0.0.0 bantaminc.com
 0.0.0.0 banzaicasino-in.com
@@ -7075,6 +7142,7 @@
 0.0.0.0 bauforge.com
 0.0.0.0 bauprofis.eu
 0.0.0.0 bayard.io
+0.0.0.0 bayareainsurance.info
 0.0.0.0 bayareakajabe.com
 0.0.0.0 baycloud.com
 0.0.0.0 baycode.cn
@@ -7135,9 +7203,11 @@
 0.0.0.0 bcpzonaseguras.sbs
 0.0.0.0 bcs-rdc.com
 0.0.0.0 bcyukonexpeditions.com
+0.0.0.0 bd-sbj66.com
 0.0.0.0 bd.haomagujia.com
 0.0.0.0 bdad.123pan.cn
 0.0.0.0 bdata.at
+0.0.0.0 bddbdb.sbs
 0.0.0.0 bdg.com
 0.0.0.0 bdjr.shop
 0.0.0.0 bdjs.kaixin100.com
@@ -7238,7 +7308,6 @@
 0.0.0.0 bellalucaconsulting.com
 0.0.0.0 belleville-casino.ca
 0.0.0.0 bellstart.com
-0.0.0.0 beloaki.buzz
 0.0.0.0 beluxe.ma
 0.0.0.0 belyxhost.in
 0.0.0.0 bemail.it
@@ -7258,6 +7327,7 @@
 0.0.0.0 beneficioscorrentista.digital
 0.0.0.0 benefitsaccess-center.com
 0.0.0.0 benefitsforyou.com
+0.0.0.0 benefitsinfo.com
 0.0.0.0 beneribeiraopreto.com
 0.0.0.0 benforex.com
 0.0.0.0 benmax.vn
@@ -7294,6 +7364,7 @@
 0.0.0.0 best-casino.best
 0.0.0.0 best-crypto-casinos-canada-2026.com
 0.0.0.0 best-leder.com
+0.0.0.0 best-pc-softs.top
 0.0.0.0 best-server.xyz
 0.0.0.0 best10hiking.com
 0.0.0.0 best2301.casino
@@ -7378,6 +7449,7 @@
 0.0.0.0 bet303.poker
 0.0.0.0 bet303iran.org
 0.0.0.0 bet359.bet
+0.0.0.0 bet365-casino.dk
 0.0.0.0 bet365-online.kr
 0.0.0.0 bet365.dk
 0.0.0.0 bet365.ee
@@ -7398,6 +7470,7 @@
 0.0.0.0 bet63ppp.com
 0.0.0.0 bet63uu.com
 0.0.0.0 bet73095.com
+0.0.0.0 bet73a2.com
 0.0.0.0 bet73bb.com
 0.0.0.0 bet77.casino
 0.0.0.0 bet808.app
@@ -7407,16 +7480,12 @@
 0.0.0.0 bet90forward.app
 0.0.0.0 bet90forward.win
 0.0.0.0 beta-ai.mobilenow.ru
-0.0.0.0 beta-anthropic.com
-0.0.0.0 beta-chatgpt.com
-0.0.0.0 beta-gemini-ads.com
 0.0.0.0 beta-manus.com
-0.0.0.0 beta-perplexity.com
 0.0.0.0 beta.evakuator46kursk.ru
 0.0.0.0 beta.komplekt-plast.ru
 0.0.0.0 beta.speedoflifecoapi.kafe7prudov.ru
+0.0.0.0 beta666888.cc
 0.0.0.0 betaffiliate.marketing
-0.0.0.0 betandplaycasino.io
 0.0.0.0 betandyoucasino.cz
 0.0.0.0 betanocasino.be
 0.0.0.0 betarino.com
@@ -7499,6 +7568,7 @@
 0.0.0.0 betrein90.com
 0.0.0.0 betrepublic.casino
 0.0.0.0 betropol.bet
+0.0.0.0 bets365.tw
 0.0.0.0 betsafecasino.net
 0.0.0.0 betsher.casino
 0.0.0.0 betsncasinos.com
@@ -7630,7 +7700,6 @@
 0.0.0.0 bidtox.com
 0.0.0.0 biebs.bt
 0.0.0.0 biendinhdanhmiennam.pro
-0.0.0.0 biesmanscars.biz
 0.0.0.0 biexcellence.com
 0.0.0.0 biff.travel
 0.0.0.0 bifrost-public-v4.gw.postman.com
@@ -7804,6 +7873,7 @@
 0.0.0.0 bitminer.tech
 0.0.0.0 bitmovin.com
 0.0.0.0 bitmy.icu
+0.0.0.0 bito.li
 0.0.0.0 bitpie-blockchain.com
 0.0.0.0 bitping.com
 0.0.0.0 bitretill.com
@@ -7847,6 +7917,7 @@
 0.0.0.0 bjyunte.com
 0.0.0.0 bkinterim.com
 0.0.0.0 bkofamerica.com
+0.0.0.0 bkupteraz.shop
 0.0.0.0 blaaaa12.googlecode.com
 0.0.0.0 blablacar.pochtabank.wwwickuffyrhgkwid9.azino777-lmk.top
 0.0.0.0 black-popular.com
@@ -7878,6 +7949,7 @@
 0.0.0.0 blesh.com
 0.0.0.0 blesscreation.com
 0.0.0.0 blessstav.cz
+0.0.0.0 blgjemysl0lhq.com
 0.0.0.0 blind.casino
 0.0.0.0 blinda.it
 0.0.0.0 blingby.com
@@ -7893,6 +7965,7 @@
 0.0.0.0 blockchain.info
 0.0.0.0 blockchainfuturedev.buzz
 0.0.0.0 blockfolioaddressmonitor.pro
+0.0.0.0 blockstermediacoin.live
 0.0.0.0 blocktestingto.com
 0.0.0.0 blockthrough.com
 0.0.0.0 blockwavewallet.com
@@ -7915,6 +7988,7 @@
 0.0.0.0 blogspot.jp
 0.0.0.0 blogspot.my
 0.0.0.0 blogspot.tw
+0.0.0.0 blogstandardjournal.com
 0.0.0.0 bloksec.com
 0.0.0.0 blood-moon-casino.com
 0.0.0.0 bloodboundcitadel.top
@@ -7925,6 +7999,7 @@
 0.0.0.0 bloomfleldcapital.com
 0.0.0.0 bloominphotos.com
 0.0.0.0 bloomreach.com
+0.0.0.0 bloonspace.com
 0.0.0.0 bloople.net
 0.0.0.0 bloorstudio.pl
 0.0.0.0 blox-fruit.com
@@ -7964,7 +8039,9 @@
 0.0.0.0 bly.ch
 0.0.0.0 bm-ads.io
 0.0.0.0 bm50.cc
+0.0.0.0 bm521.cc
 0.0.0.0 bmadss.com
+0.0.0.0 bmap.top
 0.0.0.0 bmarked.nl
 0.0.0.0 bmetrack.com
 0.0.0.0 bmg-agesundheitsversorgung.ink
@@ -7972,6 +8049,7 @@
 0.0.0.0 bmg-vgesundheitsversorgung.ink
 0.0.0.0 bmg-xgesundheitsversorgung.ink
 0.0.0.0 bmg-zgesundheitsversorgung.ink
+0.0.0.0 bmg37.com
 0.0.0.0 bmind.es
 0.0.0.0 bmmadspay.com
 0.0.0.0 bmo.com
@@ -7988,6 +8066,7 @@
 0.0.0.0 bndspn.com
 0.0.0.0 bnext.es
 0.0.0.0 bnj.ch
+0.0.0.0 bnlziduzxo4r9jmb1jm.cc
 0.0.0.0 bnn.ca
 0.0.0.0 bnpparibasfortis-card-deposit-status-secure.ph
 0.0.0.0 bnsclod.beer
@@ -8107,6 +8186,7 @@
 0.0.0.0 bonusversene1.com
 0.0.0.0 bonvercasino.cz
 0.0.0.0 boo-cleaning.com
+0.0.0.0 boo.kim
 0.0.0.0 boocasino.co
 0.0.0.0 boocasino.com
 0.0.0.0 boodystat.click
@@ -8127,6 +8207,7 @@
 0.0.0.0 bookatable.com
 0.0.0.0 bookdayz.com
 0.0.0.0 bookdrive.xyz
+0.0.0.0 bookinghk.top
 0.0.0.0 bookkeepingfinancial.com
 0.0.0.0 booklapland.fi
 0.0.0.0 bookmaker-ratings.ru
@@ -8284,20 +8365,19 @@
 0.0.0.0 bravobandchicago.net
 0.0.0.0 brax.me
 0.0.0.0 braxsim.com
-0.0.0.0 brayfinance.online
 0.0.0.0 braze-images.com
 0.0.0.0 brazzellmarketing.com
 0.0.0.0 brb.duolingo.com
 0.0.0.0 bre-international.com
 0.0.0.0 breakingnewsfeeds.com
 0.0.0.0 breakneckridgefarm.com
-0.0.0.0 breathdoctor.xyz
 0.0.0.0 breathe-studio.com
 0.0.0.0 breedertrack.com
 0.0.0.0 breezeclient.org
 0.0.0.0 breezometer.com
 0.0.0.0 breezycb.com
 0.0.0.0 brein-medicijn.nl
+0.0.0.0 brendenhogan.com
 0.0.0.0 brenmayasociados.com
 0.0.0.0 brennanarchive.info
 0.0.0.0 brenscino.prescreenapp.io
@@ -8339,12 +8419,14 @@
 0.0.0.0 brighteam.store
 0.0.0.0 brighteon.com
 0.0.0.0 brightextend.com
+0.0.0.0 brightflowmedia.top
 0.0.0.0 brightfunnel.com
 0.0.0.0 brightline.tv
 0.0.0.0 brightlinkimmigration.com
 0.0.0.0 brightlocal.com
 0.0.0.0 brightmetrics.com
 0.0.0.0 brightsmileguides.com
+0.0.0.0 brightsolutionstaffing.com
 0.0.0.0 brighttrackllc.com
 0.0.0.0 brightvpn.com
 0.0.0.0 brilliantgem.in
@@ -8395,10 +8477,7 @@
 0.0.0.0 browsertool.com
 0.0.0.0 browsertools.com
 0.0.0.0 browsify.net
-0.0.0.0 brt-zp.cyou
-0.0.0.0 brtitf.click
-0.0.0.0 brtitg.click
-0.0.0.0 brtivz.click
+0.0.0.0 brt.pics
 0.0.0.0 brucebetcasino.ch
 0.0.0.0 brucebetcasino.de
 0.0.0.0 brucebetcasino.pl
@@ -8488,6 +8567,7 @@
 0.0.0.0 bullion.media
 0.0.0.0 bullseyenorth.com
 0.0.0.0 bulov.org
+0.0.0.0 bumbudapurkita.com
 0.0.0.0 bumcoinc.site
 0.0.0.0 bunchbox.co
 0.0.0.0 bungie.net
@@ -8507,6 +8587,7 @@
 0.0.0.0 buscacnpj.org
 0.0.0.0 bushidomma.net
 0.0.0.0 business-gemini.com
+0.0.0.0 business-hub-agency.com
 0.0.0.0 business-ia.fr
 0.0.0.0 business-school-online-xst.sbs
 0.0.0.0 business-support-partner.com
@@ -8517,15 +8598,14 @@
 0.0.0.0 businessday.ng
 0.0.0.0 businesseconomics.in
 0.0.0.0 businessguidesforsales.com
+0.0.0.0 businesspartnerpage.com
 0.0.0.0 businessroadtoexpansion.com
 0.0.0.0 businessroadtogrowth.com
 0.0.0.0 businesswire.com
-0.0.0.0 businevss.click
 0.0.0.0 busopps.org
 0.0.0.0 bussgeldrechner.org
 0.0.0.0 bustle.com
 0.0.0.0 butabar.info
-0.0.0.0 buthichiu2.sbs
 0.0.0.0 butterandcheese.net
 0.0.0.0 butterflybingo.org
 0.0.0.0 butudi.com
@@ -8533,7 +8613,6 @@
 0.0.0.0 buusticasinos.com
 0.0.0.0 buusticasinos.fi
 0.0.0.0 buwrh.com
-0.0.0.0 buxsupply.org
 0.0.0.0 buyaccounts.co
 0.0.0.0 buyaccounts.net
 0.0.0.0 buyawsaccounts.com
@@ -8607,6 +8686,7 @@
 0.0.0.0 c-date.com
 0.0.0.0 c-i.as
 0.0.0.0 c-s-p.info
+0.0.0.0 c-track-au.com
 0.0.0.0 c.35kds.com
 0.0.0.0 c.51y5.net
 0.0.0.0 c.algovid.com
@@ -8653,6 +8733,7 @@
 0.0.0.0 caapman.me
 0.0.0.0 caast.tv
 0.0.0.0 cab-automaten.nl
+0.0.0.0 cabelenet.com
 0.0.0.0 cabinetdentairedelaliberte.fr
 0.0.0.0 cabocil.com
 0.0.0.0 cacaca.0571yy.com
@@ -8663,6 +8744,7 @@
 0.0.0.0 cache.consentframework.com
 0.0.0.0 cache.soloth.com
 0.0.0.0 cachev2.sparnord.dk
+0.0.0.0 cadastropjportal.digital
 0.0.0.0 cadatesst.com
 0.0.0.0 cadent.com
 0.0.0.0 cadent.tv
@@ -8775,15 +8857,10 @@
 0.0.0.0 canjearppuntos.click
 0.0.0.0 canjedirecto.click
 0.0.0.0 canjejpuntosbac.help
-0.0.0.0 canjeonline.click
-0.0.0.0 canjepuntos365.click
-0.0.0.0 canjepuntosdirecto.click
-0.0.0.0 canjepuntosnet.click
 0.0.0.0 canjepuntostotal.click
 0.0.0.0 canjepuntosvip.click
 0.0.0.0 canjerecompensa.help
 0.0.0.0 canjeregalos.help
-0.0.0.0 canna-medic.eu
 0.0.0.0 cannabis-dna.com
 0.0.0.0 cannaclicks.com
 0.0.0.0 canopydeploy.net
@@ -8796,11 +8873,14 @@
 0.0.0.0 capcutdownloadpc.com
 0.0.0.0 capecodwaterfrontrental.info
 0.0.0.0 capital-cir.com
-0.0.0.0 capitalai.shop
 0.0.0.0 capitalflwxinancialpartners.vu
+0.0.0.0 capitalglow.vip
+0.0.0.0 capitalhaven.top
+0.0.0.0 capitalmosaic.vip
 0.0.0.0 capitol-casino.com
 0.0.0.0 capmentor.vn
 0.0.0.0 capping.lemonde.fr
+0.0.0.0 capricecapitalpartners.com
 0.0.0.0 caprispine.health
 0.0.0.0 captaincompliance.com
 0.0.0.0 captaincooks.casino
@@ -8810,6 +8890,7 @@
 0.0.0.0 captaingrowth.ai
 0.0.0.0 captainjackcasino.com
 0.0.0.0 captcha.1xbet-zays.top
+0.0.0.0 captchanom.top
 0.0.0.0 captelind.com
 0.0.0.0 capterra.com
 0.0.0.0 captifymedia.com
@@ -8889,11 +8970,13 @@
 0.0.0.0 casebin.at
 0.0.0.0 cash.neweramediaworks.com
 0.0.0.0 cashappps.com
+0.0.0.0 cashbridge.vip
 0.0.0.0 cashclubcasino.com
 0.0.0.0 cashewminaret.org
 0.0.0.0 cashimashi.com
 0.0.0.0 cashino.info
 0.0.0.0 cashpoint.dk
+0.0.0.0 cashpulse.top
 0.0.0.0 cashsave.ru
 0.0.0.0 casimba-casino.com
 0.0.0.0 casinia.com
@@ -8942,6 +9025,7 @@
 0.0.0.0 casino-boss.online
 0.0.0.0 casino-bossy.at
 0.0.0.0 casino-bros.com
+0.0.0.0 casino-canada-online.com
 0.0.0.0 casino-canada.ink
 0.0.0.0 casino-chicken-road.net
 0.0.0.0 casino-chickenroad.cl
@@ -10194,6 +10278,7 @@
 0.0.0.0 casinos-online.es
 0.0.0.0 casinos-seguros.com
 0.0.0.0 casinos-sin-licencia.eus
+0.0.0.0 casinos-sin-verificacion-online.es
 0.0.0.0 casinos-uden-rofus.com
 0.0.0.0 casinos.at
 0.0.0.0 casinos.cc
@@ -10661,6 +10746,7 @@
 0.0.0.0 cdatabreach.com
 0.0.0.0 cdcargo.cz
 0.0.0.0 cdic.ca
+0.0.0.0 cdiscount-portail.com
 0.0.0.0 cdiscount.co.im
 0.0.0.0 cdn-1096-2.privacy-mgmt.com
 0.0.0.0 cdn-2faclov.sbs
@@ -10829,6 +10915,7 @@
 0.0.0.0 cdtapps.com
 0.0.0.0 cdumpo.ru
 0.0.0.0 cdyqc.com
+0.0.0.0 cecog.cc
 0.0.0.0 cedahr.com
 0.0.0.0 cedexis-test.com
 0.0.0.0 cef.fr
@@ -10864,6 +10951,7 @@
 0.0.0.0 cembusconfort.ro
 0.0.0.0 cemcostruzioni.net
 0.0.0.0 cengage.com
+0.0.0.0 cennik24.pl
 0.0.0.0 censia.com
 0.0.0.0 censys.com
 0.0.0.0 centaur.ag
@@ -10900,10 +10988,14 @@
 0.0.0.0 cercap.cd
 0.0.0.0 cercel.app
 0.0.0.0 cerebral.typn.com
+0.0.0.0 ceropui.click
 0.0.0.0 ceros.com
+0.0.0.0 cerposi.cfd
 0.0.0.0 certificacion-coaching.org
 0.0.0.0 certificazi.one
 0.0.0.0 certififiycationedge.vu
+0.0.0.0 certifone.com
+0.0.0.0 certoup.click
 0.0.0.0 certsolution.org
 0.0.0.0 cerus-casino.com
 0.0.0.0 ceskapropiska.cz
@@ -10942,7 +11034,6 @@
 0.0.0.0 chance-ad.com
 0.0.0.0 chanced.com
 0.0.0.0 chancescasinokelowna.com
-0.0.0.0 changeducation.net
 0.0.0.0 changelly.com
 0.0.0.0 changelogfy.com
 0.0.0.0 channel.io
@@ -10992,11 +11083,11 @@
 0.0.0.0 chatbot4you.de
 0.0.0.0 chatbotize.com
 0.0.0.0 chatbro.com
+0.0.0.0 chatcomgerente.digital
 0.0.0.0 chatfuel.com
 0.0.0.0 chatfunnels.com
 0.0.0.0 chatgpt-advertise.com
 0.0.0.0 chatgpt-advertisement.com
-0.0.0.0 chatgpt-brief.com
 0.0.0.0 chatgpt-monday-brief.com
 0.0.0.0 chatgpy.com
 0.0.0.0 chatjl.com
@@ -11061,7 +11152,6 @@
 0.0.0.0 cherisasandrow.com
 0.0.0.0 cherokeecasino.com
 0.0.0.0 cherriestruck.space
-0.0.0.0 cherry-jackpot-casino.com
 0.0.0.0 cherrygoldcasino.com
 0.0.0.0 chessabc.com
 0.0.0.0 chestenechilbi.ch
@@ -11149,6 +11239,11 @@
 0.0.0.0 chukiteopty.com
 0.0.0.0 chumashcasino.com
 0.0.0.0 chumbacasino.com
+0.0.0.0 chumchuru.com
+0.0.0.0 chumchurum.org
+0.0.0.0 chumchurum.xyz
+0.0.0.0 chumchurumc.com
+0.0.0.0 chumchurumcc.com
 0.0.0.0 churchillsthonglor.com
 0.0.0.0 churchofjesuschrist.org
 0.0.0.0 churchrez.org
@@ -11188,7 +11283,6 @@
 0.0.0.0 circuscasinoresort.com
 0.0.0.0 ciscocems.com
 0.0.0.0 citadelvenlo.org
-0.0.0.0 citex-pro.com
 0.0.0.0 citibank.com
 0.0.0.0 citiservimedia.com
 0.0.0.0 citizenpay.xyz
@@ -11200,8 +11294,10 @@
 0.0.0.0 citystatetrevel.com
 0.0.0.0 citytrav.com
 0.0.0.0 cityway.fr
+0.0.0.0 ciucate.com
 0.0.0.0 civiccomputing.com
 0.0.0.0 civicuk.com
+0.0.0.0 civiltest.es
 0.0.0.0 cjgl5.click
 0.0.0.0 ck.page
 0.0.0.0 ckaude.ai
@@ -11232,14 +11328,10 @@
 0.0.0.0 classtime.com
 0.0.0.0 classyschema.org
 0.0.0.0 clatex.at
-0.0.0.0 claude-ads-invitations.com
-0.0.0.0 claude-ads-portal.com
 0.0.0.0 claude-ads.ai
 0.0.0.0 claude-advertisement.com
 0.0.0.0 claude-advertisers.ai
 0.0.0.0 claude-advertisers.com
-0.0.0.0 claude-beta-invite.com
-0.0.0.0 claude-beta.com
 0.0.0.0 claude-pro.com
 0.0.0.0 claude2video.com
 0.0.0.0 claudenell.net
@@ -11257,7 +11349,6 @@
 0.0.0.0 cldsvc.net
 0.0.0.0 clean-engine.com
 0.0.0.0 cleandippool.com
-0.0.0.0 cleandnstest001.xyz
 0.0.0.0 cleaning-service-sloos.nl
 0.0.0.0 cleanmediaadserver.com
 0.0.0.0 cleanschoonmaakbedrijf.nl
@@ -11351,6 +11442,7 @@
 0.0.0.0 clickandchat.com
 0.0.0.0 clickandpledge.com
 0.0.0.0 clickandrent.bg
+0.0.0.0 clickapp.com
 0.0.0.0 clickastro.com
 0.0.0.0 clickbank.net
 0.0.0.0 clickby.net
@@ -11443,8 +11535,6 @@
 0.0.0.0 closer.website
 0.0.0.0 closetk.com
 0.0.0.0 clothoff-ru.net
-0.0.0.0 cloubflare.net
-0.0.0.0 cloubflare.top
 0.0.0.0 cloud-browse.codes
 0.0.0.0 cloud-cdn.co
 0.0.0.0 cloud-ed.fr
@@ -11487,6 +11577,7 @@
 0.0.0.0 cloudmask.space
 0.0.0.0 cloudns.be
 0.0.0.0 cloudns.biz
+0.0.0.0 cloudone.com
 0.0.0.0 cloudsendhub.com
 0.0.0.0 cloudstatic.obi4wan.com
 0.0.0.0 cloudstorage-hub.com
@@ -11526,6 +11617,7 @@
 0.0.0.0 cmb.dev
 0.0.0.0 cmcdn.de
 0.0.0.0 cmcm.com
+0.0.0.0 cmd-autenticar-govpt.online
 0.0.0.0 cmdcbv.app
 0.0.0.0 cme.sh
 0.0.0.0 cmevents.pro
@@ -11568,6 +11660,7 @@
 0.0.0.0 cnnic.cn
 0.0.0.0 cnnic.net
 0.0.0.0 cnnic.net.cn
+0.0.0.0 cnpcyprus.net
 0.0.0.0 cnpj.biz
 0.0.0.0 cnpmjs.org
 0.0.0.0 cnrelojes.com
@@ -11623,6 +11716,7 @@
 0.0.0.0 codesti.com
 0.0.0.0 codeverificatrorcl.info
 0.0.0.0 codexal.co
+0.0.0.0 codica.info
 0.0.0.0 codigofuente.info
 0.0.0.0 coding-laboratory.com
 0.0.0.0 codmcp.com
@@ -11641,6 +11735,7 @@
 0.0.0.0 cohezo.io
 0.0.0.0 coin-hive-proxy-ybydcnjgkl.now.sh
 0.0.0.0 coin-stats.com
+0.0.0.0 coinank.top
 0.0.0.0 coinbase-svip.com
 0.0.0.0 coinbase.cm
 0.0.0.0 coinbaseinvestors.ai
@@ -11742,7 +11837,6 @@
 0.0.0.0 comfortdrinkround.world
 0.0.0.0 comfortinnlaytonutah.com
 0.0.0.0 comi-site.website
-0.0.0.0 comicplaycasino.net
 0.0.0.0 comm100.com
 0.0.0.0 comm100.io
 0.0.0.0 commbox.io
@@ -11755,7 +11849,6 @@
 0.0.0.0 commovia.com
 0.0.0.0 commsor.com
 0.0.0.0 commucare.nl
-0.0.0.0 communedediossong.com
 0.0.0.0 communia-collectivites.com
 0.0.0.0 communication-hub.vg
 0.0.0.0 communicationads.net
@@ -11769,6 +11862,7 @@
 0.0.0.0 company-rewards.org
 0.0.0.0 companyinfo.nl
 0.0.0.0 companymessagecenter.com
+0.0.0.0 companystatementrail.shop
 0.0.0.0 comparecycle.com
 0.0.0.0 comparekantoor.nl
 0.0.0.0 compass-nav.info
@@ -11782,6 +11876,7 @@
 0.0.0.0 complianz.io
 0.0.0.0 componentebradesco.vip
 0.0.0.0 compositura.com
+0.0.0.0 compras-ok.com
 0.0.0.0 comprehensiveclaritystation.com
 0.0.0.0 comprehensiveupskillingsphere.com
 0.0.0.0 comptoirdesessentiels.fr
@@ -11816,6 +11911,7 @@
 0.0.0.0 config.ioam.de
 0.0.0.0 config.lrcontent.com
 0.0.0.0 config.mobisage.cn
+0.0.0.0 configurekey.com
 0.0.0.0 confiiraquiiofftodasemana.com
 0.0.0.0 confirm-payments.com
 0.0.0.0 confirmation-advanced-reserv203684.com
@@ -11845,6 +11941,7 @@
 0.0.0.0 connectivnqzityltd.vu
 0.0.0.0 connectme.tool-box.online
 0.0.0.0 connectsb.nl
+0.0.0.0 connecttrade.com
 0.0.0.0 connectwise.com
 0.0.0.0 conneeeccttss-an.click
 0.0.0.0 connessione-sicura.online
@@ -11884,6 +11981,7 @@
 0.0.0.0 consultarenvio.click
 0.0.0.0 consultasituacaofiscal.com
 0.0.0.0 consultawebgov.info
+0.0.0.0 consulting1x1.info
 0.0.0.0 consultingics.com
 0.0.0.0 consultingsolutionsjp.com
 0.0.0.0 consumerinfo.com
@@ -12073,6 +12171,7 @@
 0.0.0.0 coredump.cx
 0.0.0.0 coremedia.cloud
 0.0.0.0 corendonairlines.api.useinsider.com
+0.0.0.0 corenewsnetwork.com
 0.0.0.0 corepack.org
 0.0.0.0 corepayfinance.com
 0.0.0.0 coreprotector.org
@@ -12226,6 +12325,7 @@
 0.0.0.0 creativecasino.ca
 0.0.0.0 creativecommunityinfo.art
 0.0.0.0 creativeeventsnyc.info
+0.0.0.0 creativeflowhub.top
 0.0.0.0 creativehomeprojects.com
 0.0.0.0 creativeon.net
 0.0.0.0 creativesmarketing.com
@@ -12421,6 +12521,7 @@
 0.0.0.0 cta.edu.pe
 0.0.0.0 ctcpb.com
 0.0.0.0 ctd.tn.gov.in
+0.0.0.0 ctgoodjobss.top
 0.0.0.0 ctlottery.org
 0.0.0.0 ctools.nl
 0.0.0.0 ctp-traffic-manager-prod.trafficmanager.net
@@ -12463,7 +12564,6 @@
 0.0.0.0 curoadvies.nl
 0.0.0.0 currencyrobo.shopapps.in
 0.0.0.0 cursillo.eu
-0.0.0.0 cursor-ads.com
 0.0.0.0 cursor.click
 0.0.0.0 cursos-zensara.com
 0.0.0.0 curtiinco.com
@@ -12550,6 +12650,7 @@
 0.0.0.0 czpathos.org
 0.0.0.0 czxiangyue.com
 0.0.0.0 d-o-ads.com
+0.0.0.0 d-track-au.com
 0.0.0.0 d.annarbor.com
 0.0.0.0 d.xinshipu.com
 0.0.0.0 d.yjbys.com
@@ -12591,6 +12692,7 @@
 0.0.0.0 daf.bet
 0.0.0.0 dafabetscasino.com
 0.0.0.0 dafahao.com
+0.0.0.0 daftloginauth.com
 0.0.0.0 dafuweng1888888.icu
 0.0.0.0 dagakl.com
 0.0.0.0 dagamj.com
@@ -12603,6 +12705,7 @@
 0.0.0.0 dagawb.com
 0.0.0.0 dagayg.com
 0.0.0.0 dagobertduckstore.de
+0.0.0.0 dahlerstuttgart.de
 0.0.0.0 dahta.fr
 0.0.0.0 daikinkurumsal.info
 0.0.0.0 dailybenefitspro.com
@@ -12674,6 +12777,7 @@
 0.0.0.0 dasgems.com
 0.0.0.0 dash.sparkloop.app
 0.0.0.0 dashboard.webwinkelkeur.nl
+0.0.0.0 dashboardkraken.com
 0.0.0.0 dashet.com
 0.0.0.0 dashgamein.info
 0.0.0.0 dashly.app
@@ -12714,6 +12818,7 @@
 0.0.0.0 databricks.com
 0.0.0.0 databridgemarketresearch.com
 0.0.0.0 databuddy.cc
+0.0.0.0 databundlegh.shop
 0.0.0.0 datacamp.com
 0.0.0.0 datacenter.engineering
 0.0.0.0 datacentersupport.ph
@@ -12738,6 +12843,7 @@
 0.0.0.0 datadome.co
 0.0.0.0 datadome.monster.com
 0.0.0.0 datadrivenpromotion.com
+0.0.0.0 datadumpgameclub.ph
 0.0.0.0 dataengine.company
 0.0.0.0 dataengineer.sbs
 0.0.0.0 dataexchanger.pl
@@ -12790,6 +12896,7 @@
 0.0.0.0 datarize.ai
 0.0.0.0 datarobot.com
 0.0.0.0 datasanalytics.com
+0.0.0.0 datascentz.in
 0.0.0.0 datasdylotto.space
 0.0.0.0 datasdylotto.us
 0.0.0.0 datasdylotto.website
@@ -12815,6 +12922,7 @@
 0.0.0.0 dataterminus.com
 0.0.0.0 datatracking.ru
 0.0.0.0 datatrics.com
+0.0.0.0 datatv.live
 0.0.0.0 datavare.com
 0.0.0.0 datavenia.pt
 0.0.0.0 dataview.nl
@@ -12846,6 +12954,7 @@
 0.0.0.0 daydreamsonpaper.com
 0.0.0.0 dayeenterprises.co
 0.0.0.0 daylian.com
+0.0.0.0 daynmedia.com
 0.0.0.0 dayoadeyemo.com
 0.0.0.0 dazhonghua.cn
 0.0.0.0 dazn.com
@@ -12853,11 +12962,11 @@
 0.0.0.0 db-ip.com
 0.0.0.0 dbadmin.relais-de-dranse.ch
 0.0.0.0 dbam.dashbida.com
-0.0.0.0 dbbdw.shop
 0.0.0.0 dbestcasino.com
 0.0.0.0 dbextraining.com
 0.0.0.0 dbl19-01.casino
 0.0.0.0 dbncp.com
+0.0.0.0 dbs-bank.net
 0.0.0.0 dbsa-charlotte.org
 0.0.0.0 dbssg.net
 0.0.0.0 dbxtra.com
@@ -12865,6 +12974,7 @@
 0.0.0.0 dc.com
 0.0.0.0 dc.meitustat.com
 0.0.0.0 dc.services.visualstudio.com
+0.0.0.0 dc2028.com
 0.0.0.0 dca-eg.com
 0.0.0.0 dcad.watersoul.com
 0.0.0.0 dchost.com
@@ -12874,7 +12984,6 @@
 0.0.0.0 dcsaascdn.net
 0.0.0.0 dd.iask.cn
 0.0.0.0 dd.iaskgo.com
-0.0.0.0 ddangong.com
 0.0.0.0 ddcustomllc.com
 0.0.0.0 ddgaz0813.com
 0.0.0.0 ddhtek.com
@@ -12905,6 +13014,7 @@
 0.0.0.0 dear-lottery.in
 0.0.0.0 dearlottery.in
 0.0.0.0 dearlottery.tv
+0.0.0.0 deathboundcraft.com
 0.0.0.0 debloatex.com
 0.0.0.0 deboraescobar.com
 0.0.0.0 debounce.io
@@ -12925,6 +13035,7 @@
 0.0.0.0 decorativeconcreteresurfacing.website
 0.0.0.0 decorconstruction.com
 0.0.0.0 decorglassfusion.com
+0.0.0.0 decorhomeitems.info
 0.0.0.0 decouvertesurlenet.fr
 0.0.0.0 decoymail.com
 0.0.0.0 decoymail.net
@@ -12963,6 +13074,7 @@
 0.0.0.0 deinneueszuhause.de
 0.0.0.0 dejabrewnh.com
 0.0.0.0 delar-soft.com
+0.0.0.0 delevent.cc
 0.0.0.0 deleveroo.com
 0.0.0.0 delight-vr.com
 0.0.0.0 deliheritage.com
@@ -13032,6 +13144,7 @@
 0.0.0.0 deportestotal.shop
 0.0.0.0 deposit3fvb.casino
 0.0.0.0 depositwin.com
+0.0.0.0 depredictor.com
 0.0.0.0 der-recycler.de
 0.0.0.0 derbi.football
 0.0.0.0 derby25.dk
@@ -13051,6 +13164,7 @@
 0.0.0.0 derrspecial-onlinedmin.live
 0.0.0.0 derschuetzenhof.de
 0.0.0.0 desacreativegroup.com
+0.0.0.0 desalfandegar-ctt.online
 0.0.0.0 desan.nl
 0.0.0.0 descontosfimdeano.com
 0.0.0.0 desentupidora.pro.br
@@ -13117,6 +13231,7 @@
 0.0.0.0 devsanmaden.com
 0.0.0.0 devscope.io
 0.0.0.0 devtachsales.com
+0.0.0.0 devtunnels.ms
 0.0.0.0 dewacasino334.site
 0.0.0.0 dewapokercore.club
 0.0.0.0 dewapokerrtp.com
@@ -13171,6 +13286,8 @@
 0.0.0.0 diaojj.com
 0.0.0.0 diariolibre.net
 0.0.0.0 dicespincasino.com
+0.0.0.0 dichvunhantien.com
+0.0.0.0 dichvuquocte.net
 0.0.0.0 dickfordays.com
 0.0.0.0 dicloak.com
 0.0.0.0 dicverse.com
@@ -13230,6 +13347,7 @@
 0.0.0.0 digitalriver.com
 0.0.0.0 digitalrushcapital.com
 0.0.0.0 digitalsignal365.pro
+0.0.0.0 digitalsphere-llc.com
 0.0.0.0 digitalstores.net
 0.0.0.0 digitaltrafwwrficsystems.vu
 0.0.0.0 digitalwindow.com
@@ -13278,6 +13396,8 @@
 0.0.0.0 discovery.meethue.com
 0.0.0.0 discoverystudio.bio
 0.0.0.0 discoveryvideos.org
+0.0.0.0 discus.cyou
+0.0.0.0 discus.vip
 0.0.0.0 discussionbedpencil.click
 0.0.0.0 diseazhjw.cloud
 0.0.0.0 diskstation.eu
@@ -13308,6 +13428,7 @@
 0.0.0.0 divibib.com
 0.0.0.0 divine.casino
 0.0.0.0 divinecaregiver.com
+0.0.0.0 diwali-wish.family
 0.0.0.0 diyhousefirstaid.com
 0.0.0.0 diyprojectsforhome.com
 0.0.0.0 djbet.casino
@@ -13317,11 +13438,9 @@
 0.0.0.0 djsmoothholy.com
 0.0.0.0 djsresearch.com
 0.0.0.0 djtibetpig.com
-0.0.0.0 dk-31431941.sbs
-0.0.0.0 dk-9431941.sbs
-0.0.0.0 dk-fk6284gc.sbs
 0.0.0.0 dk-kupno562399.lol
 0.0.0.0 dk-oferta729413.sbs
+0.0.0.0 dk-oferta9157.sbs
 0.0.0.0 dk11casino.com
 0.0.0.0 dkk5.casino
 0.0.0.0 dknrtp.click
@@ -13355,6 +13474,7 @@
 0.0.0.0 dnbtlink.com
 0.0.0.0 dnctlaw.com
 0.0.0.0 dndair.com
+0.0.0.0 dnow.top
 0.0.0.0 dns-report.com
 0.0.0.0 dnsalias.net
 0.0.0.0 dnsalias.org
@@ -13370,7 +13490,6 @@
 0.0.0.0 dnsv1.com
 0.0.0.0 dntfctn.com
 0.0.0.0 dnzapping.com
-0.0.0.0 dobark324.cfd
 0.0.0.0 dobeqnesmot.cc
 0.0.0.0 dobnews.net
 0.0.0.0 dobre-pozycjonowanie.pl
@@ -13401,6 +13520,8 @@
 0.0.0.0 document24acces.com
 0.0.0.0 document360.io
 0.0.0.0 documentcloudlink.com
+0.0.0.0 documentsec.com
+0.0.0.0 documentsec.online
 0.0.0.0 documentspartage.com
 0.0.0.0 docusign-verify.co
 0.0.0.0 docusine.com
@@ -13426,11 +13547,11 @@
 0.0.0.0 dollarstap.com
 0.0.0.0 dollycasino.com
 0.0.0.0 dom-levickih.ru
+0.0.0.0 domae-trs.club
 0.0.0.0 domain-renewbillingnotice.com
 0.0.0.0 domain-verify.com
 0.0.0.0 domain.aishengji.com
 0.0.0.0 dombyta.moscow
-0.0.0.0 domena788944.shop
 0.0.0.0 domesmarketing.com
 0.0.0.0 domidata.ai
 0.0.0.0 dominion.pk
@@ -13464,7 +13585,7 @@
 0.0.0.0 donutclients.net
 0.0.0.0 donutclients.org
 0.0.0.0 donutclients.st
-0.0.0.0 donutclients.top
+0.0.0.0 donutclientsmods.xyz
 0.0.0.0 donutdupe.com
 0.0.0.0 donutpot.com
 0.0.0.0 donutsmpcheats.org
@@ -13543,6 +13664,7 @@
 0.0.0.0 dpmonline.com
 0.0.0.0 dpns-notifications.com
 0.0.0.0 dpvmx.com
+0.0.0.0 dpwords.com
 0.0.0.0 dq87771.com
 0.0.0.0 dr-bet-casino.com
 0.0.0.0 dr-habitat.fr
@@ -13567,6 +13689,7 @@
 0.0.0.0 drakonn.it
 0.0.0.0 draperanddressmaker.com
 0.0.0.0 drasw.club
+0.0.0.0 dravorian.vip
 0.0.0.0 draw.casino
 0.0.0.0 draximenarosero.com
 0.0.0.0 draxioncapital.com
@@ -13576,18 +13699,21 @@
 0.0.0.0 drddental.hu
 0.0.0.0 drdingle.com
 0.0.0.0 drdwy.com
-0.0.0.0 dreal-xpressdeliverys.com
 0.0.0.0 dream-vegas-casino.com
 0.0.0.0 dreambet.casino
 0.0.0.0 dreambot.cc
 0.0.0.0 dreambot.info
 0.0.0.0 dreamcasino.live
+0.0.0.0 dreamclickarena.vip
 0.0.0.0 dreamdata.cloud
 0.0.0.0 dreamdata.io
 0.0.0.0 dreamfull.cn
 0.0.0.0 dreamlab.pl
+0.0.0.0 dreamlife-realestate.gr
+0.0.0.0 dreammarketspace.top
 0.0.0.0 dreamteamworks.com
 0.0.0.0 dreamwealthrealty.com
+0.0.0.0 dreamweddingcard.com
 0.0.0.0 dreamzcasino-fi.com
 0.0.0.0 dreamzcasino.fi
 0.0.0.0 dreamzcasino.io
@@ -13659,7 +13785,6 @@
 0.0.0.0 dstatbots.win
 0.0.0.0 dsw0trk.com
 0.0.0.0 dt61.net
-0.0.0.0 dt68-vn.net
 0.0.0.0 dtaxsolutions.com
 0.0.0.0 dtcujxy.com
 0.0.0.0 dtempurl.com
@@ -13675,6 +13800,7 @@
 0.0.0.0 dubaicasinobonuses.com
 0.0.0.0 dubailuxuryescape.com
 0.0.0.0 dubaiseo.expert
+0.0.0.0 dubaisouth.ae
 0.0.0.0 duboiscollege.com
 0.0.0.0 dubox.com
 0.0.0.0 duckdns.org
@@ -13682,7 +13808,6 @@
 0.0.0.0 dudaone.com
 0.0.0.0 dudespincasino.at
 0.0.0.0 duelbitscasino.org
-0.0.0.0 duelz-casino.org
 0.0.0.0 duelzcasino.net
 0.0.0.0 duemineral.uk
 0.0.0.0 dugovicova.sk
@@ -13805,7 +13930,6 @@
 0.0.0.0 dzima.mk
 0.0.0.0 dzwater.org
 0.0.0.0 e-10192.adzerk.net
-0.0.0.0 e-89765.xyz
 0.0.0.0 e-a.casino
 0.0.0.0 e-chailan.bid
 0.0.0.0 e-chailan.fun
@@ -13826,6 +13950,7 @@
 0.0.0.0 e-spirit.com
 0.0.0.0 e-store.world
 0.0.0.0 e-survey.go.jp
+0.0.0.0 e-track-au.com
 0.0.0.0 e-wl.com
 0.0.0.0 e.fletcher.nl
 0.0.0.0 e.infogram.com
@@ -13896,7 +14021,6 @@
 0.0.0.0 easyquote.pw
 0.0.0.0 easysol.net
 0.0.0.0 eatly.nl
-0.0.0.0 eatsconnectwork.com
 0.0.0.0 eazeapps.io
 0.0.0.0 eazysitebuilder.com
 0.0.0.0 ebanko.casino
@@ -13920,6 +14044,7 @@
 0.0.0.0 ebuydepot.com
 0.0.0.0 ec-clubmiles.vip
 0.0.0.0 ec.cc
+0.0.0.0 ec21hk.top
 0.0.0.0 ecampaignstats.com
 0.0.0.0 ecardwidget.com
 0.0.0.0 ecasino.cz
@@ -14028,6 +14153,7 @@
 0.0.0.0 edukati.my.id
 0.0.0.0 edutrackph.cloud
 0.0.0.0 edvge.tattoo
+0.0.0.0 eebazzars.com
 0.0.0.0 eecoleshinaweline.com
 0.0.0.0 eemo-share.dev
 0.0.0.0 eempien.nl
@@ -14056,12 +14182,10 @@
 0.0.0.0 egtwendy.nl
 0.0.0.0 eguiluz.es
 0.0.0.0 egykey.com
-0.0.0.0 egyptanimals.com
 0.0.0.0 egyptiancottonbedding.net
 0.0.0.0 ehcx.cn
 0.0.0.0 ehelp.prometric.com
 0.0.0.0 ehgedv.com
-0.0.0.0 ehgs.net
 0.0.0.0 ehhuttonins.com
 0.0.0.0 ehn8u9.info
 0.0.0.0 ehomestore.pk
@@ -14209,8 +14333,9 @@
 0.0.0.0 elon-casino-top.com
 0.0.0.0 elonbetfuncasino.com
 0.0.0.0 eloqua.com
-0.0.0.0 elroyale-casino.com
+0.0.0.0 elrneba.com
 0.0.0.0 elroyalecasino.com
+0.0.0.0 elster-datenerneuerung.cc
 0.0.0.0 eltiempo.es
 0.0.0.0 eltransistorgranada.com
 0.0.0.0 elvaruno.com
@@ -14224,6 +14349,7 @@
 0.0.0.0 email-zoom.com
 0.0.0.0 email.awscloud.com
 0.0.0.0 email.cgroup.online
+0.0.0.0 email.correo.uni.edu.gt
 0.0.0.0 email.designmynight.com
 0.0.0.0 email.onvz.nl
 0.0.0.0 email2.oxxio.nl
@@ -14322,7 +14448,6 @@
 0.0.0.0 energycasino.com
 0.0.0.0 energycasino71.com
 0.0.0.0 energycasino72.com
-0.0.0.0 energycasinos.io
 0.0.0.0 energycasinos.net
 0.0.0.0 energycasinos.org
 0.0.0.0 energyhealingzone.com
@@ -14427,7 +14552,6 @@
 0.0.0.0 epsilon-sec.com
 0.0.0.0 epsilon.com
 0.0.0.0 epsilonsystems.net
-0.0.0.0 epsinf.com
 0.0.0.0 epstexsecutor.com
 0.0.0.0 epura.nl
 0.0.0.0 epverse.net
@@ -14442,6 +14566,7 @@
 0.0.0.0 equinsaparking.com
 0.0.0.0 equipnet.com
 0.0.0.0 equitystory.com
+0.0.0.0 eqvwbiddkeiyrawde.org
 0.0.0.0 ercajchain.com
 0.0.0.0 erdin1.com
 0.0.0.0 erfgoeddriehoefijzers.nl
@@ -14471,16 +14596,20 @@
 0.0.0.0 eset.com
 0.0.0.0 esignindocuid.com
 0.0.0.0 esogetics.com
+0.0.0.0 esora.top
 0.0.0.0 esoterischewebwinkel.nl
+0.0.0.0 esou.bond
 0.0.0.0 espace-clientfrcom.com
 0.0.0.0 espace-clients-prime.com
 0.0.0.0 espace-essais-prime-video.com
 0.0.0.0 espace-recouvrement.com
 0.0.0.0 espacebus.com
 0.0.0.0 espaceducoeur.com
+0.0.0.0 espaces-client.com
 0.0.0.0 espaces-primes-video-essais.com
 0.0.0.0 espacesecu-tehna.com
 0.0.0.0 espaciocf.de
+0.0.0.0 especialistajuridico.digital
 0.0.0.0 esputnik.com
 0.0.0.0 essaywritingservice.site
 0.0.0.0 essential-apps.com
@@ -14504,7 +14633,6 @@
 0.0.0.0 et9.casino
 0.0.0.0 etenx.com
 0.0.0.0 eterno.com
-0.0.0.0 eth-trz.com
 0.0.0.0 eth.link
 0.0.0.0 ethanhartyblacksmith.com
 0.0.0.0 ethcasino.io
@@ -14581,10 +14709,13 @@
 0.0.0.0 evaluationkit.com
 0.0.0.0 event-en.com
 0.0.0.0 event-en.de
+0.0.0.0 event-pick.com
 0.0.0.0 event-scatter.net
+0.0.0.0 event-x.cc
 0.0.0.0 eventbid.net
 0.0.0.0 eventcp.pro
 0.0.0.0 eventivite.link
+0.0.0.0 eventmex.com
 0.0.0.0 events.mix.com
 0.0.0.0 events.taylorandfrancis.com
 0.0.0.0 eventshouse.app
@@ -14649,6 +14780,7 @@
 0.0.0.0 exchangeratesapi.io
 0.0.0.0 exchangezone.xyz
 0.0.0.0 exchbet365.live
+0.0.0.0 exec-roblox.com
 0.0.0.0 exec-roblox.info
 0.0.0.0 execoaudit.com
 0.0.0.0 execs.com
@@ -14668,6 +14800,7 @@
 0.0.0.0 expertassist.top
 0.0.0.0 expertbeacon.com
 0.0.0.0 expertise.ai
+0.0.0.0 experts-prevoyance.com
 0.0.0.0 exploratio.nl
 0.0.0.0 explorationdujour.fr
 0.0.0.0 explorecdn.ru
@@ -14686,7 +14819,6 @@
 0.0.0.0 external.simpleanalytics.com
 0.0.0.0 extra-casino2.com
 0.0.0.0 extrakits.com
-0.0.0.0 extravegascasino.com
 0.0.0.0 extravpn.info
 0.0.0.0 extreme-karting.ru
 0.0.0.0 exvrn.com
@@ -14722,6 +14854,7 @@
 0.0.0.0 ezcash96.casino
 0.0.0.0 ezcash99.casino
 0.0.0.0 ezcashcasino.com
+0.0.0.0 ezdata88.com
 0.0.0.0 ezhj2znh069c.com
 0.0.0.0 ezmarketz.com
 0.0.0.0 eznow4u.info
@@ -14732,7 +14865,9 @@
 0.0.0.0 ezzigo.com
 0.0.0.0 ezzzyy.de
 0.0.0.0 f-change.cc
+0.0.0.0 f-track-au.com
 0.0.0.0 f.kinja-static.com
+0.0.0.0 f0undersfirm.com
 0.0.0.0 f11-ads.net
 0.0.0.0 f11.casino
 0.0.0.0 f19.casino
@@ -14753,7 +14888,6 @@
 0.0.0.0 f5xam.top
 0.0.0.0 f60.casino
 0.0.0.0 f60c.top
-0.0.0.0 f60e.top
 0.0.0.0 f62.casino
 0.0.0.0 f64.casino
 0.0.0.0 f68.casino
@@ -14797,6 +14931,7 @@
 0.0.0.0 facebookloginuser-watcharticle.ph
 0.0.0.0 facebookloginuser-watchhack2.ph
 0.0.0.0 facebookloginwritingtest37.ph
+0.0.0.0 facebookpage-noreplycenter.com
 0.0.0.0 facebooksupportphoneverifyverification2ph.ph
 0.0.0.0 facebooksupportwatchteamphonewatchphone.ph
 0.0.0.0 facebooktimelineboostadvertisingagency57.ph
@@ -14805,6 +14940,9 @@
 0.0.0.0 faceitanalytics.com
 0.0.0.0 faceless-reels.pro
 0.0.0.0 faceorkut.com
+0.0.0.0 faceupcoffee.top
+0.0.0.0 facilidadesempresa.info
+0.0.0.0 facilidadesempresa.pro
 0.0.0.0 facilities-communications.com
 0.0.0.0 facilities-information.com
 0.0.0.0 facmks.com
@@ -14851,6 +14989,7 @@
 0.0.0.0 falsafekonkour.site
 0.0.0.0 fambetscasino.com
 0.0.0.0 family-service.online
+0.0.0.0 familyaddons.org
 0.0.0.0 familyorbit.com
 0.0.0.0 familysearch.org
 0.0.0.0 familytreedna.com
@@ -14918,6 +15057,7 @@
 0.0.0.0 favs.oneweb.ingka.com
 0.0.0.0 faxtronics.com
 0.0.0.0 fazbetkade.com
+0.0.0.0 fb.watch
 0.0.0.0 fbaallstars.com
 0.0.0.0 fbc.wcfbc.net
 0.0.0.0 fbflipper.com
@@ -14948,6 +15088,7 @@
 0.0.0.0 feedback-ekomi.com
 0.0.0.0 feedback.brainwash-kappers.nl
 0.0.0.0 feedback.closealert.com
+0.0.0.0 feedback.gettrade.ai
 0.0.0.0 feedback.mail.goto.com
 0.0.0.0 feedbackcompany.com
 0.0.0.0 feedbackify.com
@@ -14963,12 +15104,14 @@
 0.0.0.0 feedtrk.com
 0.0.0.0 feg382.casino
 0.0.0.0 fehler.die-partei.net
+0.0.0.0 feidaindy.com
 0.0.0.0 feidalu.com
 0.0.0.0 feierverki.com
 0.0.0.0 feira-agoraveja1.online
 0.0.0.0 feitian001.com
 0.0.0.0 feitmansenpeepee.nl
 0.0.0.0 feixin2.com
+0.0.0.0 feiyang.my
 0.0.0.0 felixfuturenext.com
 0.0.0.0 feltet.dk
 0.0.0.0 femboy.center
@@ -15024,7 +15167,6 @@
 0.0.0.0 fifa90.bet
 0.0.0.0 fifa90bet.casino
 0.0.0.0 fifty.io
-0.0.0.0 fight-club-casino.org
 0.0.0.0 fighttime.ru
 0.0.0.0 figmacat.ru
 0.0.0.0 figmanets.in
@@ -15032,7 +15174,6 @@
 0.0.0.0 figural.pro
 0.0.0.0 fijarresmar.shop
 0.0.0.0 filbetcasinologin.homes
-0.0.0.0 file.name
 0.0.0.0 filebin.net
 0.0.0.0 fileboroo.com
 0.0.0.0 filebound.com
@@ -15042,6 +15183,7 @@
 0.0.0.0 fileforum.com
 0.0.0.0 fileguru.com
 0.0.0.0 filehippo.com
+0.0.0.0 filehost.lol
 0.0.0.0 filehungry.com
 0.0.0.0 filemarblegarden.sbs
 0.0.0.0 filenode.com
@@ -15054,7 +15196,6 @@
 0.0.0.0 files-shpf.mageworx.com
 0.0.0.0 files-storage.su
 0.0.0.0 files.cdn.leadfamly.com
-0.0.0.0 filescenter.cloud
 0.0.0.0 filescloud.pro
 0.0.0.0 fileshareapp.org
 0.0.0.0 filesilo.cloud
@@ -15082,6 +15223,7 @@
 0.0.0.0 financier.com
 0.0.0.0 financna-agencija.si
 0.0.0.0 fincron.com
+0.0.0.0 find-gps-help.info
 0.0.0.0 find-helpcenter.com
 0.0.0.0 find-mylphone.top
 0.0.0.0 findakey.net
@@ -15090,11 +15232,14 @@
 0.0.0.0 findmaps.us
 0.0.0.0 findmassleads.com
 0.0.0.0 findmy-idevice.live
+0.0.0.0 findmycenter.help
 0.0.0.0 findmydevice.click
 0.0.0.0 findmykids.app
 0.0.0.0 findmykids.org
 0.0.0.0 findmylocalizado.com
+0.0.0.0 findmyverifys.help
 0.0.0.0 findresources4me.com
+0.0.0.0 findstatenotary.com
 0.0.0.0 findthatlead.com
 0.0.0.0 fineboost.com
 0.0.0.0 finect.com
@@ -15128,6 +15273,7 @@
 0.0.0.0 firstdep1.casino
 0.0.0.0 firstezkpg.run
 0.0.0.0 firstjob.me
+0.0.0.0 firstlight.ai
 0.0.0.0 firstpromoter.com
 0.0.0.0 firstratezim.com
 0.0.0.0 firststepfloors.com
@@ -15167,7 +15313,6 @@
 0.0.0.0 flawlessgradecheered.com
 0.0.0.0 flazio.online
 0.0.0.0 fleshplants.xyz
-0.0.0.0 fleshproduce.xyz
 0.0.0.0 flexgirlz2000.com
 0.0.0.0 flexible-networks.com
 0.0.0.0 flexireg.net
@@ -15201,6 +15346,7 @@
 0.0.0.0 flodesk.com
 0.0.0.0 flooriscoveringworld.com
 0.0.0.0 floppaclient.com
+0.0.0.0 floppaclient.org
 0.0.0.0 floridabloghealth.us
 0.0.0.0 floridalottery.com
 0.0.0.0 floridarealestate30a.com
@@ -15210,7 +15356,6 @@
 0.0.0.0 flosyr.com
 0.0.0.0 flourish.studio
 0.0.0.0 flow-data-net.com
-0.0.0.0 flow504.cfd
 0.0.0.0 flowcodeapp.com
 0.0.0.0 flowerlofirla.com
 0.0.0.0 flowmailer.com
@@ -15337,7 +15482,6 @@
 0.0.0.0 fortevex.com
 0.0.0.0 fortexp.live
 0.0.0.0 fortgrind.com
-0.0.0.0 fortherbiker.xyz
 0.0.0.0 fortifypros.com
 0.0.0.0 fortking.top
 0.0.0.0 fortmax.live
@@ -15349,6 +15493,7 @@
 0.0.0.0 fortvite.com
 0.0.0.0 forum.admiralx-hqf.top
 0.0.0.0 forumbusinessresearch.com
+0.0.0.0 forumdessports-jp.com
 0.0.0.0 forumit.site
 0.0.0.0 forumresearch.com
 0.0.0.0 forumresearch.nl
@@ -15383,6 +15528,7 @@
 0.0.0.0 fpp.keessmit.nl
 0.0.0.0 fqhjqkfhjkb.com
 0.0.0.0 fqqsf.com
+0.0.0.0 fqtjw.com
 0.0.0.0 fqtra.com
 0.0.0.0 fr-betify-casino.com
 0.0.0.0 fr-casinos-en-ligne.com
@@ -15487,16 +15633,18 @@
 0.0.0.0 freshdesk.com
 0.0.0.0 freshify.click
 0.0.0.0 freshmail.com
+0.0.0.0 freshorbitlane.top
 0.0.0.0 freshpaint.io
 0.0.0.0 freshsales.io
 0.0.0.0 freshshare.com
+0.0.0.0 freshsparkstudio.vip
 0.0.0.0 freshworks.com
 0.0.0.0 fret-rx.com
 0.0.0.0 freunde-der-natur-huefingen.de
+0.0.0.0 frg.im
 0.0.0.0 fri.casino
 0.0.0.0 fridayrollcasino.be
 0.0.0.0 fride.pro
-0.0.0.0 friedli-partner.ch
 0.0.0.0 friendjewel.cfd
 0.0.0.0 friendly.ch
 0.0.0.0 friendly.is
@@ -15564,13 +15712,17 @@
 0.0.0.0 fromfactory.club
 0.0.0.0 frontapp.com
 0.0.0.0 frontdesk.click
+0.0.0.0 frontdeskportal.icu
 0.0.0.0 frontend.adhslx.com
 0.0.0.0 frontend.azino777-dsd.top
 0.0.0.0 frontierintegritys.com
 0.0.0.0 frontify.com
 0.0.0.0 frontnieuws.com
 0.0.0.0 frontrange-bookkeeping.com
+0.0.0.0 froo.com
+0.0.0.0 frooition.com
 0.0.0.0 froponic.com
+0.0.0.0 frostmedicals.com
 0.0.0.0 frozennebularhy.top
 0.0.0.0 frozenwildheart.top
 0.0.0.0 frugeseafoods.com
@@ -15588,6 +15740,7 @@
 0.0.0.0 fs555.casino
 0.0.0.0 fschool.online
 0.0.0.0 fsgiudfgifjd.com
+0.0.0.0 fslfcy.com
 0.0.0.0 fsmmgbfaonmeondrive.com
 0.0.0.0 fsputnik.com
 0.0.0.0 fstrk.net
@@ -15610,6 +15763,7 @@
 0.0.0.0 fuckcasino68.club
 0.0.0.0 fuckfuckcasino.com
 0.0.0.0 fucnm.com
+0.0.0.0 fudgealcove.live
 0.0.0.0 fuesser-immobilien.de
 0.0.0.0 fuettertdasnetz.de
 0.0.0.0 fugaweb.africa
@@ -15640,7 +15794,6 @@
 0.0.0.0 fun88.com
 0.0.0.0 fun88casinoindia.com
 0.0.0.0 funcasinohire.com
-0.0.0.0 funcasinos.org
 0.0.0.0 funchats.ru
 0.0.0.0 fundacionculturalbcb.gob.bo
 0.0.0.0 fundingcore.eu
@@ -15658,6 +15811,7 @@
 0.0.0.0 funnelflux.com
 0.0.0.0 funnelfox.io
 0.0.0.0 funnelfoxinc.com
+0.0.0.0 funnelleasing.com
 0.0.0.0 funneltracker.io
 0.0.0.0 funnygames.nl
 0.0.0.0 funnymap.org
@@ -15670,6 +15824,7 @@
 0.0.0.0 furqanmustafa.com
 0.0.0.0 fuseclick.com
 0.0.0.0 fusedeck.com
+0.0.0.0 fusepump.com
 0.0.0.0 fusion-reach7.com
 0.0.0.0 fusioncasinoplatform.nl
 0.0.0.0 fusionrm.com
@@ -15718,6 +15873,7 @@
 0.0.0.0 fyzadasaving.com
 0.0.0.0 g-captchafestung.sbs
 0.0.0.0 g-casinos.ca
+0.0.0.0 g-track-au.com
 0.0.0.0 g.tbcdn.cn
 0.0.0.0 g00gle.com
 0.0.0.0 g0ki.com
@@ -15733,6 +15889,7 @@
 0.0.0.0 g2.com
 0.0.0.0 g2.ganjing.world
 0.0.0.0 g2crowd.com
+0.0.0.0 g2g.com
 0.0.0.0 g2q3e.cn
 0.0.0.0 g3b9c123.com
 0.0.0.0 g5.lu
@@ -15748,6 +15905,8 @@
 0.0.0.0 ga-dev-tools.google
 0.0.0.0 gaana.com
 0.0.0.0 gabe.hit.gemius.pl
+0.0.0.0 gabengpay.com
+0.0.0.0 gabitroester.com
 0.0.0.0 gadgets.buienradar.nl
 0.0.0.0 gadwhy.com
 0.0.0.0 gaelik.com
@@ -15842,6 +16001,7 @@
 0.0.0.0 ganpatimatrimonial.com
 0.0.0.0 gansportsbookstage.com
 0.0.0.0 ganuneasasi.xyz
+0.0.0.0 gapgroups.com
 0.0.0.0 gapidriver.com
 0.0.0.0 garage2global.com
 0.0.0.0 garagepark.nl
@@ -15850,8 +16010,8 @@
 0.0.0.0 gardencityclub.com
 0.0.0.0 gardenworkflowhub.garden
 0.0.0.0 garena.com
+0.0.0.0 garenaind.com
 0.0.0.0 gargale-law.com
-0.0.0.0 gargona.cash
 0.0.0.0 garilla-casino-ru.com
 0.0.0.0 garilla-casino.ru
 0.0.0.0 garrigin.com
@@ -15869,6 +16029,7 @@
 0.0.0.0 gateway001kir.com
 0.0.0.0 gatewaycasinos.com
 0.0.0.0 gatewayentry.com
+0.0.0.0 gatewaynet.site
 0.0.0.0 gavaedfagahe.xyz
 0.0.0.0 gb.net
 0.0.0.0 gb2.casino
@@ -15876,7 +16037,6 @@
 0.0.0.0 gbinsta.cc
 0.0.0.0 gbkilt.com
 0.0.0.0 gblock.app
-0.0.0.0 gboogl.com
 0.0.0.0 gbppromote.site
 0.0.0.0 gbr.zone
 0.0.0.0 gbrid.tattoo
@@ -15917,23 +16077,22 @@
 0.0.0.0 geili.co
 0.0.0.0 gelacy.app
 0.0.0.0 geldloterijen.nl
+0.0.0.0 geliang.top
 0.0.0.0 gem90bet.com
 0.0.0.0 gemaba-mbh.de
 0.0.0.0 gemaltodigitalbankingidcloud.com
 0.0.0.0 gembet.live
 0.0.0.0 gemchange.com
 0.0.0.0 gemimi-ads.com
-0.0.0.0 gemini-ads-ai.com
 0.0.0.0 gemini-ads-invite.com
 0.0.0.0 gemini-ads-team.com
 0.0.0.0 gemini-ads.ai
 0.0.0.0 gemini-beta-invitations.com
 0.0.0.0 gemini-beta-invites.com
 0.0.0.0 gemini-business.com
-0.0.0.0 gemini-google-ads.com
-0.0.0.0 gemini-invitation.com
 0.0.0.0 gemini-invitations.com
 0.0.0.0 gemini.com
+0.0.0.0 geminiams.com
 0.0.0.0 geminicasino.com
 0.0.0.0 geminihospitality.in
 0.0.0.0 geminilaunch.com
@@ -15954,7 +16113,6 @@
 0.0.0.0 geniee.com
 0.0.0.0 genieegroup.com
 0.0.0.0 geniussports.com
-0.0.0.0 gennini-ads.com
 0.0.0.0 gentags.net
 0.0.0.0 genting-casino.io
 0.0.0.0 gentingcasino.es
@@ -15998,6 +16156,7 @@
 0.0.0.0 gercel.app
 0.0.0.0 gerenciasuporte.cfd
 0.0.0.0 gerente-chatempresa.app
+0.0.0.0 gerentexgerenciador.online
 0.0.0.0 gerlace.com
 0.0.0.0 germancasinobonuses.com
 0.0.0.0 germany-casino.com
@@ -16006,6 +16165,7 @@
 0.0.0.0 gesecole.net
 0.0.0.0 gestaodeempresas.info
 0.0.0.0 gestationsdiabetes.com
+0.0.0.0 gestion-mon-abonnement.com
 0.0.0.0 gestionadocs.me
 0.0.0.0 gestionsegalz.com
 0.0.0.0 gestmax.eu
@@ -16104,7 +16264,6 @@
 0.0.0.0 getsysmonitor.top
 0.0.0.0 getsystembridge.top
 0.0.0.0 gettalloway.com
-0.0.0.0 gettingheadfromduckysmom.st
 0.0.0.0 gettrack.my
 0.0.0.0 gettrackify.com
 0.0.0.0 getui.cn
@@ -16158,18 +16317,19 @@
 0.0.0.0 ggresp.com
 0.0.0.0 ggsrv.com
 0.0.0.0 ggstandoff.online
-0.0.0.0 gh02391212-gf340.help
 0.0.0.0 gh90.casino
 0.0.0.0 ghabovethec.info
 0.0.0.0 ghbtns.com
 0.0.0.0 ghdnsserverns.beer
 0.0.0.0 ghisler.com
 0.0.0.0 ghonline.net
+0.0.0.0 ghost-new-live.ink
 0.0.0.0 ghostaudit.io
 0.0.0.0 ghostboard.io
 0.0.0.0 ghostclient.net
 0.0.0.0 ghostdelete.com
 0.0.0.0 ghostmonitor.com
+0.0.0.0 ghostynetworks.com
 0.0.0.0 ghotkshop.com
 0.0.0.0 ght.casino
 0.0.0.0 giantin.com
@@ -16308,6 +16468,7 @@
 0.0.0.0 gloryhaven.org
 0.0.0.0 glowcasinogo.com
 0.0.0.0 glowing-van.prefinery.com
+0.0.0.0 glowstoryzone.top
 0.0.0.0 glp8.net
 0.0.0.0 glutenfreeroads.com
 0.0.0.0 glutoes.com
@@ -16324,6 +16485,7 @@
 0.0.0.0 gnanavrikshajk.com
 0.0.0.0 gnosis.io
 0.0.0.0 gnosischain.com
+0.0.0.0 gnotpay.com
 0.0.0.0 gnulahd.nu
 0.0.0.0 go-xlr.com
 0.0.0.0 go.bishopfox.com
@@ -16356,6 +16518,7 @@
 0.0.0.0 goaliran.ir
 0.0.0.0 goatedcollection.com
 0.0.0.0 goatzcasino.no
+0.0.0.0 gobeast.bet
 0.0.0.0 gobgem.com
 0.0.0.0 gobitcoin.info
 0.0.0.0 gobrowsi.com
@@ -16364,9 +16527,9 @@
 0.0.0.0 godatafeed.com
 0.0.0.0 godlike.host
 0.0.0.0 gododds.com
-0.0.0.0 godofthunder.st
 0.0.0.0 goedbegin.nl
 0.0.0.0 goeuro.com
+0.0.0.0 gofunspohk.top
 0.0.0.0 gogasurguladze.com
 0.0.0.0 gogetter24.ru
 0.0.0.0 gogocasino.com
@@ -16457,13 +16620,14 @@
 0.0.0.0 goodmetrics.io
 0.0.0.0 goodnfortunes.com
 0.0.0.0 goododeqvip.com
+0.0.0.0 goodsales-service.com
 0.0.0.0 goodvibescasino.com
 0.0.0.0 goodwincasino.org
 0.0.0.0 goodworld.me
 0.0.0.0 googemeet.online
 0.0.0.0 googiehost.com
-0.0.0.0 google-ads-sync.com
 0.0.0.0 google-analytics-s3.com
+0.0.0.0 google-playst.click
 0.0.0.0 googleadmob.com
 0.0.0.0 googleads.com
 0.0.0.0 googlecommerce.com
@@ -16506,9 +16670,11 @@
 0.0.0.0 gov-sp.com
 0.0.0.0 gov-xnui.com
 0.0.0.0 govazex.com
+0.0.0.0 gover.top
 0.0.0.0 governmentyard.cfd
 0.0.0.0 govgift.com
 0.0.0.0 govids.net
+0.0.0.0 goviiv.click
 0.0.0.0 govj.one
 0.0.0.0 govor.elkander.nl
 0.0.0.0 govtocki.shop
@@ -16535,6 +16701,7 @@
 0.0.0.0 gracenote.com
 0.0.0.0 graduateoutcomes.ac.uk
 0.0.0.0 graindata.com
+0.0.0.0 grainpathlab.shop
 0.0.0.0 grams-casino.com
 0.0.0.0 grams-casino.nl
 0.0.0.0 grams-slot.com
@@ -16564,6 +16731,7 @@
 0.0.0.0 grandseosite91.shop
 0.0.0.0 grandwest-casino.com
 0.0.0.0 grandwin30279.com
+0.0.0.0 granometrics.io
 0.0.0.0 gransinoscasino.nl
 0.0.0.0 grantexx.com
 0.0.0.0 grany-center.org
@@ -16599,6 +16767,7 @@
 0.0.0.0 greencheckverified.com
 0.0.0.0 greeninme.com
 0.0.0.0 greenlightdlstribution.com
+0.0.0.0 greenseedcare.com
 0.0.0.0 greensfh.com
 0.0.0.0 greenshire.pro
 0.0.0.0 greentour.su
@@ -16615,7 +16784,6 @@
 0.0.0.0 griffoncasinoslots.com
 0.0.0.0 grigora.app
 0.0.0.0 grillmasterchef.com
-0.0.0.0 grillnode.com
 0.0.0.0 grillrecipespro.com
 0.0.0.0 grimwardens.com
 0.0.0.0 grincool.xyz
@@ -16634,7 +16802,9 @@
 0.0.0.0 groot.mailerlite.com
 0.0.0.0 gropulse.com
 0.0.0.0 grorriner.com
+0.0.0.0 grosir.top
 0.0.0.0 groundtruthdata.xyz
+0.0.0.0 group-brt.cc
 0.0.0.0 group-ib.ru
 0.0.0.0 groupe-casino.fr
 0.0.0.0 grouponedeals.com
@@ -16656,6 +16826,7 @@
 0.0.0.0 grundschule-hofeck.de
 0.0.0.0 grupalet.com
 0.0.0.0 grupaonet.pl
+0.0.0.0 grupatrakcja.com
 0.0.0.0 grupocaprem.com
 0.0.0.0 grupoelede.com
 0.0.0.0 grupoexter.eu
@@ -16663,7 +16834,6 @@
 0.0.0.0 grupoimpaktu.ao
 0.0.0.0 grupoinde.com
 0.0.0.0 gruporogy.ec
-0.0.0.0 gruposaria.com
 0.0.0.0 gruzdeva.online
 0.0.0.0 grytics.com
 0.0.0.0 gryxa.com
@@ -16679,7 +16849,6 @@
 0.0.0.0 gsmtoolpack.com
 0.0.0.0 gsmunlock.net
 0.0.0.0 gsn.com
-0.0.0.0 gsool.space
 0.0.0.0 gsool.xyz
 0.0.0.0 gsoolg.com
 0.0.0.0 gsoosl.xyz
@@ -16720,6 +16889,7 @@
 0.0.0.0 gtvads.com
 0.0.0.0 gu.cc
 0.0.0.0 guach.net
+0.0.0.0 guangtui.net
 0.0.0.0 guangzhuiyuan.com
 0.0.0.0 guardiancapitalway.com
 0.0.0.0 guardiangrowthfunding.com
@@ -16732,6 +16902,7 @@
 0.0.0.0 guerin-services.fr
 0.0.0.0 guessgooseberries.com
 0.0.0.0 guestconfirmdetails.com
+0.0.0.0 guestconnecthouse.com
 0.0.0.0 guesytrsrv-pagina.com
 0.0.0.0 guidashu.com
 0.0.0.0 guide-casino.com
@@ -16764,7 +16935,6 @@
 0.0.0.0 gxadvisor.com
 0.0.0.0 gxmblecasino.com
 0.0.0.0 gxmblecasino.io
-0.0.0.0 gxnnlxzs.com
 0.0.0.0 gxoosl.com
 0.0.0.0 gxspincasino-nl.com
 0.0.0.0 gy6.casino
@@ -16778,8 +16948,10 @@
 0.0.0.0 gzqdmz.com
 0.0.0.0 gztxyy.com
 0.0.0.0 h-e2rx9467jt.vip
+0.0.0.0 h-track-au.com
 0.0.0.0 h3maxturbo.pro
 0.0.0.0 h42l.top
+0.0.0.0 h4dq5hv.cn
 0.0.0.0 h57365.cc
 0.0.0.0 habbit.net
 0.0.0.0 habbowidgets.com
@@ -16845,6 +17017,7 @@
 0.0.0.0 happy-entertainment-llc.com
 0.0.0.0 happyasasandboy.com
 0.0.0.0 happybet.de
+0.0.0.0 happybrandlane.top
 0.0.0.0 happycasino.se
 0.0.0.0 happyelements.com
 0.0.0.0 happyjokerscasino.at
@@ -16883,6 +17056,7 @@
 0.0.0.0 hatech.dev
 0.0.0.0 hatfieldhouseonhibernia.com
 0.0.0.0 hatix.store
+0.0.0.0 hauszumiete.icu
 0.0.0.0 havasmediagroup.com
 0.0.0.0 haven-post.com
 0.0.0.0 hawaslilaw.com
@@ -16909,12 +17083,15 @@
 0.0.0.0 hblnpyj.com
 0.0.0.0 hbsclubindia.com
 0.0.0.0 hbsproxy.info
+0.0.0.0 hbweb.icu
 0.0.0.0 hc.nl
+0.0.0.0 hcfinance.org
 0.0.0.0 hcnyecom.com
 0.0.0.0 hcoinbase.com
 0.0.0.0 hcrogerss.com
 0.0.0.0 hdboxapps.top
 0.0.0.0 hdcelebritynude.com
+0.0.0.0 hddecorating.com
 0.0.0.0 hddy1.com
 0.0.0.0 hdfdsi84j3h.top
 0.0.0.0 hdmg57.cc
@@ -16977,9 +17154,11 @@
 0.0.0.0 hellpdesk.net
 0.0.0.0 hellywood.ru
 0.0.0.0 help-desk-get.top
+0.0.0.0 help-fml-located.live
 0.0.0.0 help-maxis.shop
 0.0.0.0 help-your-account.com
 0.0.0.0 help4casino.com
+0.0.0.0 helpagecanada.ca
 0.0.0.0 helpdesk-bmc.com
 0.0.0.0 helpdesk-call.com
 0.0.0.0 helpdesk-s1x.com
@@ -17004,13 +17183,13 @@
 0.0.0.0 hensonracingengines.com
 0.0.0.0 hentai2read.asia
 0.0.0.0 hentaitracking.com
+0.0.0.0 hequicom.com
 0.0.0.0 herbalive.org
 0.0.0.0 herdenkingsuitgifte.nl
 0.0.0.0 here-for-more.info
 0.0.0.0 here.now
 0.0.0.0 herefish.com
 0.0.0.0 heritagealliedfinance.com
-0.0.0.0 heritageprivate.cc
 0.0.0.0 heritiages.org
 0.0.0.0 hero-spincasino.com
 0.0.0.0 hero111.online
@@ -17060,7 +17239,9 @@
 0.0.0.0 hfgrgjht.com
 0.0.0.0 hfjuki.com
 0.0.0.0 hflhr.com
+0.0.0.0 hflubfg.com
 0.0.0.0 hfsteel.net
+0.0.0.0 hg0-q-nuu0fy8vm5a.lol
 0.0.0.0 hg039.cc
 0.0.0.0 hgame.com
 0.0.0.0 hgc-cf-cache-1.svonm.com
@@ -17070,6 +17251,7 @@
 0.0.0.0 hh6666.com
 0.0.0.0 hhalo.tattoo
 0.0.0.0 hhjcpa.com
+0.0.0.0 hhtagg.cn
 0.0.0.0 hi-lo.bet
 0.0.0.0 hi686.com
 0.0.0.0 hi760.com
@@ -17104,6 +17286,7 @@
 0.0.0.0 hightidesuffolk.com
 0.0.0.0 hightouch.com
 0.0.0.0 highwayonboarding.net
+0.0.0.0 higneer.ovh
 0.0.0.0 higoksbupwou.com
 0.0.0.0 higuchi-ph.vn
 0.0.0.0 hikaricswidget.com
@@ -17114,6 +17297,7 @@
 0.0.0.0 hilabel.nl
 0.0.0.0 hildaterpstra.nl
 0.0.0.0 hilfe-telekom.de
+0.0.0.0 hillcrestlogin.com
 0.0.0.0 hillocasino-suomi.com
 0.0.0.0 himera-search-bot.com
 0.0.0.0 himera-search.club
@@ -17137,6 +17321,7 @@
 0.0.0.0 hiringamazonsp.com
 0.0.0.0 hiringamzss.com
 0.0.0.0 hirlevel.mostjoaron.hu
+0.0.0.0 historicos.cl
 0.0.0.0 hit-360.com
 0.0.0.0 hit4.bet
 0.0.0.0 hitcounter.ru
@@ -17169,6 +17354,7 @@
 0.0.0.0 hk2.casino
 0.0.0.0 hk9600.com
 0.0.0.0 hl.upscore.com
+0.0.0.0 hlbike1954.top
 0.0.0.0 hlstester.com
 0.0.0.0 hm.inq.com
 0.0.0.0 hm.ru
@@ -17178,13 +17364,11 @@
 0.0.0.0 hmttoly.com
 0.0.0.0 hmyangshengji.com
 0.0.0.0 hnasd.com
-0.0.0.0 hnfjkg6fjkg9.rest
 0.0.0.0 hnjiangyi.com
 0.0.0.0 hnk-capljina.com
 0.0.0.0 hnol.net
 0.0.0.0 hnospascualfadon.com
 0.0.0.0 hntbzd.com
-0.0.0.0 hnxhzsw.com
 0.0.0.0 hnyny.com
 0.0.0.0 hoaivt.com
 0.0.0.0 hobby-site.com
@@ -17262,6 +17446,7 @@
 0.0.0.0 honey.io
 0.0.0.0 honeybadger.io
 0.0.0.0 honeybuy.com
+0.0.0.0 honeycharmbox.com
 0.0.0.0 honeymoney-casino-031e1.top
 0.0.0.0 honeymoney-casino-0y4e6.top
 0.0.0.0 honeymoney-casino-10eor.top
@@ -17289,6 +17474,7 @@
 0.0.0.0 host-care.com
 0.0.0.0 host-coinbase.com
 0.0.0.0 hosted.okayanalytics.com
+0.0.0.0 hostedbyfps.com
 0.0.0.0 hostedemail.com
 0.0.0.0 hostel.town
 0.0.0.0 hoster-kg.com
@@ -17373,6 +17559,7 @@
 0.0.0.0 hstn.me
 0.0.0.0 hstps.sbs
 0.0.0.0 htjsk.com
+0.0.0.0 html.cafe
 0.0.0.0 htps-www-roblox.co
 0.0.0.0 htrrg8trk.com
 0.0.0.0 http-inputs-itv.splunkcloud.com
@@ -17387,7 +17574,6 @@
 0.0.0.0 https-wvvw--roblox.co
 0.0.0.0 https-www-roblox.com
 0.0.0.0 https-wwwv-roblox.co
-0.0.0.0 httpsofficial-pl.sbs
 0.0.0.0 httpss--roblox.co
 0.0.0.0 hu-manity.co
 0.0.0.0 huahuaka.com
@@ -17452,12 +17638,10 @@
 0.0.0.0 huuugecasino.com
 0.0.0.0 huya.com
 0.0.0.0 huzur.de
-0.0.0.0 hvabuzujvbnm.info
 0.0.0.0 hvacpik.com
 0.0.0.0 hvacr.cn
 0.0.0.0 hw-p2p-pull.video-voip.com
 0.0.0.0 hw.com
-0.0.0.0 hwtrd.top
 0.0.0.0 hxnxajp.club
 0.0.0.0 hxrt.best
 0.0.0.0 hxsame.hexun.com
@@ -17500,12 +17684,14 @@
 0.0.0.0 hyz86.com
 0.0.0.0 hz.cz
 0.0.0.0 hzkyjc.com
+0.0.0.0 i-cloud.ink
 0.0.0.0 i-etc.club
 0.0.0.0 i-forgotapple.com
 0.0.0.0 i-match.nl
 0.0.0.0 i-mera.ru
 0.0.0.0 i-say.com
 0.0.0.0 i-teamdanmark.dk
+0.0.0.0 i-track-au.com
 0.0.0.0 i.4see.mobi
 0.0.0.0 i.gal
 0.0.0.0 i.haloapps.com
@@ -17556,10 +17742,12 @@
 0.0.0.0 ibolinva.com
 0.0.0.0 ibph4trk.com
 0.0.0.0 ibroadlink.com
+0.0.0.0 ibs-bonn.sbs
 0.0.0.0 ibuscar-icloud.com
 0.0.0.0 ibuy.kr
 0.0.0.0 ic.ksosoft.com
 0.0.0.0 icasino.nl
+0.0.0.0 icb.lat
 0.0.0.0 iccon.tattoo
 0.0.0.0 iccscem.ac.in
 0.0.0.0 ice-casino-de.net
@@ -17588,7 +17776,6 @@
 0.0.0.0 ichnaea-web.netflix.co
 0.0.0.0 icioinc.com
 0.0.0.0 icioud.center
-0.0.0.0 icloud-appleinc.com
 0.0.0.0 icloud-oficial.com
 0.0.0.0 icloud-photo.com
 0.0.0.0 icloud-satelite.com
@@ -17604,25 +17791,29 @@
 0.0.0.0 icsla.us
 0.0.0.0 icsrr.com
 0.0.0.0 ict.ph
+0.0.0.0 id-237932sbns3.sbs
+0.0.0.0 id-239snm322.cyou
+0.0.0.0 id-bhjf6fh2kf.rest
 0.0.0.0 id-cms.work
 0.0.0.0 id-icloud.support
-0.0.0.0 id-wzyk21fx.cfd
 0.0.0.0 id.informamarkets.com
 0.0.0.0 id.redhat.com
 0.0.0.0 id5.io
 0.0.0.0 id528.com
+0.0.0.0 id53455.shop
 0.0.0.0 id5849651.shop
 0.0.0.0 id6391.shop
-0.0.0.0 id648211.shop
 0.0.0.0 id653655.shop
 0.0.0.0 id75425.shop
+0.0.0.0 id83n7fdn9263ng97f733e.rest
 0.0.0.0 id875422.shop
 0.0.0.0 id89565.cfd
 0.0.0.0 id89652.cfd
+0.0.0.0 id93782346383253.rest
+0.0.0.0 id94653855.com
 0.0.0.0 iddaa.com
 0.0.0.0 ideahom.world
 0.0.0.0 idealcasinos.online
-0.0.0.0 idealdash231.cfd
 0.0.0.0 idealecasinos.com
 0.0.0.0 idealecasinos.nl
 0.0.0.0 idealldbs.com
@@ -17699,6 +17890,7 @@
 0.0.0.0 ijt0l3i8brit6q.org
 0.0.0.0 ikinnerlijkekracht.nl
 0.0.0.0 ikkkkddd.com
+0.0.0.0 ikonaru.ru
 0.0.0.0 ikupteraz.shop
 0.0.0.0 ikzoekzonnepanelen.be
 0.0.0.0 ilcorsaronero.info
@@ -17738,7 +17930,6 @@
 0.0.0.0 iman110.com
 0.0.0.0 iman158.com
 0.0.0.0 iman182.com
-0.0.0.0 imartykul2345232.sbs
 0.0.0.0 imaxit.fr
 0.0.0.0 imbox.io
 0.0.0.0 imcom.ge
@@ -17789,6 +17980,7 @@
 0.0.0.0 impectorinternational.com
 0.0.0.0 import.cdn.thinkific.com
 0.0.0.0 import.com
+0.0.0.0 importgenius.top
 0.0.0.0 impossibilitypollute.com
 0.0.0.0 impressions.onelink.me
 0.0.0.0 imptracking.com
@@ -17796,11 +17988,13 @@
 0.0.0.0 ims.humo.be
 0.0.0.0 imspixel.com
 0.0.0.0 imtoke.net
+0.0.0.0 imtokehn.com
 0.0.0.0 imtoken.hk.cn
 0.0.0.0 imtokenvt.com
 0.0.0.0 imtokenwallet.cc
 0.0.0.0 imtokex.im
 0.0.0.0 imtokkenn.com
+0.0.0.0 imtokun.cc
 0.0.0.0 imtouken.com
 0.0.0.0 imwwallet.shop
 0.0.0.0 in-echallan.men
@@ -17820,7 +18014,6 @@
 0.0.0.0 incadmd42ytgp4hwkejirji4m6pcbacazoeic7fc5sd27nr7it5ajyqd.onion
 0.0.0.0 incartupsell.com
 0.0.0.0 incasportsbet.com
-0.0.0.0 incblog.su
 0.0.0.0 incblog4uttkxd6b4grii6k2qcj2tn5k37seep5xto3dlghyqla7u7qd.onion
 0.0.0.0 incblog6qu4y4mm4zvw5nrmue6qbwtgjsxpw6b7ixzssu36tsajldoad.onion
 0.0.0.0 inccnd.com
@@ -17886,9 +18079,7 @@
 0.0.0.0 influencermarketinghub.com
 0.0.0.0 info-cnb.fr
 0.0.0.0 info-dvd.ru
-0.0.0.0 info-facture-prime.com
 0.0.0.0 info-flyingblue.com
-0.0.0.0 info-meta-noreply.com
 0.0.0.0 info-pro.ru
 0.0.0.0 info-sfr-gov.ru
 0.0.0.0 info-sicurezza-bancaria-poste-it-es.ph
@@ -17975,7 +18166,7 @@
 0.0.0.0 inja-casinos.com
 0.0.0.0 injection.chat.ao.com
 0.0.0.0 injections.readcube.com
-0.0.0.0 injurylawsocal.com
+0.0.0.0 inkavin.id
 0.0.0.0 inkbossstudios.com
 0.0.0.0 inlocomedia.com
 0.0.0.0 inlogics.pro
@@ -18035,6 +18226,7 @@
 0.0.0.0 insiktweekly.com
 0.0.0.0 insites-consulting.com
 0.0.0.0 insofar.com
+0.0.0.0 inspectguarantee.org
 0.0.0.0 inspera.com
 0.0.0.0 inspiration.org
 0.0.0.0 instabug.com
@@ -18059,11 +18251,10 @@
 0.0.0.0 installturbotax.us
 0.0.0.0 installturbotax2019.com
 0.0.0.0 installturbotax2022.com
-0.0.0.0 installturbotax2024.com
 0.0.0.0 installturbotaxcom.net
 0.0.0.0 instana.io
 0.0.0.0 instant-as-built.de
-0.0.0.0 instant-nl.nl
+0.0.0.0 instant-withdrawal-casino.info
 0.0.0.0 instant.page
 0.0.0.0 instantcasino-gokken.nl
 0.0.0.0 instantcasino.ch
@@ -18087,6 +18278,7 @@
 0.0.0.0 instawidget.net
 0.0.0.0 instawp.site
 0.0.0.0 instawp.xyz
+0.0.0.0 instgram.tr
 0.0.0.0 instiengage.com
 0.0.0.0 instituutorshof.be
 0.0.0.0 instituutvoorneienbewustzijn.nl
@@ -18168,14 +18360,18 @@
 0.0.0.0 inventorychanger.com
 0.0.0.0 inversionfarma.es
 0.0.0.0 invertase.io
+0.0.0.0 investanchor.vip
 0.0.0.0 investbank.ae
+0.0.0.0 investbloom.vip
+0.0.0.0 investcanvas.top
 0.0.0.0 investis.com
 0.0.0.0 investomind.biz
 0.0.0.0 investor-kk.info
+0.0.0.0 investsphere.vip
+0.0.0.0 investtrail.vip
 0.0.0.0 invibes.com
 0.0.0.0 invidi.com
 0.0.0.0 inviso.rampanel.com
-0.0.0.0 invitation-anthropic.com
 0.0.0.0 invitation.codes
 0.0.0.0 invitationmastercard.com
 0.0.0.0 invitetracking.com
@@ -18183,6 +18379,7 @@
 0.0.0.0 invoice-admin-agency.com
 0.0.0.0 invoicefactors.co
 0.0.0.0 invoicenotices.com
+0.0.0.0 invoiceprofigital.net
 0.0.0.0 invrecoverytollinkt.com
 0.0.0.0 invt.io
 0.0.0.0 inx.lv
@@ -18208,7 +18405,6 @@
 0.0.0.0 ip138.com
 0.0.0.0 ip2c.org
 0.0.0.0 ip2location.com
-0.0.0.0 ip3dev.com
 0.0.0.0 ipaid.us
 0.0.0.0 ipapi.co
 0.0.0.0 ipapi.com
@@ -18291,7 +18487,6 @@
 0.0.0.0 iriscasino2.com
 0.0.0.0 irish-casino-bonuses.com
 0.0.0.0 irishlottery.com
-0.0.0.0 irishluckcasino.net
 0.0.0.0 irkaimboeuf.com
 0.0.0.0 iroby.com
 0.0.0.0 ironphantomcore.top
@@ -18381,6 +18576,7 @@
 0.0.0.0 ishopmexico-retenciones.app
 0.0.0.0 ishortn.ink
 0.0.0.0 isitetv.com
+0.0.0.0 iskiz-design.com
 0.0.0.0 iskyworker.com
 0.0.0.0 islamabadtours.com
 0.0.0.0 islandresortandcasino.com
@@ -18395,7 +18591,6 @@
 0.0.0.0 issueantenna.com
 0.0.0.0 issworld.com
 0.0.0.0 istanacasinoid.com
-0.0.0.0 istanbulhelicopter.com
 0.0.0.0 istats.com
 0.0.0.0 istc-cloud.com
 0.0.0.0 isteingeek.de
@@ -18425,6 +18620,7 @@
 0.0.0.0 itgforsurvey.com
 0.0.0.0 itheum-swap.com
 0.0.0.0 itislive.com
+0.0.0.0 itkeyenroll.com
 0.0.0.0 itlandfz.com
 0.0.0.0 itnmarketing.nl
 0.0.0.0 itnova.nl
@@ -18449,7 +18645,9 @@
 0.0.0.0 iu6.casino
 0.0.0.0 iualef.net
 0.0.0.0 iubenda.com
+0.0.0.0 iudmkq07kci5wl7.icu
 0.0.0.0 iudxed.com
+0.0.0.0 iuj772.sbs
 0.0.0.0 iva.synchronycredit.com
 0.0.0.0 ivankozlovsky.com
 0.0.0.0 ivibetscasino.com
@@ -18483,6 +18681,7 @@
 0.0.0.0 izzicasino330.com
 0.0.0.0 izzicasino331.com
 0.0.0.0 j-tomlinson.com
+0.0.0.0 j-track-au.com
 0.0.0.0 j115f.vip
 0.0.0.0 j115g.vip
 0.0.0.0 j115h.vip
@@ -18514,7 +18713,6 @@
 0.0.0.0 j9track.com
 0.0.0.0 ja.gamersky.com
 0.0.0.0 ja9377.com
-0.0.0.0 jaakcasino.net
 0.0.0.0 jaarverslagnederlandseloterij.nl
 0.0.0.0 jabatsoftware.com
 0.0.0.0 jackpot-casino.art
@@ -18590,7 +18788,6 @@
 0.0.0.0 jadoou.xyz
 0.0.0.0 jadoou.yachts
 0.0.0.0 jadudamobile.com
-0.0.0.0 jagexlauncher.net
 0.0.0.0 jagwaresoftware.com
 0.0.0.0 jaiydteds.love
 0.0.0.0 jalebinspice.com
@@ -18620,6 +18817,7 @@
 0.0.0.0 jasongo.net
 0.0.0.0 jaxnivo.info
 0.0.0.0 jayamashi.com
+0.0.0.0 jaydesignbk.com
 0.0.0.0 jaymarutidada.com
 0.0.0.0 jayswraps.com
 0.0.0.0 jaz.casino
@@ -18660,6 +18858,7 @@
 0.0.0.0 jennyrussianbluepalace.com
 0.0.0.0 jentis.com
 0.0.0.0 jepebanget.xyz
+0.0.0.0 jerseysus.online
 0.0.0.0 jesgoo.com
 0.0.0.0 jessicaruben.com
 0.0.0.0 jesusartificialintelligence.com
@@ -18719,6 +18918,7 @@
 0.0.0.0 jfqkj.com
 0.0.0.0 jg8.casino
 0.0.0.0 jgchq.com
+0.0.0.0 jgfrr.top
 0.0.0.0 jghcy.com
 0.0.0.0 jh-group.nl
 0.0.0.0 jhakie.com
@@ -18760,6 +18960,7 @@
 0.0.0.0 jjnysnobiogtx.org
 0.0.0.0 jkskhei.com
 0.0.0.0 jktwincasino.com
+0.0.0.0 jkupteraz.sbs
 0.0.0.0 jlbetcasino.info
 0.0.0.0 jlpremiumcontabilidade.shop
 0.0.0.0 jm-tiktok-llc.com
@@ -18791,6 +18992,7 @@
 0.0.0.0 johanrosenphoto.se
 0.0.0.0 johnarthurpatrikareas.com
 0.0.0.0 johnlauder.info
+0.0.0.0 johnsonsvalves.cam
 0.0.0.0 joigaming.eu
 0.0.0.0 join-google-meet.com
 0.0.0.0 joinamzn.com
@@ -18807,6 +19009,7 @@
 0.0.0.0 joinquest.info
 0.0.0.0 joinquest.works
 0.0.0.0 joinsherpa.io
+0.0.0.0 jointaxel.online
 0.0.0.0 jointhetalent.cfd
 0.0.0.0 jointhetalent.info
 0.0.0.0 jointhetalent.works
@@ -18845,7 +19048,6 @@
 0.0.0.0 jornaldapraia.net
 0.0.0.0 josef-strobl.de
 0.0.0.0 joseobbens.com
-0.0.0.0 josfek.com
 0.0.0.0 jotform.com
 0.0.0.0 joueraucasino.com
 0.0.0.0 jougids.nl
@@ -18931,6 +19133,8 @@
 0.0.0.0 jqueryapihelpers.com
 0.0.0.0 jqwidgets.com
 0.0.0.0 jr9scs.top
+0.0.0.0 jrni.com
+0.0.0.0 jrskanq.com
 0.0.0.0 js-error-tracer-api.cafe24.com
 0.0.0.0 js-exceptions.paylogic.com
 0.0.0.0 js-mirror.com
@@ -18952,7 +19156,6 @@
 0.0.0.0 js8713.com
 0.0.0.0 jsadt.com
 0.0.0.0 jscrambler.com
-0.0.0.0 jsdmesh.com
 0.0.0.0 jsinfo.net
 0.0.0.0 jsm.39yst.com
 0.0.0.0 jsmwd.com
@@ -18962,6 +19165,7 @@
 0.0.0.0 jsonsilo.com
 0.0.0.0 jspg.cc
 0.0.0.0 jssupdoc.cc
+0.0.0.0 jstjgc.com
 0.0.0.0 jstor.org
 0.0.0.0 jsv3.recruitics.com
 0.0.0.0 jswebproduction.com
@@ -18975,6 +19179,7 @@
 0.0.0.0 juegosxo.casino
 0.0.0.0 jufewine.com
 0.0.0.0 jugabet-apuesta.cl
+0.0.0.0 jugabetonline-casino-oficial.com
 0.0.0.0 juiceanalytics.com
 0.0.0.0 juicer.io
 0.0.0.0 juicyads.rocks
@@ -19008,7 +19213,6 @@
 0.0.0.0 justbit16.io
 0.0.0.0 justbit21.io
 0.0.0.0 justbit4.io
-0.0.0.0 justbitcasino.io
 0.0.0.0 justcasino.io
 0.0.0.0 justclick.ru
 0.0.0.0 justflow.nl
@@ -19037,8 +19241,10 @@
 0.0.0.0 jyothycirrussaviation.com
 0.0.0.0 jystea.com
 0.0.0.0 k-bid.com
+0.0.0.0 k-track-au.com
 0.0.0.0 k-trk.com
 0.0.0.0 k11betindia.com
+0.0.0.0 k40-302.lat
 0.0.0.0 k666.casino
 0.0.0.0 k711bingo.com
 0.0.0.0 k87.casino
@@ -19054,7 +19260,9 @@
 0.0.0.0 kairosdatasource.site
 0.0.0.0 kairosfire.com
 0.0.0.0 kajot-casino.com
-0.0.0.0 kaktuzcasino.net
+0.0.0.0 kajsywa.cfd
+0.0.0.0 kajsywc.fit
+0.0.0.0 kajsywc.wiki
 0.0.0.0 kaldata.com
 0.0.0.0 kalibrate.com
 0.0.0.0 kalicheat.shop
@@ -19141,6 +19349,7 @@
 0.0.0.0 kelassouf.com
 0.0.0.0 kele4.com
 0.0.0.0 kelemet.shop
+0.0.0.0 kelissa.org
 0.0.0.0 kelkoogroup.net
 0.0.0.0 kellystreets.info
 0.0.0.0 kelopins.info
@@ -19179,6 +19388,7 @@
 0.0.0.0 kerosand.net
 0.0.0.0 kervit.com
 0.0.0.0 kesanetreba.store
+0.0.0.0 keshen.top
 0.0.0.0 kestrelcargo.info
 0.0.0.0 ketab.blog
 0.0.0.0 ketab.computer
@@ -19204,6 +19414,7 @@
 0.0.0.0 keytocasinos.com
 0.0.0.0 keywordspy.com
 0.0.0.0 kfhuihe.net
+0.0.0.0 kfuyk.xyz
 0.0.0.0 kgbhost.digital
 0.0.0.0 kginfocom.com
 0.0.0.0 kgsscans.com
@@ -19213,7 +19424,6 @@
 0.0.0.0 kharwadejewellers.com
 0.0.0.0 khayalpyra.click
 0.0.0.0 khpkadmig.click
-0.0.0.0 kiaxf.xyz
 0.0.0.0 kibads.com
 0.0.0.0 kibana.fullers-irk.ru
 0.0.0.0 kibana.gtx-s3.cc
@@ -19287,6 +19497,7 @@
 0.0.0.0 kinoxcapital.com
 0.0.0.0 kinozal.tv
 0.0.0.0 kinsta.cloud
+0.0.0.0 kintoklart.com
 0.0.0.0 kiowacasino.com
 0.0.0.0 kipsharijan.cfd
 0.0.0.0 kiptownim.info
@@ -19346,6 +19557,7 @@
 0.0.0.0 klinovo-care.com
 0.0.0.0 klipfolio.com
 0.0.0.0 klmisaa.com
+0.0.0.0 klookku.top
 0.0.0.0 klr3.casino
 0.0.0.0 klubkantar.pl
 0.0.0.0 klubpoker.dk
@@ -19357,7 +19569,6 @@
 0.0.0.0 km0trk.com
 0.0.0.0 kma.biz
 0.0.0.0 kmail-lists.com
-0.0.0.0 kmfaacx.net
 0.0.0.0 kmm-cag.uwv.nl
 0.0.0.0 kmmits.com
 0.0.0.0 kms-tools.com
@@ -19400,6 +19611,7 @@
 0.0.0.0 kolinhumercianali.org
 0.0.0.0 kolitersdones.com
 0.0.0.0 kolkatafullmarathon.com
+0.0.0.0 kolodec-volokolamsk.ru
 0.0.0.0 koloksa.ru
 0.0.0.0 koltunecg.com
 0.0.0.0 kom1.casino
@@ -19508,12 +19720,11 @@
 0.0.0.0 kunststeinviertel.de
 0.0.0.0 kuntaljewels.com
 0.0.0.0 kup-2342398g8.casa
-0.0.0.0 kup-aukcja5638.lol
+0.0.0.0 kup-aukcje9273.lol
 0.0.0.0 kup-prava.com
 0.0.0.0 kup-teraz-62761851.pl
 0.0.0.0 kup-teraz-856056.pl
 0.0.0.0 kupteraz.rest
-0.0.0.0 kupujlokalnie-pl.sbs
 0.0.0.0 kupunasvolpiano.com
 0.0.0.0 kurabiedes.com
 0.0.0.0 kurniaagung.net
@@ -19534,6 +19745,7 @@
 0.0.0.0 kwp.casino
 0.0.0.0 kwservlces.com
 0.0.0.0 kxcdn.com
+0.0.0.0 kyc-trust.info
 0.0.0.0 kycless.cc
 0.0.0.0 kym.casino
 0.0.0.0 kzm.plus
@@ -19550,6 +19762,7 @@
 0.0.0.0 la-carte-verte-renouvelle.com
 0.0.0.0 la2.chungta.vn
 0.0.0.0 laakehoidonpaiva.net
+0.0.0.0 lababalbaba.com
 0.0.0.0 labellemontagne.com
 0.0.0.0 labu-usd.top
 0.0.0.0 ladacentr63.ru
@@ -19613,6 +19826,7 @@
 0.0.0.0 laseroilfleld.com
 0.0.0.0 lashou1000.com
 0.0.0.0 lasmegas.de
+0.0.0.0 laso.finance
 0.0.0.0 lassomarketing.io
 0.0.0.0 laststepverify.com
 0.0.0.0 lasvegascasino.com
@@ -19635,10 +19849,12 @@
 0.0.0.0 lawcodeadvisors.com
 0.0.0.0 laya-ai.pro
 0.0.0.0 layersxr.com
+0.0.0.0 lazaruscollections.cn
 0.0.0.0 lazybarcasino.pl
 0.0.0.0 lbe.com
 0.0.0.0 lberapa.com
 0.0.0.0 lbit.ly
+0.0.0.0 lbpiaccessmobile.com
 0.0.0.0 lbszb.tongbu.com
 0.0.0.0 lc.cx
 0.0.0.0 lcates-vs.beer
@@ -19646,6 +19862,7 @@
 0.0.0.0 lcdjqy.com
 0.0.0.0 lcloud-lforgetmaps.click
 0.0.0.0 lcloud-supportt.com
+0.0.0.0 lcloud-supportt.us
 0.0.0.0 lcloudlforgetmaps.live
 0.0.0.0 lcloudsuporte-inc.com
 0.0.0.0 lcp.bio
@@ -19738,6 +19955,10 @@
 0.0.0.0 legacycasinoworld.com
 0.0.0.0 legacycasinozone.com
 0.0.0.0 legal-casino.net
+0.0.0.0 legal-creditkarma.com
+0.0.0.0 legal-grubhub.com
+0.0.0.0 legal-humana.com
+0.0.0.0 legal-twitch.tv
 0.0.0.0 legal.trendstream.net
 0.0.0.0 legalads.in
 0.0.0.0 legalsport.pl
@@ -19806,14 +20027,8 @@
 0.0.0.0 lessentieldunet.fr
 0.0.0.0 lestresot.info
 0.0.0.0 let.cl
-0.0.0.0 letinq.com
 0.0.0.0 letmeads.com
-0.0.0.0 letnie-okazj342353581.shop
-0.0.0.0 letnie-okazj342553181.shop
-0.0.0.0 letnie-okazje1321392.shop
-0.0.0.0 letnie-okazje2371392.shop
 0.0.0.0 letsgobok.com
-0.0.0.0 letsgocasino.io
 0.0.0.0 letskeepyouhealthy.org
 0.0.0.0 letsupconfig.sbs
 0.0.0.0 letterinboxhq.com
@@ -19831,6 +20046,7 @@
 0.0.0.0 leybers.com
 0.0.0.0 lfc-cfr.com
 0.0.0.0 lfcgoclx.nomics.com
+0.0.0.0 lfsidate.com
 0.0.0.0 lgads.tv
 0.0.0.0 lgaming.network
 0.0.0.0 lgappstv.com
@@ -19877,7 +20093,6 @@
 0.0.0.0 lift-ai-js.marketlinc.com
 0.0.0.0 lifterapps.com
 0.0.0.0 lifterpopup.com
-0.0.0.0 liftfb8u.cfd
 0.0.0.0 liftme-up.nl
 0.0.0.0 liftmyads.com
 0.0.0.0 ligabfa.com
@@ -19933,7 +20148,6 @@
 0.0.0.0 link-flux.com
 0.0.0.0 link-forge6.com
 0.0.0.0 link-it.online
-0.0.0.0 link-mcc.com
 0.0.0.0 link-sharepoint.com
 0.0.0.0 link.greetz.nl
 0.0.0.0 link.invitado.nl
@@ -19945,7 +20159,6 @@
 0.0.0.0 linkapple.cc
 0.0.0.0 linkbox.pro
 0.0.0.0 linkbridge7.com
-0.0.0.0 linked.help
 0.0.0.0 linked4x.com
 0.0.0.0 linkeddata.es
 0.0.0.0 linkedenin.com
@@ -20014,7 +20227,6 @@
 0.0.0.0 listrakbi.com
 0.0.0.0 listsoft.com
 0.0.0.0 litchiads.com
-0.0.0.0 litedy.com
 0.0.0.0 litellm.dev
 0.0.0.0 litemanager.com
 0.0.0.0 litemarketing.kz
@@ -20030,7 +20242,6 @@
 0.0.0.0 liva-fit.com
 0.0.0.0 liva-fit.net
 0.0.0.0 live-casino.nl
-0.0.0.0 live-ledgre.com
 0.0.0.0 live-scores.com
 0.0.0.0 live-timeline-addon.schibsted.tech
 0.0.0.0 live-uk-uon.contensis.com
@@ -20063,6 +20274,7 @@
 0.0.0.0 livelifewell.nl
 0.0.0.0 liveline.at
 0.0.0.0 livelook.com
+0.0.0.0 livelytimes.net
 0.0.0.0 liveoakfarmsllc.com
 0.0.0.0 livepartners.com
 0.0.0.0 liveperson.com
@@ -20081,6 +20293,7 @@
 0.0.0.0 livestats.greenhost.nl
 0.0.0.0 livesuporteaqui.com
 0.0.0.0 livetex.ru
+0.0.0.0 liveupdatenews.net
 0.0.0.0 livewebbs2pcdn.msstatic.com
 0.0.0.0 livewrapped.com
 0.0.0.0 liviliy.com
@@ -20093,6 +20306,7 @@
 0.0.0.0 lk13.casino
 0.0.0.0 ll5.casino
 0.0.0.0 llaa.us
+0.0.0.0 lm2l-buildsmart.autos
 0.0.0.0 lm3.casino
 0.0.0.0 lm4.casino
 0.0.0.0 lmads.net
@@ -20132,7 +20346,12 @@
 0.0.0.0 localizecdn.com
 0.0.0.0 locally.nl
 0.0.0.0 localsensor.com
+0.0.0.0 locasystem.com
+0.0.0.0 locat-lcloudvs.click
+0.0.0.0 locate-phone-id.help
+0.0.0.0 locate2u.com
 0.0.0.0 locatemydevice.network
+0.0.0.0 location-cloud-ld.help
 0.0.0.0 location-findmy.cloud
 0.0.0.0 location-pings.info
 0.0.0.0 locationsciencesgroup.ai
@@ -20204,10 +20423,8 @@
 0.0.0.0 logz-data.com
 0.0.0.0 logz.io
 0.0.0.0 lokalna-7365.top
-0.0.0.0 lokalna-ofeta16xv0y2j70n.shop
 0.0.0.0 lokalna-ofeta16xv0yj034b75v7.shop
 0.0.0.0 lokalna-ofeta3528509.shop
-0.0.0.0 lokalne-oferty8423.sbs
 0.0.0.0 lokercorp.com
 0.0.0.0 lokicasino.com
 0.0.0.0 lomark.cn
@@ -20318,7 +20535,6 @@
 0.0.0.0 lottotech.mu
 0.0.0.0 lottovip.info
 0.0.0.0 lottozahlen.at
-0.0.0.0 lotusasiacasino.org
 0.0.0.0 lotusbet365.com
 0.0.0.0 lotuseed.com
 0.0.0.0 louerettes.ch
@@ -20334,6 +20550,7 @@
 0.0.0.0 loyaltylion.net
 0.0.0.0 lozatechai-jprakutanziu.com
 0.0.0.0 lozopro.com
+0.0.0.0 lp-engenharia.com
 0.0.0.0 lp.ellucian.com
 0.0.0.0 lp.logmeininc.com
 0.0.0.0 lp.weekday.com
@@ -20350,6 +20567,7 @@
 0.0.0.0 ls.app
 0.0.0.0 lsbet0789.com
 0.0.0.0 lsioeh.com
+0.0.0.0 lslblrltyurt6lyuldfgdflgblcvnbl.com
 0.0.0.0 lsmzt.cc
 0.0.0.0 lsoehd.com
 0.0.0.0 lsoiehrf.com
@@ -20449,6 +20667,7 @@
 0.0.0.0 lukscasinos.com
 0.0.0.0 lululemon-m.artmon.ru
 0.0.0.0 lumencasino.ca
+0.0.0.0 lumenvora.vip
 0.0.0.0 lumetronixa.com
 0.0.0.0 lumibricks.com
 0.0.0.0 lumicasino-suomi.com
@@ -20458,6 +20677,7 @@
 0.0.0.0 lumirevax.world
 0.0.0.0 lumirevion.world
 0.0.0.0 lumocasino-suomi.com
+0.0.0.0 lumpiabasah.de
 0.0.0.0 lumtest.com
 0.0.0.0 lumxza.com
 0.0.0.0 lunacasino.com
@@ -20481,6 +20701,7 @@
 0.0.0.0 lunaslots.de
 0.0.0.0 lundi111-recor.com
 0.0.0.0 luniversdespossibilites.fr
+0.0.0.0 luntherix.vip
 0.0.0.0 lunubetcasino.it
 0.0.0.0 luredout.com
 0.0.0.0 lusha.com
@@ -20494,7 +20715,9 @@
 0.0.0.0 luxevegascasino.com
 0.0.0.0 luxury-casino-uk.com
 0.0.0.0 luxury.casino
+0.0.0.0 luxurycitadel.com
 0.0.0.0 luxurygoodscaree.com
+0.0.0.0 luxurymarket.cn
 0.0.0.0 luxurysierranevada.com
 0.0.0.0 luzdamanha.campinas.br
 0.0.0.0 lvbet.com
@@ -20574,6 +20797,7 @@
 0.0.0.0 m902.casino
 0.0.0.0 m93.casino
 0.0.0.0 ma-facturation-amz.com
+0.0.0.0 ma-reglementation-sav.com
 0.0.0.0 ma-securite-ca.com
 0.0.0.0 ma1eqd.top
 0.0.0.0 maadinglobal.com
@@ -20605,11 +20829,13 @@
 0.0.0.0 madstreetden.com
 0.0.0.0 madtrix.io
 0.0.0.0 madvertise.com
+0.0.0.0 maerchenwerkstatt.shop
 0.0.0.0 maesbeauty38.com
 0.0.0.0 mafiacasino777.com
 0.0.0.0 mafiacasinoaustralia.com
 0.0.0.0 mafiacasinoofficial-au.com
 0.0.0.0 mafiacasinooffiziell-at.com
+0.0.0.0 maga-tracker.com
 0.0.0.0 maga-zine-luiza.com
 0.0.0.0 magar.pl
 0.0.0.0 magasohoje.com
@@ -20623,6 +20849,7 @@
 0.0.0.0 maggico-casino.com
 0.0.0.0 magic-red-casino.net
 0.0.0.0 magic2.ru
+0.0.0.0 magicbrandhub.top
 0.0.0.0 magiccitycasino.com
 0.0.0.0 magicfilmsprod.com
 0.0.0.0 magiconcandle.com
@@ -20704,11 +20931,11 @@
 0.0.0.0 mainvault-portfolio.com
 0.0.0.0 maisbonus.digital
 0.0.0.0 maischner.de
-0.0.0.0 maiscreditoclt.shop
 0.0.0.0 maison-citoyenne.org
 0.0.0.0 maisoncherry.com
 0.0.0.0 maisonchristina.com
 0.0.0.0 maisoncommerce.co
+0.0.0.0 maisonsmargiela.at
 0.0.0.0 majicbus.org
 0.0.0.0 majubersama88.xyz
 0.0.0.0 makaaop.cc
@@ -20721,7 +20948,6 @@
 0.0.0.0 makeprosimp.com
 0.0.0.0 makingreview.com
 0.0.0.0 malakproduction.com
-0.0.0.0 malaysiabiz.cyou
 0.0.0.0 malaysianpastrybakery.org
 0.0.0.0 malicious-website.com
 0.0.0.0 malienterprises.com
@@ -20793,7 +21019,6 @@
 0.0.0.0 maplecasinozone.nl
 0.0.0.0 maplescoreapp.com
 0.0.0.0 mapp.com
-0.0.0.0 maps-apple.support
 0.0.0.0 maps-icloud.com
 0.0.0.0 maqaigiapelhani.cam
 0.0.0.0 maquipan.cl
@@ -20821,6 +21046,7 @@
 0.0.0.0 marke-ter.online
 0.0.0.0 markelytics.com
 0.0.0.0 markengineeringbd.com
+0.0.0.0 marketbloom.vip
 0.0.0.0 marketermagic.com
 0.0.0.0 marketgoo.com
 0.0.0.0 marketing-api.dreamhost.com
@@ -20870,6 +21096,8 @@
 0.0.0.0 marketperf.com
 0.0.0.0 marketplan.io
 0.0.0.0 marketresponse.nl
+0.0.0.0 marketspark.top
+0.0.0.0 marketvoyager.top
 0.0.0.0 marketxs.com
 0.0.0.0 markitondemand.com
 0.0.0.0 markkennedy06.com
@@ -20907,7 +21135,6 @@
 0.0.0.0 massagepraktijklimetree.nl
 0.0.0.0 massariuscdn.com
 0.0.0.0 massazhka.com
-0.0.0.0 massgravel.net
 0.0.0.0 masslottery.com
 0.0.0.0 massmailpartner.com
 0.0.0.0 massmo.io
@@ -20924,6 +21151,7 @@
 0.0.0.0 matalebeziba.ir
 0.0.0.0 match.new-programmatic.com
 0.0.0.0 match.p4p.1688.com
+0.0.0.0 matchsphere.icu
 0.0.0.0 matchyjoin.com
 0.0.0.0 matelma.com
 0.0.0.0 mateuszskorupa.pl
@@ -20958,6 +21186,9 @@
 0.0.0.0 matrixcasinodesk.nl
 0.0.0.0 matrixdencasino.com
 0.0.0.0 matrixiangroup.com
+0.0.0.0 matsui-cpld.cfd
+0.0.0.0 matsui-drua.cfd
+0.0.0.0 matsui-ousy.cfd
 0.0.0.0 matthieuvanbragt.nl
 0.0.0.0 mattsmowingandlawncare.com
 0.0.0.0 mauns.im
@@ -20973,6 +21204,7 @@
 0.0.0.0 maximcasino645.com
 0.0.0.0 maximcasino648.com
 0.0.0.0 maximcasino652.com
+0.0.0.0 maximfied.de
 0.0.0.0 maximiles.com
 0.0.0.0 maximum-vpn.com
 0.0.0.0 maximumcasino.org
@@ -21008,10 +21240,6 @@
 0.0.0.0 mcafee.com
 0.0.0.0 mcbelize.com
 0.0.0.0 mcc-account-sync.com
-0.0.0.0 mcc-invitation.com
-0.0.0.0 mcc-safety.com
-0.0.0.0 mcc-security.com
-0.0.0.0 mcc-verification.com
 0.0.0.0 mcdonaldmedianetwork.com
 0.0.0.0 mcdonaldsmedia.network
 0.0.0.0 mcexperienciasurvey.com
@@ -21092,12 +21320,15 @@
 0.0.0.0 mediawallahscript.com
 0.0.0.0 mediaxplain.nl
 0.0.0.0 medibib.be
+0.0.0.0 medical-data-service.de
 0.0.0.0 medicardmalta.com
 0.0.0.0 medicosantiagomarrero.com
+0.0.0.0 medicusdata.ch
 0.0.0.0 medietall.no
 0.0.0.0 mediocasavolponi.com
 0.0.0.0 medizinische-versorgung.ink
 0.0.0.0 medlog-transport.com
+0.0.0.0 medochomie.com
 0.0.0.0 medproad.com
 0.0.0.0 medsalamat.ir
 0.0.0.0 meduskin.vn
@@ -21213,6 +21444,7 @@
 0.0.0.0 memuemulator.ru
 0.0.0.0 memxzf.com
 0.0.0.0 mena-ads.com
+0.0.0.0 menearbyclub.click
 0.0.0.0 meneercasino.com
 0.0.0.0 mens-health-online.com
 0.0.0.0 mentaclean.com
@@ -21232,6 +21464,7 @@
 0.0.0.0 meridia.rs
 0.0.0.0 meridianteq.org
 0.0.0.0 merikskaimen.top
+0.0.0.0 merio.top
 0.0.0.0 meritcasino902.com
 0.0.0.0 meritcasino904.com
 0.0.0.0 meritsoftwebportals.com
@@ -21256,6 +21489,8 @@
 0.0.0.0 messenger-security-notification-ads.one
 0.0.0.0 meta-helps.com
 0.0.0.0 meta.video.qiyi.com
+0.0.0.0 metaagencynetwork.com
+0.0.0.0 metaagencypartner.com
 0.0.0.0 metacreatormonetizationsupportglobal.click
 0.0.0.0 metadata.io
 0.0.0.0 metafbbusiness.com
@@ -21308,6 +21543,8 @@
 0.0.0.0 mfacebooks.vn
 0.0.0.0 mfakuwait.online
 0.0.0.0 mfakuwait.website
+0.0.0.0 mfapasskeysetup.com
+0.0.0.0 mfasettings.com
 0.0.0.0 mfcads.com
 0.0.0.0 mfortune-casino.net
 0.0.0.0 mftipolito.com
@@ -21339,6 +21576,7 @@
 0.0.0.0 micasino.com
 0.0.0.0 micasinoenvivo.com
 0.0.0.0 micasinovip.com
+0.0.0.0 michaelskorsuk.com
 0.0.0.0 michaelumzugsservice.com
 0.0.0.0 michiganlottery.com
 0.0.0.0 micro-xdb.com
@@ -21356,6 +21594,7 @@
 0.0.0.0 microsoft-notifcation.com
 0.0.0.0 microsoft-ssl.com
 0.0.0.0 microsoft.freeflight67.ru
+0.0.0.0 microsoft365.studio
 0.0.0.0 microsoftmetrics.com
 0.0.0.0 microsoftoniine.co
 0.0.0.0 microsoftupdater.info
@@ -21377,9 +21616,7 @@
 0.0.0.0 midjourny.com
 0.0.0.0 midwestmerch.com
 0.0.0.0 midzone.tools
-0.0.0.0 miegyot.net
 0.0.0.0 mietwohnungen.shop
-0.0.0.0 mifidelidad.help
 0.0.0.0 mifilesx.site
 0.0.0.0 mifnd.tattoo
 0.0.0.0 migavpn.store
@@ -21409,11 +21646,11 @@
 0.0.0.0 milifestylemarketing.com
 0.0.0.0 milink.com
 0.0.0.0 miljoenenspel.nl
+0.0.0.0 miljonklubben.se
 0.0.0.0 milkymouse.com
 0.0.0.0 milkyway8.casino
 0.0.0.0 milkywaycasino-cz.com
 0.0.0.0 milkywinscasino.com
-0.0.0.0 millassllc.com
 0.0.0.0 milliardbet.com
 0.0.0.0 millimetric.ai
 0.0.0.0 millionairecasino.org
@@ -21437,6 +21674,7 @@
 0.0.0.0 minecraft-cheats.com
 0.0.0.0 minecraftr.us
 0.0.0.0 minepi.com
+0.0.0.0 minerbot-brasil.live
 0.0.0.0 mines-casino.it
 0.0.0.0 minewave.info
 0.0.0.0 minexmr.com
@@ -21477,6 +21715,7 @@
 0.0.0.0 mirror9.casino
 0.0.0.0 mirvoli.com
 0.0.0.0 misbaruae.com
+0.0.0.0 misbeneficiosaxa.com
 0.0.0.0 misconfused.org
 0.0.0.0 mispuntosonlinetigo.click
 0.0.0.0 missena.com
@@ -21512,11 +21751,13 @@
 0.0.0.0 mkbmailer.com
 0.0.0.0 mkconstructions.net
 0.0.0.0 mkk9991999912.observer
+0.0.0.0 mkmarketingservices.com
 0.0.0.0 mkr-suvorovskiy.ru
 0.0.0.0 mksfuuerwo.live
 0.0.0.0 mkt-api.auvik.com
 0.0.0.0 mkt-tech.omt-services.com
 0.0.0.0 mkt5558.com
+0.0.0.0 mkt81.net
 0.0.0.0 mkt922.com
 0.0.0.0 mktb2b.net
 0.0.0.0 mktgcdn.com
@@ -21525,12 +21766,15 @@
 0.0.0.0 mktossl.com
 0.0.0.0 mktoweb.com
 0.0.0.0 mktsci.com
+0.0.0.0 mktsuporte.com
 0.0.0.0 mlcdn.com
 0.0.0.0 mlcrosoft.info
+0.0.0.0 mldelivery.site
 0.0.0.0 mllioq.com
 0.0.0.0 mlmldd.top
 0.0.0.0 mlnk.vn
 0.0.0.0 mloadspring.com
+0.0.0.0 mlsend2.com
 0.0.0.0 mm.am
 0.0.0.0 mm.tencent.com
 0.0.0.0 mmcc.yxlady.com
@@ -21558,6 +21802,7 @@
 0.0.0.0 mnxtu.com
 0.0.0.0 mo.haloapps.cn
 0.0.0.0 mo.res.wpscdn.cn
+0.0.0.0 mo25.net
 0.0.0.0 moa.nl
 0.0.0.0 moad.cn
 0.0.0.0 moana-casino.fi
@@ -21570,6 +21815,7 @@
 0.0.0.0 mobi-promo.com
 0.0.0.0 mobidia.com
 0.0.0.0 mobielcentre.nl
+0.0.0.0 mobify.net
 0.0.0.0 mobilab.by
 0.0.0.0 mobilbonusgiris.cam
 0.0.0.0 mobile-data.onetrust.io
@@ -21598,6 +21844,7 @@
 0.0.0.0 mobilewalla.com
 0.0.0.0 mobility-ads.de
 0.0.0.0 mobilityware.com
+0.0.0.0 mobivite.net
 0.0.0.0 mobkoi.com
 0.0.0.0 mobpro.com
 0.0.0.0 mobsuccess.com
@@ -21684,6 +21931,7 @@
 0.0.0.0 moneymask.casino
 0.0.0.0 moneymua.com
 0.0.0.0 moneypartners.xyz
+0.0.0.0 moneypulse.top
 0.0.0.0 moneysideoflife.com
 0.0.0.0 mongo87a.sweet-water.org
 0.0.0.0 mongodb.admiralx-xcb.top
@@ -21716,6 +21964,7 @@
 0.0.0.0 moodwellnesslounge.com
 0.0.0.0 moodysanalytics.com
 0.0.0.0 moongame-ph.com
+0.0.0.0 moonlinks.fr
 0.0.0.0 moonlitads.com
 0.0.0.0 moonmail.io
 0.0.0.0 moons-of-eilar.com
@@ -21809,10 +22058,10 @@
 0.0.0.0 movexm.com
 0.0.0.0 movie-date.net
 0.0.0.0 moviezwap.poker
-0.0.0.0 movtime131.shop
 0.0.0.0 movy.bz
 0.0.0.0 moweros.net
 0.0.0.0 mowi.by
+0.0.0.0 moxiworks.com
 0.0.0.0 moz.com
 0.0.0.0 moziw.com
 0.0.0.0 mp-newmedia.com
@@ -21822,12 +22071,12 @@
 0.0.0.0 mpi-internal.com
 0.0.0.0 mpmxzu.com
 0.0.0.0 mprevive.com
+0.0.0.0 mpstoxxgvjjc.info
 0.0.0.0 mql5.com
 0.0.0.0 mqtt.us-west-2.prod.console.iot.aws.dev
 0.0.0.0 mr-gamble.com
 0.0.0.0 mr-relivraison-colis.com
 0.0.0.0 mrachvillan.info
-0.0.0.0 mrbetcasino.com
 0.0.0.0 mrbetcasino.org
 0.0.0.0 mrbit-casino.com
 0.0.0.0 mrbonus.com
@@ -21839,7 +22088,6 @@
 0.0.0.0 mrkt360.ca
 0.0.0.0 mrm-client.com
 0.0.0.0 mrmegacasino.org
-0.0.0.0 mrmobicasino.net
 0.0.0.0 mrmobicasino.org
 0.0.0.0 mrocasino.com
 0.0.0.0 mrpfd.com
@@ -21852,6 +22100,7 @@
 0.0.0.0 ms-system-check.top
 0.0.0.0 ms365-device.com
 0.0.0.0 ms365-live.com
+0.0.0.0 msap.io
 0.0.0.0 msbenefit.com
 0.0.0.0 mscepl.com
 0.0.0.0 mscimg.com
@@ -21863,6 +22112,7 @@
 0.0.0.0 msfile.online
 0.0.0.0 msftstatic.com
 0.0.0.0 msg.email
+0.0.0.0 msgf.net
 0.0.0.0 msgfocus.com
 0.0.0.0 msgroup.su
 0.0.0.0 msgs.jp
@@ -21892,10 +22142,8 @@
 0.0.0.0 mta-sts.twelveproductiondesign.ch
 0.0.0.0 mta-sts.vskritiepokazhet.ru
 0.0.0.0 mtb3.casino
-0.0.0.0 mtexco.com
 0.0.0.0 mtg9t4.fun
 0.0.0.0 mtmo.nl
-0.0.0.0 mtoken-im.co
 0.0.0.0 mtoken-im.cv
 0.0.0.0 mtoken.download
 0.0.0.0 mtoken.loan
@@ -21923,6 +22171,7 @@
 0.0.0.0 multipharma.be
 0.0.0.0 multiscreensite.com
 0.0.0.0 multistore-lb.com
+0.0.0.0 multysensegroup.com
 0.0.0.0 mummysgold.com
 0.0.0.0 munchyyyyyscpann.live
 0.0.0.0 mundialsolutions.net
@@ -21941,6 +22190,8 @@
 0.0.0.0 muso.com
 0.0.0.0 mustang-money-casino.com
 0.0.0.0 mustatabashpazi.shop
+0.0.0.0 musvc1.net
+0.0.0.0 musvc3.net
 0.0.0.0 mutgiconciergeneurology.com
 0.0.0.0 muvb.net
 0.0.0.0 mv6a.com
@@ -21956,6 +22207,7 @@
 0.0.0.0 mx648.com
 0.0.0.0 mxcmer.com
 0.0.0.0 mxmaple.com
+0.0.0.0 mxmwyz.com
 0.0.0.0 mxpnl.net
 0.0.0.0 mxprodesign.com
 0.0.0.0 mxredwood.com
@@ -21963,6 +22215,7 @@
 0.0.0.0 my-app-connexion.com
 0.0.0.0 my-callworking.ru
 0.0.0.0 my-invite.org
+0.0.0.0 my-lightning.com
 0.0.0.0 my-logacces.com
 0.0.0.0 my-sav-prime.com
 0.0.0.0 my-wellness.co
@@ -21985,6 +22238,7 @@
 0.0.0.0 myallegrostore.com
 0.0.0.0 myallegrostore.top
 0.0.0.0 myallegrostores.com
+0.0.0.0 myapps2fa.com
 0.0.0.0 myauthentaffairebellverify.com
 0.0.0.0 mybcapps.com
 0.0.0.0 mybid.io
@@ -22026,6 +22280,7 @@
 0.0.0.0 myfonts.net
 0.0.0.0 myftp.info
 0.0.0.0 myfunnl.com
+0.0.0.0 myfuseclick.com
 0.0.0.0 mygta6.icu
 0.0.0.0 myguidemail.com
 0.0.0.0 myheritage-container.com
@@ -22045,6 +22300,7 @@
 0.0.0.0 mylotto99.info
 0.0.0.0 mylottoy.com
 0.0.0.0 myluxurykitchenandbath.com
+0.0.0.0 mylvarion.vip
 0.0.0.0 mymaild.com
 0.0.0.0 mymap.ai
 0.0.0.0 mymarketingreports.com
@@ -22066,6 +22322,7 @@
 0.0.0.0 mypi.co
 0.0.0.0 mypicture.info
 0.0.0.0 myprivacy.dpgmedia.net
+0.0.0.0 myprofile-microsoft.com
 0.0.0.0 myprojectdocument.pw
 0.0.0.0 mypublicshare.com
 0.0.0.0 mypurecloud.com
@@ -22110,13 +22367,11 @@
 0.0.0.0 mzdech.click
 0.0.0.0 mzemndf8trk.com
 0.0.0.0 mzpo30.cam
-0.0.0.0 mzqdp.xyz
 0.0.0.0 mztb5n.info
 0.0.0.0 mzy2014.com
 0.0.0.0 n-st.vip.com
 0.0.0.0 n.rich
 0.0.0.0 n01z.top
-0.0.0.0 n0n-cases.net
 0.0.0.0 n1-casino.co
 0.0.0.0 n1betiran.com
 0.0.0.0 n1betpartners.com
@@ -22125,6 +22380,7 @@
 0.0.0.0 n1casino.info
 0.0.0.0 n21.casino
 0.0.0.0 n252q.com
+0.0.0.0 n282nkbs3s.sbs
 0.0.0.0 n2s.in
 0.0.0.0 n2vjaq.us
 0.0.0.0 n342.casino
@@ -22140,7 +22396,22 @@
 0.0.0.0 n8casinos.com
 0.0.0.0 n8s.jp
 0.0.0.0 n91.casino
+0.0.0.0 na-apple11.xyz
+0.0.0.0 na-apple12.xyz
+0.0.0.0 na-apple13.xyz
+0.0.0.0 na-apple14.xyz
+0.0.0.0 na-apple15.xyz
+0.0.0.0 na-apple16.xyz
+0.0.0.0 na-apple17.xyz
+0.0.0.0 na-apple18.xyz
+0.0.0.0 na-apple19.xyz
+0.0.0.0 na-apple20.xyz
+0.0.0.0 na-apple4.xyz
+0.0.0.0 na-apple6.xyz
+0.0.0.0 na-apple7.xyz
+0.0.0.0 na-apple9.xyz
 0.0.0.0 naardekern.com
+0.0.0.0 nacadvisor.com
 0.0.0.0 nadacekj.cz
 0.0.0.0 nadallas.com
 0.0.0.0 nadengi5.casino
@@ -22165,6 +22436,7 @@
 0.0.0.0 namogoo.com
 0.0.0.0 nanointeractive.com
 0.0.0.0 nanostatistics.net
+0.0.0.0 nanosurfer.info
 0.0.0.0 nanotrend.io
 0.0.0.0 nanshiin.com
 0.0.0.0 naobetcasino.fi
@@ -22177,6 +22449,7 @@
 0.0.0.0 nassaucountymls.net
 0.0.0.0 natashamohan.com
 0.0.0.0 natcommunzu.com
+0.0.0.0 national-casino-echtgeld.at
 0.0.0.0 national-lottery.biz
 0.0.0.0 national-lottery.com
 0.0.0.0 nationalcasino.com
@@ -22199,6 +22472,7 @@
 0.0.0.0 naturalinsight.com
 0.0.0.0 naturamiele.it
 0.0.0.0 naturbasiertlebenao.info
+0.0.0.0 naturescupboard.org
 0.0.0.0 natursteingestaltung.de
 0.0.0.0 natuurgeneeskunde-gemert.nl
 0.0.0.0 natuurlijkbijmarianne.nl
@@ -22244,8 +22518,10 @@
 0.0.0.0 neattools.co
 0.0.0.0 neattools.org
 0.0.0.0 nebu.com
+0.0.0.0 nebula-client.org
 0.0.0.0 nebula.org
 0.0.0.0 necub.com
+0.0.0.0 ned-granting-opportunities.com
 0.0.0.0 nederlandbellen.co
 0.0.0.0 nederlanddagelijksegelegenheden.nl
 0.0.0.0 nederlandsecasinos.nl
@@ -22277,10 +22553,13 @@
 0.0.0.0 nematfoods.com
 0.0.0.0 neobet.de
 0.0.0.0 neobux.com
+0.0.0.0 neolane.net
 0.0.0.0 neon.click
 0.0.0.0 neon54-casino.pl
 0.0.0.0 neoncasinoworks.nl
 0.0.0.0 neoncasinoworld.nl
+0.0.0.0 neonflowmedia.vip
+0.0.0.0 neonsparkmedia.top
 0.0.0.0 neopixellightsaber.co
 0.0.0.0 neory.com
 0.0.0.0 neospin-casinos.org
@@ -22360,7 +22639,6 @@
 0.0.0.0 netsproto.in
 0.0.0.0 nettcasino.com
 0.0.0.0 netticasino.com
-0.0.0.0 nettikasinosocial.com
 0.0.0.0 networkads.in
 0.0.0.0 networkadvertising.org
 0.0.0.0 networkbench.com
@@ -22378,6 +22656,7 @@
 0.0.0.0 new-lucky-star.com
 0.0.0.0 new-media.nl
 0.0.0.0 new-orleans.pl
+0.0.0.0 new-passkey.com
 0.0.0.0 new-sentry.gitlab.net
 0.0.0.0 new.zhqiu.com
 0.0.0.0 new580-01.shop
@@ -22385,6 +22664,7 @@
 0.0.0.0 newapi.pro
 0.0.0.0 newbooker.com
 0.0.0.0 newbreedlifearts.org
+0.0.0.0 newbusinesskit-jp.com
 0.0.0.0 newcasino2025.fun
 0.0.0.0 newcasino2026.fun
 0.0.0.0 newcasinoau.com
@@ -22405,6 +22685,7 @@
 0.0.0.0 newlytics.com
 0.0.0.0 newmgacasinos.com
 0.0.0.0 newonline-casino.com
+0.0.0.0 newpayapp.com
 0.0.0.0 newprogrammatic.click
 0.0.0.0 newrelic.com
 0.0.0.0 newretrocasino-hr.top
@@ -22428,8 +22709,8 @@
 0.0.0.0 newstarkinc.com
 0.0.0.0 newstat.monster
 0.0.0.0 newstat.net
+0.0.0.0 newstatue.com
 0.0.0.0 newswatchtv.com
-0.0.0.0 newtdsone.shop
 0.0.0.0 newton-marketing.pro
 0.0.0.0 newup.bid
 0.0.0.0 newyork-company.com
@@ -22488,6 +22769,7 @@
 0.0.0.0 nfacebook.vn
 0.0.0.0 nfcobsidian.com
 0.0.0.0 nfcube.com
+0.0.0.0 nflojpxsyw.info
 0.0.0.0 nfonmytrack.com
 0.0.0.0 nfp.casino
 0.0.0.0 nfpcompanysecretary.au
@@ -22498,13 +22780,13 @@
 0.0.0.0 ngmcasino.com
 0.0.0.0 ngpweb.com
 0.0.0.0 ngrok.pro
-0.0.0.0 ngtwr.shop
 0.0.0.0 nguyen-ly-thanh.com
 0.0.0.0 ngwcasino.com
 0.0.0.0 nh7.casino
 0.0.0.0 nhengenharia.com
 0.0.0.0 nhf8z.com
 0.0.0.0 ni03hfph.com
+0.0.0.0 nibiru.fi
 0.0.0.0 nic-support.site
 0.0.0.0 nic.casino
 0.0.0.0 nic.feedback
@@ -22537,6 +22819,7 @@
 0.0.0.0 nift.me
 0.0.0.0 nifty.com
 0.0.0.0 nigerianembassycaracas.org
+0.0.0.0 niggersmp.net
 0.0.0.0 nightcord.st
 0.0.0.0 nightflamevortex.top
 0.0.0.0 nighthawk.cloud
@@ -22628,10 +22911,12 @@
 0.0.0.0 noads.biz
 0.0.0.0 noahsruleomau.click
 0.0.0.0 noamaddons.com
+0.0.0.0 nobeltyzjq1wrt.com
 0.0.0.0 nobid.io
 0.0.0.0 nobojug.blog
 0.0.0.0 nobonuscasino.com
 0.0.0.0 nobukojapan.com
+0.0.0.0 nocturne8.shop
 0.0.0.0 node-slate.com
 0.0.0.0 node-status-sync.net
 0.0.0.0 nodemetrics9095.com
@@ -22652,6 +22937,7 @@
 0.0.0.0 noicevideo.com
 0.0.0.0 noidem.com
 0.0.0.0 noir.black
+0.0.0.0 noiseiq.ink
 0.0.0.0 noiseship.cfd
 0.0.0.0 nolimitcity.com
 0.0.0.0 nomadcasino-mob239.com
@@ -22673,6 +22959,7 @@
 0.0.0.0 nopeincasino.fi
 0.0.0.0 noraink.com
 0.0.0.0 nordclan.com
+0.0.0.0 nordertextil.de
 0.0.0.0 nordicbet.dk
 0.0.0.0 nordslot.com
 0.0.0.0 norexgo.com
@@ -22704,7 +22991,6 @@
 0.0.0.0 northcasinocentral.nl
 0.0.0.0 northcasinoonline.nl
 0.0.0.0 northcrestdigital.life
-0.0.0.0 northfieldreserve.com
 0.0.0.0 northgatebnk.com
 0.0.0.0 northlab.cn
 0.0.0.0 northluckygroup.nl
@@ -22712,10 +22998,12 @@
 0.0.0.0 norton.com
 0.0.0.0 nortoncombestbuy.com
 0.0.0.0 norvathglobal.life
+0.0.0.0 norvessia.vip
 0.0.0.0 norwegiancasinobonuses.com
 0.0.0.0 nostalgiacasino.ca
 0.0.0.0 nosto.com
 0.0.0.0 not-a-tracker.jet-stream.com
+0.0.0.0 nota-fical-online.lat
 0.0.0.0 notabug.org
 0.0.0.0 notaria11medellin.com
 0.0.0.0 notaverage.media
@@ -22791,7 +23079,6 @@
 0.0.0.0 novelabox.top
 0.0.0.0 noventis8.com
 0.0.0.0 noverland.com
-0.0.0.0 novidadesdasemanalu.com
 0.0.0.0 novig.com
 0.0.0.0 novig.us
 0.0.0.0 novin-gps.ir
@@ -22805,7 +23092,6 @@
 0.0.0.0 novudialog.nl
 0.0.0.0 now-tracking.com
 0.0.0.0 now.cc
-0.0.0.0 now64smooth94.cfd
 0.0.0.0 nowads.com
 0.0.0.0 nowe-19-09-26-pll.rest
 0.0.0.0 nowe-23-09-26.click
@@ -22819,21 +23105,18 @@
 0.0.0.0 npoint.io
 0.0.0.0 npost.cafe
 0.0.0.0 npxfghrfpp.com
-0.0.0.0 nr-0560654.sbs
+0.0.0.0 nr-069504.sbs
 0.0.0.0 nr-1831837132.sbs
+0.0.0.0 nr-204-293-sn42sd.sbs
 0.0.0.0 nr-238284sn.rest
 0.0.0.0 nr-239820890u9832.cfd
 0.0.0.0 nr-23sn323.sbs
 0.0.0.0 nr-28384ms3.sbs
-0.0.0.0 nr-28s2m3.sbs
 0.0.0.0 nr-28sn2983.sbs
 0.0.0.0 nr-290309sj3.sbs
 0.0.0.0 nr-32788321.sbs
 0.0.0.0 nr-736293746.sbs
 0.0.0.0 nr-7365335562.sbs
-0.0.0.0 nr-893-28m-293sm.sbs
-0.0.0.0 nr-8j2-sm3-d8b.sbs
-0.0.0.0 nr-n82-ms3-934-t2m.sbs
 0.0.0.0 nr4.me
 0.0.0.0 nreach.io
 0.0.0.0 nrgcasino.net
@@ -22843,9 +23126,9 @@
 0.0.0.0 ns-cloudflare.org
 0.0.0.0 ns01.info
 0.0.0.0 ns02.info
-0.0.0.0 ns1.az
 0.0.0.0 nsboards.com
 0.0.0.0 nsboards.net
+0.0.0.0 nsgggg.com
 0.0.0.0 nsi.activity.api.bbc.com
 0.0.0.0 nsogroup.com
 0.0.0.0 ntalker.com
@@ -22862,6 +23145,7 @@
 0.0.0.0 nuapp.store
 0.0.0.0 nucleusgate.com
 0.0.0.0 nudatasecurity.com
+0.0.0.0 nuesk3s.cn
 0.0.0.0 nulledcodesolutions.online
 0.0.0.0 num.casino
 0.0.0.0 numberly.com
@@ -22926,8 +23210,7 @@
 0.0.0.0 nz-casinoonline.nz
 0.0.0.0 nzm.one
 0.0.0.0 o-affiliates.com
-0.0.0.0 o10202030.sbs
-0.0.0.0 o10303010.sbs
+0.0.0.0 o-track-au.com
 0.0.0.0 o19.casino
 0.0.0.0 o2-uk.spatialbuzz.net
 0.0.0.0 o20.casino
@@ -22947,6 +23230,7 @@
 0.0.0.0 o777.casino
 0.0.0.0 o7xs6runw.bkt.clouddn.com
 0.0.0.0 o832.casino
+0.0.0.0 o88-vi.com
 0.0.0.0 oakmontfb.com
 0.0.0.0 oakwusya.love
 0.0.0.0 oan.pl
@@ -22982,8 +23266,7 @@
 0.0.0.0 oceans11.com
 0.0.0.0 oceanspincasino.fi
 0.0.0.0 oceanvw.click
-0.0.0.0 ochronakupujacych.sbs
-0.0.0.0 ochronaolx274839399012.shop
+0.0.0.0 oci.world
 0.0.0.0 ocore.dev
 0.0.0.0 octafx.com
 0.0.0.0 octaive.com
@@ -23007,38 +23290,35 @@
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.dev
 0.0.0.0 odinclient.st
+0.0.0.0 odinmod.org
 0.0.0.0 odistatic.net
 0.0.0.0 odmarketing.cz
 0.0.0.0 oduaody.com
 0.0.0.0 odufps-fudyfuy.com
 0.0.0.0 odysseyattribution.co
+0.0.0.0 oe63rtaa.cfd
 0.0.0.0 oeannon.com
 0.0.0.0 oeassistance-servclients.com
 0.0.0.0 oersterk.nu
 0.0.0.0 oesterreichonlinecasino.at
 0.0.0.0 of-tencent.com
-0.0.0.0 ofe24.sbs
 0.0.0.0 ofera-111021a.top
 0.0.0.0 ofert-250978-2026.sbs
-0.0.0.0 oferta-2113658.cfd
-0.0.0.0 oferta-326123.cfd
-0.0.0.0 oferta-4725.sbs
-0.0.0.0 oferta-817831319.sbs
-0.0.0.0 oferta-8261.sbs
-0.0.0.0 oferta-8263.sbs
-0.0.0.0 oferta-nr127837.sbs
-0.0.0.0 oferta-pl65d213k896e34a33.top
-0.0.0.0 oferta029342049223.cfd
+0.0.0.0 oferta-2837.sbs
+0.0.0.0 oferta-3192.sbs
+0.0.0.0 oferta-9544.sbs
+0.0.0.0 oferta1553215.cfd
 0.0.0.0 oferta1758691.click
+0.0.0.0 oferta18273819273123512.shop
+0.0.0.0 oferta28qpey2749xvxbw395qeux.sbs
 0.0.0.0 oferta2947xni28j.rest
+0.0.0.0 oferta38be29o8bwg38.cfd
 0.0.0.0 oferta4183.rest
 0.0.0.0 oferta878861.click
 0.0.0.0 oferta88164313.rest
 0.0.0.0 oferta9325056.shop
 0.0.0.0 oferta93402.shop
-0.0.0.0 oferta968514.shop
 0.0.0.0 ofertalokalna.cfd
-0.0.0.0 oferty24.cfd
 0.0.0.0 off365mail.club
 0.0.0.0 offen.dev
 0.0.0.0 offer09255915.shop
@@ -23049,6 +23329,7 @@
 0.0.0.0 offertoro.com
 0.0.0.0 offerup.com
 0.0.0.0 offerz.uk
+0.0.0.0 offeta213s.cyou
 0.0.0.0 offf.to
 0.0.0.0 office-on-the.net
 0.0.0.0 office-sharepoint.com
@@ -23078,10 +23359,10 @@
 0.0.0.0 ogdtlo.com
 0.0.0.0 oghabbet1.com
 0.0.0.0 oginstagram.com
-0.0.0.0 ogloszenie-s295430-2026.sbs
 0.0.0.0 ogloszenle-1615.shop
 0.0.0.0 ogunstate.gov.ng
 0.0.0.0 ohdear.app
+0.0.0.0 ohenesika.com
 0.0.0.0 ohereceramics.cn
 0.0.0.0 ohiolottery.com
 0.0.0.0 ohjoycasino.com
@@ -23098,8 +23379,10 @@
 0.0.0.0 ok77666.cc
 0.0.0.0 okadaonlinecasino.com
 0.0.0.0 okanhyeuem.info
+0.0.0.0 okara.top
 0.0.0.0 okayanalytics.com
 0.0.0.0 okazje43241156.shop
+0.0.0.0 okazjee-429285.shop
 0.0.0.0 okbajegame.com
 0.0.0.0 okcasino7.com
 0.0.0.0 okcasinox.com
@@ -23170,6 +23453,7 @@
 0.0.0.0 onamaeweb.jp
 0.0.0.0 onbit.pro
 0.0.0.0 onboarding-docs-portal.com
+0.0.0.0 onc145.vip
 0.0.0.0 onceand4all.info
 0.0.0.0 oncehub.com
 0.0.0.0 onchain-checkout.com
@@ -23188,6 +23472,7 @@
 0.0.0.0 one-count.com
 0.0.0.0 one-graup.com
 0.0.0.0 one.520319.cn
+0.0.0.0 one08.vip
 0.0.0.0 one1winbet.com
 0.0.0.0 one1x.bet
 0.0.0.0 one1xbet.net
@@ -23213,6 +23498,7 @@
 0.0.0.0 onedun.com
 0.0.0.0 onef.pro
 0.0.0.0 oneidacasinohotel.com
+0.0.0.0 onekey1.top
 0.0.0.0 onelink-translations.com
 0.0.0.0 onelink.me
 0.0.0.0 onemeditation.app
@@ -23232,6 +23518,7 @@
 0.0.0.0 onetime.nl
 0.0.0.0 onetoken.ink
 0.0.0.0 onetrust.com
+0.0.0.0 onetrxgood.online
 0.0.0.0 onevoicedigital.com
 0.0.0.0 onewidgetworld.com
 0.0.0.0 onextwo.de
@@ -23354,7 +23641,6 @@
 0.0.0.0 only.you
 0.0.0.0 onlyevent.shop
 0.0.0.0 onlyfiles.com
-0.0.0.0 onlyfor.help
 0.0.0.0 onlyspinscasino.uk
 0.0.0.0 onmypc.info
 0.0.0.0 onnetwork.tv
@@ -23364,6 +23650,7 @@
 0.0.0.0 onsite2.researchintel.com
 0.0.0.0 onsmail.nl
 0.0.0.0 onsports.club
+0.0.0.0 onstorageline.com
 0.0.0.0 ontdekjekracht.nl
 0.0.0.0 onthemapmarketing.com
 0.0.0.0 ontherockrebate.com
@@ -23376,9 +23663,9 @@
 0.0.0.0 onve-rame.com
 0.0.0.0 onvix.tv
 0.0.0.0 oo365756.com
+0.0.0.0 oodqyhjbys.com
 0.0.0.0 ook-ee.com
 0.0.0.0 oomyv.com
-0.0.0.0 ooo-ooo-oooo.loan
 0.0.0.0 oooeco-m.ru
 0.0.0.0 oortstorages.com
 0.0.0.0 ooyala.com
@@ -23387,7 +23674,6 @@
 0.0.0.0 opalith-77.com
 0.0.0.0 opartssea.com
 0.0.0.0 opautoclicker.dev
-0.0.0.0 opcionessssbcopp.com
 0.0.0.0 open-adsyield.com
 0.0.0.0 open-analytics.se
 0.0.0.0 open.convertkit-mail2.com
@@ -23411,8 +23697,10 @@
 0.0.0.0 openingstijden.com
 0.0.0.0 openkvk.nl
 0.0.0.0 openlumakora.com
+0.0.0.0 openmagic.net
 0.0.0.0 openpediatrics.site
 0.0.0.0 openreplay.com
+0.0.0.0 openrices.click
 0.0.0.0 opensignal.com
 0.0.0.0 opensiteexplorer.org
 0.0.0.0 opensnetwork.com
@@ -23440,7 +23728,6 @@
 0.0.0.0 opinionway-surveys.com
 0.0.0.0 opnai.com
 0.0.0.0 opo-server.com
-0.0.0.0 opones.com
 0.0.0.0 oppo.cn
 0.0.0.0 oppo.com
 0.0.0.0 oppodigital.com
@@ -23502,6 +23789,7 @@
 0.0.0.0 orchardandbarite.com
 0.0.0.0 ordenamentotributos.com
 0.0.0.0 order-app.me
+0.0.0.0 order888.vip
 0.0.0.0 ordermetrics.com
 0.0.0.0 ordertracking.com
 0.0.0.0 orderyuk.info
@@ -23535,7 +23823,6 @@
 0.0.0.0 osano.com
 0.0.0.0 osavpn.su
 0.0.0.0 osbot.net
-0.0.0.0 oscar-spin-casino.org
 0.0.0.0 oschina.net
 0.0.0.0 oscilloskope.com
 0.0.0.0 oshicasinos.net
@@ -23544,10 +23831,12 @@
 0.0.0.0 osm.cylex-international.com
 0.0.0.0 osmelhores-descontos.com
 0.0.0.0 osmelhoresprecos.com
+0.0.0.0 ospwpw.sbs
 0.0.0.0 osqcoyqssguomueq.com
 0.0.0.0 ostmarketing.com
 0.0.0.0 osupdateservice.yunos.com
 0.0.0.0 osxofulk.com
+0.0.0.0 osyrys.eu
 0.0.0.0 otag.h2os.com
 0.0.0.0 oteams.com
 0.0.0.0 otel-dev.gitkraken.com
@@ -23564,6 +23853,7 @@
 0.0.0.0 ourlads.com
 0.0.0.0 ourmagicwithin.com
 0.0.0.0 oursmartmarketingtools.com
+0.0.0.0 ourvacationcenter.com
 0.0.0.0 outagefixed.sbs
 0.0.0.0 outbrain.org
 0.0.0.0 outbrainimg.com
@@ -23599,6 +23889,7 @@
 0.0.0.0 oxigentech.in
 0.0.0.0 oxiidbet.com
 0.0.0.0 oxwitik.com
+0.0.0.0 oxwoocat.org
 0.0.0.0 oxxw.best
 0.0.0.0 oxygen.casino
 0.0.0.0 oyaz.ir
@@ -23620,6 +23911,7 @@
 0.0.0.0 p-chi.info
 0.0.0.0 p-edv.at
 0.0.0.0 p-rala.com
+0.0.0.0 p-track-au.com
 0.0.0.0 p-trackings.com
 0.0.0.0 p.ecwan77.net
 0.0.0.0 p.marktplaats.net
@@ -23627,6 +23919,7 @@
 0.0.0.0 p.szonline.net
 0.0.0.0 p.to
 0.0.0.0 p11.techlab-cdn.com
+0.0.0.0 p13872.top
 0.0.0.0 p19-sign.tiktokcdn-us.com
 0.0.0.0 p1r9krzh4y7rbbt.com
 0.0.0.0 p20.casino
@@ -23648,6 +23941,8 @@
 0.0.0.0 pabloobet.com
 0.0.0.0 pacashlessgambling.com
 0.0.0.0 pacasino.com
+0.0.0.0 pacecrm.org
+0.0.0.0 pachirasuryalogistic.com
 0.0.0.0 pacificalliancebank.com
 0.0.0.0 packagingbee.co
 0.0.0.0 packetforensics.com
@@ -23681,6 +23976,7 @@
 0.0.0.0 pagewiz.com
 0.0.0.0 pahalgrameensewasamiti.in
 0.0.0.0 paiement-dossier-1009.com
+0.0.0.0 paineljota.top
 0.0.0.0 painelvipreseller.com
 0.0.0.0 paintdotnet.ru
 0.0.0.0 paitohk-lotto.info
@@ -23817,6 +24113,7 @@
 0.0.0.0 pastiadajalan.pro
 0.0.0.0 pat.farvd.com
 0.0.0.0 patduggan.com
+0.0.0.0 patentlyze.com
 0.0.0.0 path-diepostbox.com
 0.0.0.0 pathfactory.com
 0.0.0.0 pathfindersafrica.com
@@ -23828,13 +24125,11 @@
 0.0.0.0 patriothealthpartner.com
 0.0.0.0 patxisdublin.com
 0.0.0.0 pauktun.space
-0.0.0.0 pauldorrellphotography.com
 0.0.0.0 paulecosconnect.com
 0.0.0.0 paveai.com
 0.0.0.0 paved.com
 0.0.0.0 pawsockenjoyer.site
 0.0.0.0 pay-bitigift.com
-0.0.0.0 pay-mx.com
 0.0.0.0 pay-per-leads.com
 0.0.0.0 pay838.com
 0.0.0.0 pay87365.com
@@ -23849,7 +24144,6 @@
 0.0.0.0 payment-confirmations.com
 0.0.0.0 payment-posh-verify.cfd
 0.0.0.0 payment-profile.info
-0.0.0.0 payment-sync.com
 0.0.0.0 payment.knb.group
 0.0.0.0 paymentautomations.biz
 0.0.0.0 paymentrecpt.com
@@ -23866,7 +24160,6 @@
 0.0.0.0 paypalusa.me
 0.0.0.0 paysecureverify.au
 0.0.0.0 paysecureverify.com
-0.0.0.0 payu-platnosc-kup.sbs
 0.0.0.0 paywall.production.ippen.space
 0.0.0.0 pazararna.com
 0.0.0.0 pb3.casino
@@ -23878,10 +24171,12 @@
 0.0.0.0 pcapredict.com
 0.0.0.0 pcdn.xmcdn.com
 0.0.0.0 pcriot.com
+0.0.0.0 pcsofts.site
 0.0.0.0 pcswap.org
 0.0.0.0 pdf-editore.com
 0.0.0.0 pdf-viewer-pro.com
 0.0.0.0 pdfacro.com
+0.0.0.0 pdfaid.com
 0.0.0.0 pdfbama.com
 0.0.0.0 pdfbamaa.com
 0.0.0.0 pdfgrip.com
@@ -23892,6 +24187,7 @@
 0.0.0.0 pe-data.de
 0.0.0.0 pearllemonleads.com
 0.0.0.0 pectationselea.info
+0.0.0.0 pedrolllogroup.com
 0.0.0.0 pee-files.nl
 0.0.0.0 pee.cn
 0.0.0.0 peerclick.com
@@ -23916,6 +24212,7 @@
 0.0.0.0 penalty-traffic.com
 0.0.0.0 penalty.casino
 0.0.0.0 pencilmediagrow.com
+0.0.0.0 pending-informationform.com
 0.0.0.0 pendo.io
 0.0.0.0 pennplaycasino.com
 0.0.0.0 pentagrafic.mx
@@ -23925,13 +24222,13 @@
 0.0.0.0 penumbra-extension.com
 0.0.0.0 penzadogshelter.site
 0.0.0.0 peopleacademy.glintinc.com
+0.0.0.0 peoplefirst-dev.com
 0.0.0.0 pepiteshopping.com
 0.0.0.0 pepper.com
 0.0.0.0 peppermillcasino.be
 0.0.0.0 pepperminds.nl
 0.0.0.0 pepsreview.com
 0.0.0.0 peputragroup.com
-0.0.0.0 peredivest.lol
 0.0.0.0 perelesky.ru
 0.0.0.0 perfectdeal.com
 0.0.0.0 perfectgiftchoice.life
@@ -23955,9 +24252,7 @@
 0.0.0.0 perniaspopupshop.com
 0.0.0.0 peropack.be
 0.0.0.0 perplecity.ai
-0.0.0.0 perplexity-advertising.com
 0.0.0.0 perplexity-beta-ads.com
-0.0.0.0 perplexity-beta.com
 0.0.0.0 perplexty.ai
 0.0.0.0 perplixity.ai
 0.0.0.0 persianeducation.ir
@@ -24003,12 +24298,12 @@
 0.0.0.0 pgsdemo.com
 0.0.0.0 ph-bet-casino.com
 0.0.0.0 ph-paldoplus.net
-0.0.0.0 ph-tg77.net
 0.0.0.0 ph.casino
 0.0.0.0 ph080.net
 0.0.0.0 ph33-casino.org
 0.0.0.0 ph777casino.com
 0.0.0.0 phantom-wallet.to
+0.0.0.0 phantomwalletupdate.com
 0.0.0.0 pharmacodel.com
 0.0.0.0 pharmahubbd.com
 0.0.0.0 phbusiness.net
@@ -24047,15 +24342,15 @@
 0.0.0.0 photolivebook.pro
 0.0.0.0 photosafe-hub.info
 0.0.0.0 photosofus.com
+0.0.0.0 phototan-commerz.com
 0.0.0.0 photowidget.net
 0.0.0.0 php-infra.oe24.at
 0.0.0.0 phplivesupport.com
 0.0.0.0 phrpjtnckf.com
 0.0.0.0 phtaxiservices.com
 0.0.0.0 physiohomecare.ch
-0.0.0.0 pi-751757261.lat
-0.0.0.0 pi-8592185.lat
-0.0.0.0 pi-oferta8704329826.sbs
+0.0.0.0 pi-8758721.lat
+0.0.0.0 pi-oferta059301.top
 0.0.0.0 pi-ogioszenie53294233.top
 0.0.0.0 pi-ogioszenie943302.top
 0.0.0.0 pi-ogioszenie9553022.top
@@ -24080,6 +24375,7 @@
 0.0.0.0 pictureurl.com
 0.0.0.0 pidetupop.com
 0.0.0.0 pieceauto-discount.com
+0.0.0.0 pienou.com
 0.0.0.0 pieplant.space
 0.0.0.0 pierredejonge.nl
 0.0.0.0 pifilubihu.shop
@@ -24216,7 +24512,9 @@
 0.0.0.0 pishbini90bet.bet
 0.0.0.0 pishbinibet.bet
 0.0.0.0 piska-sosidka-govno.asia
+0.0.0.0 pitanie.top
 0.0.0.0 pitchleads.com
+0.0.0.0 pivor42.com
 0.0.0.0 piwik.ag-projects.com
 0.0.0.0 piwik.betaalvereniging.nl
 0.0.0.0 piwik.bit.nl
@@ -24243,6 +24541,7 @@
 0.0.0.0 pixelpin.io
 0.0.0.0 pixelpoint.io
 0.0.0.0 pixelprivacy.com
+0.0.0.0 pixelrabbitstudio.top
 0.0.0.0 pixelriverforge.com
 0.0.0.0 pixels.ai
 0.0.0.0 pixelsandink.fr
@@ -24259,13 +24558,14 @@
 0.0.0.0 pizzahutsurvey.com
 0.0.0.0 pizzariatrattoria.com
 0.0.0.0 pizzeria-toscana-wachenheim-an-der-weinstrasse.de
+0.0.0.0 pj-beneficio.com
 0.0.0.0 pjatendimento-juridico.pro
 0.0.0.0 pjatualizacaosegura.live
 0.0.0.0 pjewelry.com
 0.0.0.0 pjtymy.cn
-0.0.0.0 pk-dostawa649307inpost.cyou
 0.0.0.0 pk-transport83746.top
 0.0.0.0 pk840.com
+0.0.0.0 pkfods.net
 0.0.0.0 pkfpost.nl
 0.0.0.0 pkom.eu
 0.0.0.0 pkoplink.com
@@ -24273,69 +24573,60 @@
 0.0.0.0 pks-legal.com
 0.0.0.0 pkt.nl
 0.0.0.0 pl-14982.click
-0.0.0.0 pl-2478935.sbs
+0.0.0.0 pl-2160154497.sbs
+0.0.0.0 pl-2360124497.sbs
 0.0.0.0 pl-294013.top
 0.0.0.0 pl-2wye3.sbs
 0.0.0.0 pl-382942.top
 0.0.0.0 pl-45566.top
-0.0.0.0 pl-555272h56238oferta44131415142333.sbs
-0.0.0.0 pl-625517r251627oferta5345336s444.sbs
 0.0.0.0 pl-635253846.click
+0.0.0.0 pl-637263.click
+0.0.0.0 pl-7131228.my
 0.0.0.0 pl-75512.top
 0.0.0.0 pl-77655.top
-0.0.0.0 pl-876523.sbs
 0.0.0.0 pl-876524.sbs
 0.0.0.0 pl-88412.top
+0.0.0.0 pl-904326.cfd
 0.0.0.0 pl-9382471.cfd
-0.0.0.0 pl-aukcja-39589285934.sbs
 0.0.0.0 pl-aukcja85234.shop
-0.0.0.0 pl-domenatestowa8462288.top
-0.0.0.0 pl-h11ps74915742.shop
-0.0.0.0 pl-httpsdigital738296.sbs
 0.0.0.0 pl-id-32198892s.cfd
-0.0.0.0 pl-numerbiletu32138491.sbs
-0.0.0.0 pl-numerbiletu47792391.sbs
-0.0.0.0 pl-numerbiletu72313919.sbs
-0.0.0.0 pl-numerbiletu93921391940.sbs
-0.0.0.0 pl-oferta-konsola-playstation-5.sbs
+0.0.0.0 pl-id-offer-3983-742-5712.sbs
 0.0.0.0 pl-oferta-lokalna54935093406.top
 0.0.0.0 pl-oferta-lokalna5894398543.click
-0.0.0.0 pl-oferta-prywatna92383.cfd
 0.0.0.0 pl-oferta217129.click
 0.0.0.0 pl-oferta2615701.click
 0.0.0.0 pl-oferta323541.click
+0.0.0.0 pl-oferta38025.cfd
 0.0.0.0 pl-oferta48691866.shop
 0.0.0.0 pl-oferta53214.click
 0.0.0.0 pl-oferta57423598.shop
-0.0.0.0 pl-oferta63059244.top
+0.0.0.0 pl-oferta644901.cfd
 0.0.0.0 pl-oferta6633.cfd
-0.0.0.0 pl-oferta723106578.sbs
+0.0.0.0 pl-oferta6664.cfd
 0.0.0.0 pl-oferta739167821.shop
-0.0.0.0 pl-oferta749370.lol
+0.0.0.0 pl-oferta756121.sbs
 0.0.0.0 pl-oferta78224.click
 0.0.0.0 pl-oferta784301099.surf
 0.0.0.0 pl-oferta7845hf5f.shop
-0.0.0.0 pl-oferta853654898.cfd
+0.0.0.0 pl-oferta90230982390.cfd
 0.0.0.0 pl-oferta90922750.sbs
 0.0.0.0 pl-oferta921.top
 0.0.0.0 pl-oferta95041.shop
-0.0.0.0 pl-oferta9605053.shop
 0.0.0.0 pl-oferta98278.click
 0.0.0.0 pl-ogloszenia-firmowe-id-883823.click
 0.0.0.0 pl-ogloszenia-firmowe83842.click
 0.0.0.0 pl-ogloszenia-firmowe8827323.click
 0.0.0.0 pl-ogloszenie-jaroslawkarasz-52.top
 0.0.0.0 pl-ogloszenie01291471940.shop
+0.0.0.0 pl-ogloszenie1289191.shop
 0.0.0.0 pl-ogloszenie5892778231.top
 0.0.0.0 pl-ogloszenie5924892137.click
 0.0.0.0 pl-ogloszenie5954196127.click
 0.0.0.0 pl-ogloszenie7489834822.click
-0.0.0.0 pl-oqloszenie88567138288271.sbs
-0.0.0.0 pl-oqloszenie9184192159126235125.sbs
+0.0.0.0 pl-oqloszenie91861419412159235125.sbs
 0.0.0.0 pl-rny0m.sbs
 0.0.0.0 pl-sklep7produkt512812497.shop
-0.0.0.0 pl-smart2344332234.lol
-0.0.0.0 pl-xbox-series-x-oferta1456.sbs
+0.0.0.0 pl-wladze.net
 0.0.0.0 pl-zakupy22012.top
 0.0.0.0 pl-zakupy811.top
 0.0.0.0 pl-zakupy90021.top
@@ -24343,9 +24634,10 @@
 0.0.0.0 pl01.owen.prolitteris.ch
 0.0.0.0 pl01.top
 0.0.0.0 pl0359id2353.rest
-0.0.0.0 pl204.sbs
+0.0.0.0 pl2059.sbs
 0.0.0.0 pl21943.top
 0.0.0.0 pl29354.top
+0.0.0.0 pl3342sdd.cyou
 0.0.0.0 pl39343.top
 0.0.0.0 pl452123125fsda2314.top
 0.0.0.0 pl47351.top
@@ -24358,8 +24650,8 @@
 0.0.0.0 pl73626.top
 0.0.0.0 pl74143.top
 0.0.0.0 pl74583.pl
-0.0.0.0 pl7483412345223sd23.shop
 0.0.0.0 pl76728.top
+0.0.0.0 pl76819.top
 0.0.0.0 pl7off34243ddads.cfd
 0.0.0.0 pl82133.top
 0.0.0.0 pl823jx09z2304jy381.shop
@@ -24395,6 +24687,7 @@
 0.0.0.0 planisteradmin.com
 0.0.0.0 planoti.click
 0.0.0.0 plantquil.com
+0.0.0.0 plashiki.com
 0.0.0.0 plasmic.run
 0.0.0.0 plastfab.com
 0.0.0.0 platano.ru
@@ -24441,7 +24734,6 @@
 0.0.0.0 playantwatch.com
 0.0.0.0 playcasino.com
 0.0.0.0 playcasino.vip
-0.0.0.0 playcasinoonline.ca
 0.0.0.0 playcasinos.ca
 0.0.0.0 playcontestofchampions.com
 0.0.0.0 playdigo.com
@@ -24449,6 +24741,7 @@
 0.0.0.0 player.accoona.com
 0.0.0.0 player.alloutwedding.com
 0.0.0.0 player.insuranceandhealth.com
+0.0.0.0 playerportalhub.com
 0.0.0.0 playfabapi.com
 0.0.0.0 playfame.com
 0.0.0.0 playfastcasino.com
@@ -24481,7 +24774,6 @@
 0.0.0.0 playfortuna-xlu.top
 0.0.0.0 playfortuna-yay.top
 0.0.0.0 playfortunacasino.net
-0.0.0.0 playfortunacasino.org
 0.0.0.0 playfrankcasino.com
 0.0.0.0 playground.xyz
 0.0.0.0 playhill.com
@@ -24500,7 +24792,6 @@
 0.0.0.0 playojo-casino.net
 0.0.0.0 playojo.de
 0.0.0.0 playojocasino-de.com
-0.0.0.0 playregalcasino.org
 0.0.0.0 playson.com
 0.0.0.0 playspielothek.de
 0.0.0.0 playstake.casino
@@ -24528,6 +24819,7 @@
 0.0.0.0 plinkocasino.se
 0.0.0.0 plinkogamecasino.com
 0.0.0.0 plkupteraz76321845326.me
+0.0.0.0 plmrkt.com
 0.0.0.0 plomeros24horasbogota-sas.com
 0.0.0.0 plotx.io
 0.0.0.0 plsxfbd.info
@@ -24547,13 +24839,14 @@
 0.0.0.0 plwan.com
 0.0.0.0 plymouthdentist.co
 0.0.0.0 plyr.io
+0.0.0.0 pm-auth78333i1.top
+0.0.0.0 pm-offera12812.top
 0.0.0.0 pm.dk
 0.0.0.0 pm5.casino
 0.0.0.0 pmcasino.com
 0.0.0.0 pmeimg8.com
 0.0.0.0 pmlatam.com
 0.0.0.0 pmm777.casino
-0.0.0.0 pmsml.cc
 0.0.0.0 pncverify.com
 0.0.0.0 pndsn.com
 0.0.0.0 pnsa1.byside.com
@@ -24561,6 +24854,7 @@
 0.0.0.0 pntsonlineapp.com
 0.0.0.0 pnzr4delgur5dlhtqcy7qqm6m7dkivxwh742enezpks5kswfpx7qrsid.onion
 0.0.0.0 pnzruro7syvwvefx5mpo2fhzi4jftgquynsqf3vy5x3no57yp2iz4nyd.onion
+0.0.0.0 pnzx6dwm5ed0amqrjq-y.com
 0.0.0.0 pobel.studio
 0.0.0.0 pobelstudio.com
 0.0.0.0 pocketbitcoindesktop.com
@@ -24581,6 +24875,7 @@
 0.0.0.0 poker88tip.com
 0.0.0.0 pokeraon9.com
 0.0.0.0 pokercasino.com
+0.0.0.0 pokerdom-b5r.top
 0.0.0.0 pokerdom-inz48.cfd
 0.0.0.0 pokerdom-kasino-money.top
 0.0.0.0 pokerdom-online2374.casino
@@ -24614,6 +24909,7 @@
 0.0.0.0 pokiesnet-casino.com
 0.0.0.0 pokiespinscasino.net
 0.0.0.0 pokiesurf-casino.online
+0.0.0.0 poland-order.sbs
 0.0.0.0 polandonlinecasinos.com
 0.0.0.0 polar.moe
 0.0.0.0 polaranalytics.co
@@ -24636,11 +24932,13 @@
 0.0.0.0 polinex.org
 0.0.0.0 politecnicomayor.edu.co
 0.0.0.0 politienl.nl
+0.0.0.0 polix.cc
 0.0.0.0 poll.ai
 0.0.0.0 polldaddy.com
 0.0.0.0 pollfish.com
 0.0.0.0 pollforall.com
 0.0.0.0 pollo.ai
+0.0.0.0 pollymarket.world
 0.0.0.0 pollywoginabog.net
 0.0.0.0 polora.top
 0.0.0.0 polse.us
@@ -24648,22 +24946,30 @@
 0.0.0.0 polyarush.com
 0.0.0.0 polyblink.com
 0.0.0.0 polycasino.com
+0.0.0.0 polycore.cc
 0.0.0.0 polycore.club
+0.0.0.0 polydep.com
 0.0.0.0 polydexy.com
 0.0.0.0 polyfucked.top
 0.0.0.0 polyfucker.space
 0.0.0.0 polylook.cc
+0.0.0.0 polymak.cc
+0.0.0.0 polymarket-labs.click
 0.0.0.0 polymarket.casino
 0.0.0.0 polymarket.com
 0.0.0.0 polymrkt.cc
 0.0.0.0 polymusk.net
+0.0.0.0 polyrnarket.cc
 0.0.0.0 polyrnarket.vip
 0.0.0.0 polyspace.cc
+0.0.0.0 polysupport.team
 0.0.0.0 polywax.net
 0.0.0.0 polyxchange.net
+0.0.0.0 polyxmarket.com
 0.0.0.0 pommi-casinos.fi
 0.0.0.0 pommicasino.fi
 0.0.0.0 pommicasinos.com
+0.0.0.0 poodoobb.com
 0.0.0.0 poodpted.com
 0.0.0.0 poool.fr
 0.0.0.0 poopy.com
@@ -24698,12 +25004,15 @@
 0.0.0.0 portail-scan.com
 0.0.0.0 portail-zen.com
 0.0.0.0 portal-express.live
+0.0.0.0 portal-gateway.net
+0.0.0.0 portal-juridico.app
 0.0.0.0 portal-login-access.net
 0.0.0.0 portal-stpmex.mx
 0.0.0.0 portal-stpmex.net
 0.0.0.0 portal.click-chat.app
 0.0.0.0 portal.eu.numbereight.ai
 0.0.0.0 portal.websecurityscan.eu
+0.0.0.0 portal36-agency-metaportalemail.com
 0.0.0.0 portalcanje.help
 0.0.0.0 portalchargekz.org
 0.0.0.0 portaldecanjes.click
@@ -24711,9 +25020,9 @@
 0.0.0.0 portall-stpmex.com
 0.0.0.0 portalminhaempresa.digital
 0.0.0.0 portalverifydigital.shop
-0.0.0.0 portel-stpmex.com
 0.0.0.0 portlycrash.com
 0.0.0.0 portuil.my
+0.0.0.0 porugo.com
 0.0.0.0 posh-casino.com
 0.0.0.0 posidocasino.com
 0.0.0.0 positive-ads.com
@@ -24730,8 +25039,7 @@
 0.0.0.0 postl.fi
 0.0.0.0 postlmg.pics
 0.0.0.0 postmarkapp.com
-0.0.0.0 postoffers.cfd
-0.0.0.0 postoffers.top
+0.0.0.0 postoffer.cyou
 0.0.0.0 postpilot.ma
 0.0.0.0 postscript.io
 0.0.0.0 postservice-wollerau.ch
@@ -24763,6 +25071,7 @@
 0.0.0.0 poxupload2.biz
 0.0.0.0 poyang.com
 0.0.0.0 pozdravizbeograda.com
+0.0.0.0 pp-inpost.cfd
 0.0.0.0 pp-poker.eu
 0.0.0.0 pp.ua
 0.0.0.0 ppcbidmax.com
@@ -24807,12 +25116,14 @@
 0.0.0.0 praktijkyentegevers.nl
 0.0.0.0 praktijkyourinnerflow.nl
 0.0.0.0 pranagoodenergy.nl
+0.0.0.0 prataprathi.in
 0.0.0.0 prava112.com
 0.0.0.0 pravanashih.com
 0.0.0.0 pravoslav-expo.ru
 0.0.0.0 praxis-heilsam.info
 0.0.0.0 prconsultancy.org
 0.0.0.0 prda303.vip
+0.0.0.0 prdect.lat
 0.0.0.0 prebid-server.com
 0.0.0.0 prebid.blogcluster.nl
 0.0.0.0 prebid.cloud
@@ -24823,6 +25134,7 @@
 0.0.0.0 preciso.net
 0.0.0.0 pred.co
 0.0.0.0 predic.io
+0.0.0.0 predicate.cc
 0.0.0.0 predicate.club
 0.0.0.0 predicate.live
 0.0.0.0 predicate.world
@@ -24834,10 +25146,12 @@
 0.0.0.0 predictiveanalyticsworld.com
 0.0.0.0 predictmex.com
 0.0.0.0 predicton.org
+0.0.0.0 predictum.cc
 0.0.0.0 predictum.pro
 0.0.0.0 predivo.trade
 0.0.0.0 preds.co
 0.0.0.0 predxmarket.xyz
+0.0.0.0 preentootmist.org
 0.0.0.0 prefcasino.com
 0.0.0.0 prefinery.com
 0.0.0.0 prejointl.info
@@ -24915,6 +25229,7 @@
 0.0.0.0 primefamily-annulation.com
 0.0.0.0 primeforge.ai
 0.0.0.0 primenord.vip
+0.0.0.0 primeproduct.club
 0.0.0.0 primeproxy.space
 0.0.0.0 primeresortstay.com
 0.0.0.0 primerollerscasino.com
@@ -24924,11 +25239,13 @@
 0.0.0.0 primespace-video.com
 0.0.0.0 primespielhalle.de
 0.0.0.0 primesurveys.com
+0.0.0.0 primetel-tel.com
 0.0.0.0 primetime-kids.ru
 0.0.0.0 primewebaffiliates.com
 0.0.0.0 primewidgets.com
 0.0.0.0 primis.tech
 0.0.0.0 primo.design
+0.0.0.0 primtel-tel.com
 0.0.0.0 princesscasino.io
 0.0.0.0 princesscasino.ro
 0.0.0.0 prindustry.com
@@ -24947,7 +25264,6 @@
 0.0.0.0 prismanalytics3947.com
 0.0.0.0 prismanote.com
 0.0.0.0 prismcasino.com
-0.0.0.0 pritue.com
 0.0.0.0 priv.center
 0.0.0.0 privacy-center.org
 0.0.0.0 privacy-mgmt.com
@@ -24992,7 +25308,6 @@
 0.0.0.0 productoslili.cl
 0.0.0.0 productsup.com
 0.0.0.0 producttesting.us
-0.0.0.0 produkt49403.sbs
 0.0.0.0 professional-interviews.com
 0.0.0.0 professionele-biosensor.com
 0.0.0.0 profile-counter.glitch.me
@@ -25037,6 +25352,7 @@
 0.0.0.0 promotions.iasbet.com
 0.0.0.0 promotrades.com
 0.0.0.0 promotrades.nl
+0.0.0.0 promotunisia.com
 0.0.0.0 promptissimo.app
 0.0.0.0 promptspark.net
 0.0.0.0 promptwatch.com
@@ -25068,6 +25384,8 @@
 0.0.0.0 protected-request.com
 0.0.0.0 protected.media
 0.0.0.0 protectionwire.com
+0.0.0.0 protestobh.com
+0.0.0.0 protestocampinas.com
 0.0.0.0 protkani93.ru
 0.0.0.0 proton-network.com
 0.0.0.0 protonmails.com
@@ -25087,6 +25405,7 @@
 0.0.0.0 proximitymarketing.com
 0.0.0.0 proxistore.com
 0.0.0.0 proxy-man.com
+0.0.0.0 proxy-store.cc
 0.0.0.0 proxy.speechkit.io
 0.0.0.0 proxy4u.com
 0.0.0.0 proxyclick.com
@@ -25109,8 +25428,8 @@
 0.0.0.0 prxyhub.click
 0.0.0.0 prywatne7239.shop
 0.0.0.0 pryzmads.com
+0.0.0.0 przelewy24.shop
 0.0.0.0 ps-ps.cc
-0.0.0.0 ps-transport603.top
 0.0.0.0 pscriven.com
 0.0.0.0 psd.markets
 0.0.0.0 pseint.net
@@ -25123,13 +25442,13 @@
 0.0.0.0 psikologer.com
 0.0.0.0 psionicsandhorses.net
 0.0.0.0 psionline.com
-0.0.0.0 pslandscapingnebraska.com
 0.0.0.0 pstatp.com
 0.0.0.0 pstbn.dev
 0.0.0.0 psychicvisionsbygina.com
 0.0.0.0 psycho-tests.com
 0.0.0.0 psymedpharm.com
 0.0.0.0 psyrusec.com
+0.0.0.0 pt-gls.top
 0.0.0.0 ptai.in
 0.0.0.0 ptdrw.com
 0.0.0.0 ptfuturewebinarfrellanceece.net
@@ -25206,7 +25525,6 @@
 0.0.0.0 punt.com
 0.0.0.0 puntcasino.io
 0.0.0.0 puntoscommessecasino.it
-0.0.0.0 puntosypremios.click
 0.0.0.0 puqxr.com
 0.0.0.0 purbalinggamandiri.com
 0.0.0.0 pure.casino
@@ -25246,11 +25564,20 @@
 0.0.0.0 pvcy.me
 0.0.0.0 pvolvestudlos.com
 0.0.0.0 pvphood.cc
+0.0.0.0 pwa-marketing.com
 0.0.0.0 pwj.biqugezw.com
-0.0.0.0 pwpwwp.sbs
 0.0.0.0 pws.casino
 0.0.0.0 px-cdn.net
 0.0.0.0 px-cloud.net
+0.0.0.0 px000.shop
+0.0.0.0 px001.shop
+0.0.0.0 px002.shop
+0.0.0.0 px003.shop
+0.0.0.0 px005.shop
+0.0.0.0 px111.shop
+0.0.0.0 px222.shop
+0.0.0.0 px555.shop
+0.0.0.0 px666.shop
 0.0.0.0 pxcounter.ru
 0.0.0.0 pxene.com
 0.0.0.0 pxlecdn.com
@@ -25262,6 +25589,7 @@
 0.0.0.0 pxyedge.com
 0.0.0.0 py.md
 0.0.0.0 py.qlogo.cn
+0.0.0.0 py325.com
 0.0.0.0 pyerc.com
 0.0.0.0 pym.nprapps.org
 0.0.0.0 pymons.is
@@ -25274,6 +25602,7 @@
 0.0.0.0 pzz.io
 0.0.0.0 q-linktech8023.com
 0.0.0.0 q-r.to
+0.0.0.0 q-track-au.com
 0.0.0.0 q101.casino
 0.0.0.0 q102.casino
 0.0.0.0 q103.casino
@@ -25295,6 +25624,7 @@
 0.0.0.0 qanta.info
 0.0.0.0 qanxing.com
 0.0.0.0 qatarcasinobonuses.com
+0.0.0.0 qavrix.vip
 0.0.0.0 qbcares.com
 0.0.0.0 qbet.com
 0.0.0.0 qbetscasinode.com
@@ -25328,10 +25658,12 @@
 0.0.0.0 qjgarden.com
 0.0.0.0 qjgicaging-bi.roomtourist.ru
 0.0.0.0 qkbzp.com
+0.0.0.0 ql9pmbms6a3fuq.cfd
 0.0.0.0 qlik.com
 0.0.0.0 qloer.com
 0.0.0.0 qloudstat.com
 0.0.0.0 qltrk.com
+0.0.0.0 qlu886.sbs
 0.0.0.0 qmlog.baertt.com
 0.0.0.0 qmr53v.info
 0.0.0.0 qmrktng.com
@@ -25352,6 +25684,7 @@
 0.0.0.0 qq2.co
 0.0.0.0 qq61.com
 0.0.0.0 qqzu.com
+0.0.0.0 qr-2dcode.com
 0.0.0.0 qr-codes.io
 0.0.0.0 qr-generator.ai
 0.0.0.0 qr-procedure.com
@@ -25359,7 +25692,6 @@
 0.0.0.0 qr.fm
 0.0.0.0 qr.link
 0.0.0.0 qr2.it
-0.0.0.0 qrbyw.xyz
 0.0.0.0 qrc.sh
 0.0.0.0 qrco.de
 0.0.0.0 qrcodechimp.page
@@ -25457,19 +25789,24 @@
 0.0.0.0 quixisinal.com
 0.0.0.0 quizgo-widget.ru
 0.0.0.0 qumel.link
+0.0.0.0 qunex35.com
+0.0.0.0 quorenthos.vip
 0.0.0.0 quotientapp.com
 0.0.0.0 qurankarim.xyz
 0.0.0.0 qustodio.com
 0.0.0.0 quyaoya.com
 0.0.0.0 qvidian.com
+0.0.0.0 qvngxowfmvvu.info
 0.0.0.0 qw7.casino
 0.0.0.0 qweas.com
+0.0.0.0 qwfwhg4.lol
 0.0.0.0 qwjiance.com
 0.0.0.0 qwkcheckout.com
 0.0.0.0 qyt5qykw.cn
 0.0.0.0 qzdfc.com
 0.0.0.0 r-e.kr
 0.0.0.0 r-itservices.bzh
+0.0.0.0 r-track-au.com
 0.0.0.0 r.254a.com
 0.0.0.0 r.bxb.oupeng.com
 0.0.0.0 r.wdfl.co
@@ -25494,7 +25831,6 @@
 0.0.0.0 race-casino.net
 0.0.0.0 racebets.de
 0.0.0.0 racestrech.info
-0.0.0.0 radesashar.com
 0.0.0.0 radioshartbandi.bet
 0.0.0.0 radioshartbandi.casino
 0.0.0.0 radioshartbandi.chat
@@ -25525,6 +25861,7 @@
 0.0.0.0 rakutenadvertising.com
 0.0.0.0 rakutenmarketing.com
 0.0.0.0 ralind.at
+0.0.0.0 ralix39.com
 0.0.0.0 rallymind.com
 0.0.0.0 ramenizakaya-himeji.com
 0.0.0.0 ramqprofessionnel.com
@@ -25575,6 +25912,7 @@
 0.0.0.0 rapleaf.com
 0.0.0.0 raptor-casino.org
 0.0.0.0 raqeem-tech.com
+0.0.0.0 rarer.top
 0.0.0.0 rasabet.info
 0.0.0.0 rasgthaufd.com
 0.0.0.0 rasmes.at
@@ -25621,6 +25959,7 @@
 0.0.0.0 rb922.top
 0.0.0.0 rbcode.net
 0.0.0.0 rbdf8uzi.housinganywhere.com
+0.0.0.0 rblxshaders.com
 0.0.0.0 rbx.tg
 0.0.0.0 rbxcursor.cc
 0.0.0.0 rbxlab.st
@@ -25632,9 +25971,11 @@
 0.0.0.0 rcassocies.com
 0.0.0.0 rcl.ink
 0.0.0.0 rcsmetrics.it
+0.0.0.0 rcwnmnwts-ntsms.site
 0.0.0.0 rd.kuaigames.com
 0.0.0.0 rdandx.com
 0.0.0.0 rdg.io
+0.0.0.0 rdmf222.com
 0.0.0.0 rdrplay.ru
 0.0.0.0 rdstation.com
 0.0.0.0 rdt.li
@@ -25652,8 +25993,11 @@
 0.0.0.0 readwise.top
 0.0.0.0 readymedhealthcare.com
 0.0.0.0 realbet99slot.com
+0.0.0.0 realbotxes.com
+0.0.0.0 realbotxs.com
 0.0.0.0 realcasino.fun
 0.0.0.0 realcasinoscanada.com
+0.0.0.0 realcity.io
 0.0.0.0 realestatecotblrp.vu
 0.0.0.0 realestateranchi.in
 0.0.0.0 realestatetosell.com
@@ -25668,6 +26012,7 @@
 0.0.0.0 realmoney-casino.ca
 0.0.0.0 realprize.com
 0.0.0.0 realtorbala.ca
+0.0.0.0 realtymark.net
 0.0.0.0 realtyww.info
 0.0.0.0 realvnc.com
 0.0.0.0 realz.com
@@ -25693,8 +26038,8 @@
 0.0.0.0 reclamefolder.org
 0.0.0.0 reco-mail.bonprix.de
 0.0.0.0 recommendme.online
-0.0.0.0 recompensasonline.click
 0.0.0.0 recordedfuture.com
+0.0.0.0 recovery-copyright.com
 0.0.0.0 recreativ.com
 0.0.0.0 recruitersglobal.net
 0.0.0.0 recruitics.com
@@ -25718,6 +26063,7 @@
 0.0.0.0 redirect.me
 0.0.0.0 redirecthelp.com
 0.0.0.0 redirection-essai.com
+0.0.0.0 redjaxfire.com
 0.0.0.0 redkings.de
 0.0.0.0 redstagcasino.eu
 0.0.0.0 redstarcasino57.eu
@@ -25747,7 +26093,6 @@
 0.0.0.0 refreshhealthandwellness.com
 0.0.0.0 refrigerationtechnician.com
 0.0.0.0 refuel-casino.org
-0.0.0.0 refund-advertisers.com
 0.0.0.0 refvsb.com
 0.0.0.0 reg.tiscali.cz
 0.0.0.0 reg2301.casino
@@ -25755,6 +26100,8 @@
 0.0.0.0 regencycasino.gr
 0.0.0.0 regencycasinos.gr
 0.0.0.0 regionalserver.com
+0.0.0.0 registersso.com
+0.0.0.0 registre-eu.org
 0.0.0.0 registre-euro.org
 0.0.0.0 registre-societes-europeennes.org
 0.0.0.0 registrenumerique.pro
@@ -25793,7 +26140,6 @@
 0.0.0.0 remerge.io
 0.0.0.0 remind.me
 0.0.0.0 remindee.io
-0.0.0.0 remoqu.com
 0.0.0.0 remote-otp.com
 0.0.0.0 remote88.com
 0.0.0.0 remotecam.nu
@@ -25811,10 +26157,12 @@
 0.0.0.0 renewabonne3ds.com
 0.0.0.0 renewal-myaccount.com
 0.0.0.0 renomag.cz
+0.0.0.0 renovacaoempresa.pro
 0.0.0.0 renovacion-en-linea.com
 0.0.0.0 renpaste.top
 0.0.0.0 rentacar-zagreb.hr
 0.0.0.0 rentadefrio.com
+0.0.0.0 renteez.net
 0.0.0.0 renteres.ru
 0.0.0.0 rentracks.me
 0.0.0.0 rents.ac
@@ -25826,6 +26174,7 @@
 0.0.0.0 replaypoker.com
 0.0.0.0 report-uri.com
 0.0.0.0 report-uri.io
+0.0.0.0 report.com
 0.0.0.0 reportgarden.com
 0.0.0.0 reportinghour.com
 0.0.0.0 reportingninja.com
@@ -25854,6 +26203,7 @@
 0.0.0.0 researchintel.com
 0.0.0.0 resell-toggle-prod.onrender.com
 0.0.0.0 reselling.services
+0.0.0.0 reservationpoland-pl.cfd
 0.0.0.0 reservebookphot.pro
 0.0.0.0 reservphotoinstay.one
 0.0.0.0 reservphotoinstaynow.shop
@@ -25861,11 +26211,11 @@
 0.0.0.0 resgatlivelx.click
 0.0.0.0 resib.ru
 0.0.0.0 residenzaroma-tropea.it
-0.0.0.0 resight-cheats.net
 0.0.0.0 resilio.com
 0.0.0.0 reslug.link
 0.0.0.0 reso.no
 0.0.0.0 resolve.bet
+0.0.0.0 resolvecenprot.com
 0.0.0.0 resortscasino.com
 0.0.0.0 resource-hub-ui.ostro.app
 0.0.0.0 resourcecloud.shop
@@ -25879,7 +26229,6 @@
 0.0.0.0 responsys.net
 0.0.0.0 respublikadays.com
 0.0.0.0 ressourceshumains.com
-0.0.0.0 restbucket.xyz
 0.0.0.0 restoran3.ru
 0.0.0.0 restsetestes.com
 0.0.0.0 resu.io
@@ -25947,6 +26296,7 @@
 0.0.0.0 reyhanebeheshti.xyz
 0.0.0.0 rezadel.com
 0.0.0.0 rezerwacja49228.click
+0.0.0.0 rezerwacja517221.click
 0.0.0.0 rezerwacja5274.click
 0.0.0.0 rezerwacja544125.click
 0.0.0.0 rezerwacja617485.click
@@ -25958,6 +26308,7 @@
 0.0.0.0 rfsnschweizgruppe.com
 0.0.0.0 rftmacncheese.com
 0.0.0.0 rfygcy.com
+0.0.0.0 rgjd-cnc.com
 0.0.0.0 rgom10-en.url.trendmicro.com
 0.0.0.0 rgpd-smartclip.com
 0.0.0.0 rhetorik.com
@@ -25981,10 +26332,11 @@
 0.0.0.0 richyfishcasino.com
 0.0.0.0 ricky-casinos.com
 0.0.0.0 rickycasino.com
+0.0.0.0 ricohtrac.com
+0.0.0.0 riddastore.com
 0.0.0.0 riddle.com
 0.0.0.0 riddlefilmingrecords.com
 0.0.0.0 ridercasino.com
-0.0.0.0 riensy.com
 0.0.0.0 rierra-ads.com
 0.0.0.0 rigacdn.in
 0.0.0.0 rigel1poker.com
@@ -26120,6 +26472,7 @@
 0.0.0.0 riverscasino.com
 0.0.0.0 riversidecasinoandresort.com
 0.0.0.0 rivingtonclarks.com
+0.0.0.0 rivonela.shop
 0.0.0.0 riwitamo.com
 0.0.0.0 riyaziatumumi.xyz
 0.0.0.0 riyazinikokar.xyz
@@ -26177,11 +26530,10 @@
 0.0.0.0 roblox.et
 0.0.0.0 roblox.fo
 0.0.0.0 roblox.gf
-0.0.0.0 roblox.ly
+0.0.0.0 roblox.gs
 0.0.0.0 roblox.mq
 0.0.0.0 roblox.rw
 0.0.0.0 roblox.ss
-0.0.0.0 robloxapps.com
 0.0.0.0 robloxcommunity.com
 0.0.0.0 robloxcorporation.com
 0.0.0.0 robloxfree.com
@@ -26299,7 +26651,6 @@
 0.0.0.0 royalcare-sy.com
 0.0.0.0 royalcasino-slots.com
 0.0.0.0 royalcasino.dk
-0.0.0.0 royalconsult416.cfd
 0.0.0.0 royaldoorsspringdale.com
 0.0.0.0 royale500casino.net
 0.0.0.0 royalen.com
@@ -26343,6 +26694,7 @@
 0.0.0.0 rsh.casino
 0.0.0.0 rsms.me
 0.0.0.0 rstat.ru
+0.0.0.0 rt-1981.top
 0.0.0.0 rt.sharepoint.com
 0.0.0.0 rt66casino.com
 0.0.0.0 rtas.videocc.net
@@ -26404,6 +26756,7 @@
 0.0.0.0 rustichelli.com
 0.0.0.0 rustlnsurance.com
 0.0.0.0 ruten.observer
+0.0.0.0 ruthaiv.com
 0.0.0.0 ruthweinberg.com
 0.0.0.0 rutor.org.in
 0.0.0.0 rutracker.org
@@ -26431,6 +26784,7 @@
 0.0.0.0 s-medicus.si
 0.0.0.0 s-pc.webyze.com
 0.0.0.0 s-takahashi.jp
+0.0.0.0 s-track-au.com
 0.0.0.0 s.abcache.com
 0.0.0.0 s.dsqjkc.com
 0.0.0.0 s.flocdn.com
@@ -26441,7 +26795,11 @@
 0.0.0.0 s.xlgmedia.com
 0.0.0.0 s.ytimg.com
 0.0.0.0 s.znctrack.net
+0.0.0.0 s0y26.com
 0.0.0.0 s0y59.com
+0.0.0.0 s0y62.com
+0.0.0.0 s0y69.com
+0.0.0.0 s0y73.com
 0.0.0.0 s1.hiapk.com
 0.0.0.0 s1.qiuyi.cn
 0.0.0.0 s1.symcb.com
@@ -26449,6 +26807,7 @@
 0.0.0.0 s1ot.casino
 0.0.0.0 s24.com
 0.0.0.0 s2stracking.com
+0.0.0.0 s2xyx3r9g1vvgki12i.icu
 0.0.0.0 s30.casino
 0.0.0.0 s31242.pcdn.co
 0.0.0.0 s40.casino
@@ -26464,6 +26823,7 @@
 0.0.0.0 s78.casino
 0.0.0.0 s7pvczdc.pro
 0.0.0.0 s81c.com
+0.0.0.0 s912001389.click
 0.0.0.0 s95.casino
 0.0.0.0 s96.casino
 0.0.0.0 s97.casino
@@ -26511,7 +26871,7 @@
 0.0.0.0 safeopt.com
 0.0.0.0 safephoto-vault.info
 0.0.0.0 saferwet.com
-0.0.0.0 safety-mcc.com
+0.0.0.0 safeservice.info
 0.0.0.0 safeuploadz.com
 0.0.0.0 safevault-hub.info
 0.0.0.0 safrica.com
@@ -26568,10 +26928,9 @@
 0.0.0.0 san-sid.com
 0.0.0.0 san.aq
 0.0.0.0 sanalytics.spreadshirt.com
-0.0.0.0 sanaminfotech.online
-0.0.0.0 sand245.cfd
 0.0.0.0 sandata.de
 0.0.0.0 sandiacasino.com
+0.0.0.0 sandiegomobiletire.com
 0.0.0.0 sandraschouten.com
 0.0.0.0 sandsiv.com
 0.0.0.0 sandybeachesandsunsets.com
@@ -26585,7 +26944,7 @@
 0.0.0.0 sansec.watch
 0.0.0.0 sanskrit.com
 0.0.0.0 sanspapiers.info
-0.0.0.0 santaclaracountyproperties.com
+0.0.0.0 santander-bloquear.com
 0.0.0.0 santanderarena.cl
 0.0.0.0 sante-vitalite-aide.com
 0.0.0.0 santhividyalayaicse.com
@@ -26610,6 +26969,8 @@
 0.0.0.0 saun4.com
 0.0.0.0 sauna.dev
 0.0.0.0 sauv.info
+0.0.0.0 sav-france-contentieux.com
+0.0.0.0 sav-ma-contestation.com
 0.0.0.0 sav-prime-charge-backs.com
 0.0.0.0 sava-line.hu
 0.0.0.0 savannahadventureslimited.com
@@ -26628,8 +26989,10 @@
 0.0.0.0 saxwh55.com
 0.0.0.0 saxysec.com
 0.0.0.0 saymedia-content.com
+0.0.0.0 sayosay.cc
 0.0.0.0 sazebetonarme.xyz
 0.0.0.0 sazehayefooladi.xyz
+0.0.0.0 sb-it-support.com
 0.0.0.0 sb123-login.mobi
 0.0.0.0 sb5.casino
 0.0.0.0 sbb-info.top
@@ -26638,6 +27001,7 @@
 0.0.0.0 sberanalytics.ru
 0.0.0.0 sbetp.com
 0.0.0.0 sbfplay99.com
+0.0.0.0 sbi-whgp.cfd
 0.0.0.0 sbmods.top
 0.0.0.0 sbotop.net
 0.0.0.0 sbphototours.com
@@ -26646,7 +27010,6 @@
 0.0.0.0 scamadviser.com
 0.0.0.0 scan-recouvrement.com
 0.0.0.0 scan-updseq.top
-0.0.0.0 scan-usdtsecure.com
 0.0.0.0 scan.coverity.com
 0.0.0.0 scan.page
 0.0.0.0 scanbot.io
@@ -26675,8 +27038,10 @@
 0.0.0.0 schibsted.no
 0.0.0.0 schibsted.tech
 0.0.0.0 scholarshipsads.com
+0.0.0.0 schools-account.com
 0.0.0.0 schoolunlock.info
 0.0.0.0 schtrekh.de
+0.0.0.0 schubert-kamphausen.de
 0.0.0.0 schuctz.click
 0.0.0.0 schunk-usa.com
 0.0.0.0 schwarzteam.eu
@@ -26738,7 +27103,6 @@
 0.0.0.0 scw0.com
 0.0.0.0 sd-hope.org
 0.0.0.0 sd7.casino
-0.0.0.0 sd78.qpon
 0.0.0.0 sdc.agenziaentrate.it
 0.0.0.0 sdelanounas.ru
 0.0.0.0 sdhomeinspectors.com
@@ -26763,7 +27127,6 @@
 0.0.0.0 seamless.ai
 0.0.0.0 seamly-app.com
 0.0.0.0 search-aml.net
-0.0.0.0 search0046.cfd
 0.0.0.0 searchblox.com
 0.0.0.0 searchg2-assets.crownpeak.net
 0.0.0.0 searchmetrics.com
@@ -26813,6 +27176,7 @@
 0.0.0.0 securebankinggroup.org
 0.0.0.0 securecapitalcorporationlimited.com
 0.0.0.0 securecasino.ca
+0.0.0.0 securedsite.cloud
 0.0.0.0 securefileshared.info
 0.0.0.0 securefilestorage.net
 0.0.0.0 securefindomestic.com
@@ -26826,13 +27190,10 @@
 0.0.0.0 secureserver.net
 0.0.0.0 securevalveengine.com
 0.0.0.0 securipassinfo-sg.com
-0.0.0.0 securite-client.info
 0.0.0.0 securiti.ai
-0.0.0.0 security-ads.com
 0.0.0.0 security-alerters.info
 0.0.0.0 security-analyze.ltd
 0.0.0.0 security-database.com
-0.0.0.0 security-mcc.com
 0.0.0.0 securityawareness.cc
 0.0.0.0 securityiq.infosecinstitute.com
 0.0.0.0 securitysoftwarezone.com
@@ -26888,11 +27249,8 @@
 0.0.0.0 sematext.com
 0.0.0.0 semencepourlavie.org
 0.0.0.0 semetricmedia.com
-0.0.0.0 semipearl4379.cfd
 0.0.0.0 semoea.nl
 0.0.0.0 semprivacy.com
-0.0.0.0 semrush-ai.com
-0.0.0.0 semrushads-ai.com
 0.0.0.0 sena.casino
 0.0.0.0 send-preobi.life
 0.0.0.0 sendgrid.com
@@ -26906,7 +27264,6 @@
 0.0.0.0 sendoutcards.com
 0.0.0.0 sendpicz.com
 0.0.0.0 sendpulse.com
-0.0.0.0 sendungsauskunftdpd.click
 0.0.0.0 sendungwirdzugestelltc.top
 0.0.0.0 sendungwirdzugestelltx.top
 0.0.0.0 sendx.io
@@ -27062,6 +27419,9 @@
 0.0.0.0 sgtm.plein.nl
 0.0.0.0 sh-stt.com
 0.0.0.0 sh0.casino
+0.0.0.0 sh0pify14.com
+0.0.0.0 sh0pify15.com
+0.0.0.0 sh0pify68.com
 0.0.0.0 sh7bwn8trk.com
 0.0.0.0 shaadonline.com
 0.0.0.0 shaderzone.org
@@ -27076,6 +27436,7 @@
 0.0.0.0 shalomrav.org
 0.0.0.0 shamannika.ru
 0.0.0.0 shamirit.com
+0.0.0.0 shandongqiyun.com
 0.0.0.0 shansbartar.bet
 0.0.0.0 shansline.com
 0.0.0.0 shansplus42.ru
@@ -27087,11 +27448,14 @@
 0.0.0.0 shareasale-analytics.com
 0.0.0.0 shared.piwik.prisma-it.com
 0.0.0.0 shareddocumentdrivehub.com
+0.0.0.0 sharedfiles.pw
 0.0.0.0 sharedfuturetech.com
 0.0.0.0 sharedmsform.com
 0.0.0.0 sharedocumentsystem.com
+0.0.0.0 sharefiles.email
 0.0.0.0 sharefolders.org
 0.0.0.0 sharehub.space
+0.0.0.0 sharemyhtml.com
 0.0.0.0 sharemyinsights.com
 0.0.0.0 sharepoint-externals.com
 0.0.0.0 sharesoftware24.com
@@ -27116,8 +27480,11 @@
 0.0.0.0 shartland.com
 0.0.0.0 shartmag.bet
 0.0.0.0 shartplus.com
+0.0.0.0 shashen.top
 0.0.0.0 shasta-collector-production.upwork.com
 0.0.0.0 shatki.info
+0.0.0.0 shaywua.fit
+0.0.0.0 shaywuc.wiki
 0.0.0.0 shbywsd.cn
 0.0.0.0 shdufysuf.com
 0.0.0.0 sheep.casino
@@ -27133,6 +27500,7 @@
 0.0.0.0 shenyun.com
 0.0.0.0 shenyun.org
 0.0.0.0 shenyunperformingarts.org
+0.0.0.0 sherlock-report.ai
 0.0.0.0 sherpahelpinghand.com
 0.0.0.0 shershvpn.space
 0.0.0.0 shibeiou.com
@@ -27161,7 +27529,7 @@
 0.0.0.0 shizizhisha.com
 0.0.0.0 shn-host.ru
 0.0.0.0 sho.ai
-0.0.0.0 shoesearthquake.xyz
+0.0.0.0 shoeshowshoes.com
 0.0.0.0 shootercasino.com
 0.0.0.0 shootingstraightradio.com
 0.0.0.0 shop-links.co
@@ -27177,6 +27545,10 @@
 0.0.0.0 shopeemypartner.com
 0.0.0.0 shopeesellerjob.com
 0.0.0.0 shopfc24h.com
+0.0.0.0 shopi27.com
+0.0.0.0 shopi35.com
+0.0.0.0 shopi60.com
+0.0.0.0 shopi64.com
 0.0.0.0 shopicial.com
 0.0.0.0 shopifym.com
 0.0.0.0 shopinformatie.nl
@@ -27221,7 +27593,9 @@
 0.0.0.0 shrill-definition.com
 0.0.0.0 shrinkme.click
 0.0.0.0 shrturl.app
+0.0.0.0 shuangtoushe.net
 0.0.0.0 shucaihangjia.com
+0.0.0.0 shufti.com
 0.0.0.0 shuiguo.com
 0.0.0.0 shuqistat.com
 0.0.0.0 shushijiameng123.com
@@ -27236,7 +27610,6 @@
 0.0.0.0 sibforms.com
 0.0.0.0 sicasino.org
 0.0.0.0 siclustrade.com
-0.0.0.0 sideaapliccacccionn.com
 0.0.0.0 sidekick.la
 0.0.0.0 sidekickai.com
 0.0.0.0 sidement.com
@@ -27251,6 +27624,7 @@
 0.0.0.0 sigaribetkade.com
 0.0.0.0 sighash.info
 0.0.0.0 sigma-whatsapp.com
+0.0.0.0 sigmaclient.org
 0.0.0.0 sigmob.com
 0.0.0.0 sign-cloud.live
 0.0.0.0 signagewidgets.net
@@ -27268,6 +27642,7 @@
 0.0.0.0 silashield.space
 0.0.0.0 silhouettestudio.cc
 0.0.0.0 silibank.com
+0.0.0.0 silogroup.org
 0.0.0.0 silv.app
 0.0.0.0 silvariona.world
 0.0.0.0 silvarvexa.world
@@ -27286,7 +27661,6 @@
 0.0.0.0 silvercasinospace.com
 0.0.0.0 silveroakcasino.com
 0.0.0.0 silverplay476.com
-0.0.0.0 silverpostcard.icu
 0.0.0.0 silverpush.com
 0.0.0.0 silverreefcasino.com
 0.0.0.0 silversandscasino.com
@@ -27305,6 +27679,7 @@
 0.0.0.0 simpleanalytics.com
 0.0.0.0 simpleanalyticsexternal.com
 0.0.0.0 simplenexus.com
+0.0.0.0 simplescte.com
 0.0.0.0 simplesharingbuttons.com
 0.0.0.0 simpleurl.tech
 0.0.0.0 simply.com
@@ -27320,6 +27695,7 @@
 0.0.0.0 sina.com
 0.0.0.0 sinaaliyun.cn
 0.0.0.0 sincronizacaopjonline.digital
+0.0.0.0 sindikat.cc
 0.0.0.0 sinfoon.com
 0.0.0.0 singaporecasinobonuses.com
 0.0.0.0 singlespot.com
@@ -27417,6 +27793,7 @@
 0.0.0.0 sixads.net
 0.0.0.0 sixmexicos.com
 0.0.0.0 sixminddata.com
+0.0.0.0 sizdrglnburayabaklm.com
 0.0.0.0 size-guides.esc-apps-cdn.com
 0.0.0.0 sizyrotiqnsa.com
 0.0.0.0 sizzleasianfood.com
@@ -27451,7 +27828,6 @@
 0.0.0.0 sky-hills.io
 0.0.0.0 sky7bet.casino
 0.0.0.0 skybingo.com
-0.0.0.0 skybingo.io
 0.0.0.0 skyblock-addons.com
 0.0.0.0 skycasino.com
 0.0.0.0 skycasinoonline.com
@@ -27512,7 +27888,6 @@
 0.0.0.0 sloto-cash-casino.com
 0.0.0.0 slotorado.site
 0.0.0.0 slotozilla.info
-0.0.0.0 slotplanetcasino.net
 0.0.0.0 slotplaza.pl
 0.0.0.0 slotraspa.site
 0.0.0.0 slotrush1.com
@@ -27535,12 +27910,12 @@
 0.0.0.0 slottojam23.com
 0.0.0.0 slottywaycasino.pl
 0.0.0.0 slotvcasinovip.online
-0.0.0.0 slotwolfcasino.net
 0.0.0.0 slotzocasino.com
 0.0.0.0 slovak-casinos.sk
 0.0.0.0 slovenski-casino.si
 0.0.0.0 slowattik.top
 0.0.0.0 slowdesign.gmbh
+0.0.0.0 slplus.pro
 0.0.0.0 sltrd.link
 0.0.0.0 sltv.nl
 0.0.0.0 sluice.ru
@@ -27559,7 +27934,6 @@
 0.0.0.0 smart-e.cl
 0.0.0.0 smart-ofert784934.pl
 0.0.0.0 smart-ofert93024.pl
-0.0.0.0 smart-oferty24.shop
 0.0.0.0 smart-outreach.com
 0.0.0.0 smart-tv-data.com
 0.0.0.0 smartadcheck.de
@@ -27602,7 +27976,6 @@
 0.0.0.0 smarteucookiebanner.upsell-apps.com
 0.0.0.0 smarthomy.cl
 0.0.0.0 smartingroup.com
-0.0.0.0 smartintegrations.pro
 0.0.0.0 smartlook.cloud
 0.0.0.0 smartly.io
 0.0.0.0 smartmad.com
@@ -27629,6 +28002,7 @@
 0.0.0.0 smash8.casino
 0.0.0.0 smcloud.net
 0.0.0.0 smcparral.com
+0.0.0.0 smhcreation.com
 0.0.0.0 smile.io
 0.0.0.0 smk.casino
 0.0.0.0 smoads.com
@@ -27649,6 +28023,7 @@
 0.0.0.0 smtrk.net
 0.0.0.0 smuk291005.buzz
 0.0.0.0 smule.com
+0.0.0.0 smuttecprojects.com
 0.0.0.0 snab-com.com
 0.0.0.0 snabbarecasino.net
 0.0.0.0 snafrique.com
@@ -27755,6 +28130,7 @@
 0.0.0.0 soil-management.com
 0.0.0.0 soinfosystem.com
 0.0.0.0 sojern.com
+0.0.0.0 sojkadata.com
 0.0.0.0 sok.casino
 0.0.0.0 sol-casino-cod5.top
 0.0.0.0 sol-casino-cod6.top
@@ -27791,6 +28167,9 @@
 0.0.0.0 solonlinecasino.de
 0.0.0.0 soloway.ru
 0.0.0.0 soltrivena.world
+0.0.0.0 solucaoempresa.digital
+0.0.0.0 solucaoempresa.live
+0.0.0.0 solucaoempresa.pro
 0.0.0.0 solulu.vip
 0.0.0.0 solusialamifa.info
 0.0.0.0 solution.coupons
@@ -27827,6 +28206,7 @@
 0.0.0.0 sopport-cloud.us
 0.0.0.0 sopportcloud.com
 0.0.0.0 sor.bz
+0.0.0.0 soravitgranville.com
 0.0.0.0 sorceryreels.com
 0.0.0.0 soreto.com
 0.0.0.0 sorryios.io
@@ -27840,11 +28220,11 @@
 0.0.0.0 soup.io
 0.0.0.0 sourcepoint.com
 0.0.0.0 sourcepoint.jezebel.com
-0.0.0.0 sourgrill.com
 0.0.0.0 south-dakota-casinos.com
 0.0.0.0 southafricancasinobonuses.com
 0.0.0.0 southlandcasino.com
 0.0.0.0 southpointcasino.com
+0.0.0.0 southprovesolutions.com
 0.0.0.0 sovendus-connect.com
 0.0.0.0 sovendus.com
 0.0.0.0 sovrn.co
@@ -27874,7 +28254,6 @@
 0.0.0.0 sparkleanservice.com
 0.0.0.0 sparkloop.app
 0.0.0.0 sparkpostmail.com
-0.0.0.0 sparkrub.xyz
 0.0.0.0 spartoo.nl
 0.0.0.0 spatialbuzz.com
 0.0.0.0 spatialbuzz.net
@@ -27897,6 +28276,7 @@
 0.0.0.0 specsavers.fi
 0.0.0.0 spectrolab.fit
 0.0.0.0 spectrumofmanifestation.com
+0.0.0.0 spectrumreporting.com
 0.0.0.0 spectrumsurveys.com
 0.0.0.0 speculor.net
 0.0.0.0 speczapchasti.com
@@ -27906,6 +28286,7 @@
 0.0.0.0 speedycasino.com
 0.0.0.0 speegleconstructionllc.com
 0.0.0.0 spelencasino.net
+0.0.0.0 spellapp.com
 0.0.0.0 spellentopper.nl
 0.0.0.0 spendless.click
 0.0.0.0 spf19.com
@@ -27913,7 +28294,9 @@
 0.0.0.0 sphdigital.com
 0.0.0.0 spheremall.com
 0.0.0.0 spi19.com
+0.0.0.0 spi32.com
 0.0.0.0 spi45.com
+0.0.0.0 spi78.com
 0.0.0.0 spi86.com
 0.0.0.0 spicegems.com
 0.0.0.0 spicegems.org
@@ -27991,7 +28374,6 @@
 0.0.0.0 spinrisecasinologin.com
 0.0.0.0 spinsbrocasino.org
 0.0.0.0 spinspandacasino.nl
-0.0.0.0 spinsycasino777.com
 0.0.0.0 spinthewheel.app
 0.0.0.0 spinthewheel.io
 0.0.0.0 spintimecasino.net
@@ -27999,6 +28381,7 @@
 0.0.0.0 spinwheelapp.com
 0.0.0.0 spinwinnerzone.info
 0.0.0.0 spinxgames.com
+0.0.0.0 spinyrush.casino
 0.0.0.0 spinz.de
 0.0.0.0 spinzwincasino.net
 0.0.0.0 spiritmail.co
@@ -28028,8 +28411,8 @@
 0.0.0.0 spokanevalleyseo.com
 0.0.0.0 spokeo.com
 0.0.0.0 spolecznosci.pl
+0.0.0.0 spom38299.casa
 0.0.0.0 spon.ticketmaster.net
-0.0.0.0 sponsored-gemini.com
 0.0.0.0 sponsorlink.nl
 0.0.0.0 sponsors.webosroundup.com
 0.0.0.0 spoo.me
@@ -28038,12 +28421,14 @@
 0.0.0.0 sport2news.com
 0.0.0.0 sportaza-casino.eu
 0.0.0.0 sportbet.one
+0.0.0.0 sports-betting-ca.co
 0.0.0.0 sportscheckk-de.shop
 0.0.0.0 sportscorewidget.com
 0.0.0.0 sportsgambler.com
 0.0.0.0 sportsmillions.com
 0.0.0.0 sportspromotion.mx
 0.0.0.0 sportssurgeon.org.pk
+0.0.0.0 sportstation.top
 0.0.0.0 sportsycasino.co
 0.0.0.0 spot.im
 0.0.0.0 spoteffects.net
@@ -28119,6 +28504,7 @@
 0.0.0.0 ssl-cdn.static.browser.mi-img.com
 0.0.0.0 sslgateway001.com
 0.0.0.0 sslhe.com
+0.0.0.0 sso-auth.com
 0.0.0.0 sso-security.com
 0.0.0.0 ssp-bcc-ads.com
 0.0.0.0 ssp.kss.ksyun.com
@@ -28162,9 +28548,9 @@
 0.0.0.0 stampix.com
 0.0.0.0 stanarcservice.com
 0.0.0.0 standardbn-za.com
+0.0.0.0 standardfeedandseed.com
 0.0.0.0 standby.comm100vue.com
 0.0.0.0 standrem.de
-0.0.0.0 stanives.cfd
 0.0.0.0 stape.id
 0.0.0.0 stape.info
 0.0.0.0 stape.io
@@ -28232,6 +28618,7 @@
 0.0.0.0 statdm.ru
 0.0.0.0 state-creditagricole.ph
 0.0.0.0 statebags.com
+0.0.0.0 statelinehoodcleaning.com
 0.0.0.0 statementreaderdownload.com
 0.0.0.0 stateof212.ru
 0.0.0.0 states-wisconsin-bidlist.com
@@ -28338,14 +28725,15 @@
 0.0.0.0 status.chainels.com
 0.0.0.0 statuscake.com
 0.0.0.0 statuspage.io
+0.0.0.0 statystycznaanaliza.pl
 0.0.0.0 stavka.tv
 0.0.0.0 stay22.com
 0.0.0.0 staycasino.com
 0.0.0.0 staysuites-homebay.com
-0.0.0.0 steaksoiree.com
 0.0.0.0 stealthpath.space
 0.0.0.0 steamcollective.world
 0.0.0.0 steamcommuminty.cam
+0.0.0.0 steamcommunite.com
 0.0.0.0 steamcommunity.click
 0.0.0.0 steamcommvnlty.com
 0.0.0.0 steamcomunnmity.com
@@ -28426,6 +28814,7 @@
 0.0.0.0 stormvenomforge.top
 0.0.0.0 story.tl
 0.0.0.0 storylane.io
+0.0.0.0 stp-mex.com
 0.0.0.0 strainted.com
 0.0.0.0 straliaenollma.xyz
 0.0.0.0 strangerthings-store.com
@@ -28439,11 +28828,11 @@
 0.0.0.0 strato.fr
 0.0.0.0 strato.nl
 0.0.0.0 strato.se
-0.0.0.0 strawberryv2.sbs
 0.0.0.0 stream-lead.com
 0.0.0.0 stream4fun.net
 0.0.0.0 streamatemodels.com
 0.0.0.0 streamhpc.com
+0.0.0.0 streamingsprimes.com
 0.0.0.0 streamlead.eu
 0.0.0.0 streamleadscrm.com
 0.0.0.0 streamlit.io
@@ -28486,6 +28875,7 @@
 0.0.0.0 studioobs.pro
 0.0.0.0 studiosalvatoriserena.it
 0.0.0.0 studiotikva.com
+0.0.0.0 studyineuropes.com
 0.0.0.0 studyseed.net
 0.0.0.0 stuffdns.in
 0.0.0.0 stujoevxoyacapixpli.click
@@ -28536,11 +28926,11 @@
 0.0.0.0 su293bdi6j0n.shop
 0.0.0.0 sua-mly.top
 0.0.0.0 suavasua.vn
+0.0.0.0 sub-track.net
 0.0.0.0 subflix.es
 0.0.0.0 sublime.xyz
 0.0.0.0 sublimeskinz.com
 0.0.0.0 subliminator.dev
-0.0.0.0 submit-today83868.sbs
 0.0.0.0 submitaitools.org
 0.0.0.0 subscribepage.io
 0.0.0.0 subscribers.com
@@ -28650,6 +29040,7 @@
 0.0.0.0 supercasino.com
 0.0.0.0 supercasinosites.com
 0.0.0.0 supercell.net
+0.0.0.0 supercellws.top
 0.0.0.0 superchinese.com
 0.0.0.0 superdataresearch.com
 0.0.0.0 superexpressvacuum.ca
@@ -28657,6 +29048,7 @@
 0.0.0.0 superiorcode-jp.com
 0.0.0.0 superiorshare.com
 0.0.0.0 superiorwinona.com
+0.0.0.0 superlaunchway.top
 0.0.0.0 supermetrics.com
 0.0.0.0 supernova-dex.com
 0.0.0.0 superreelcasino.com
@@ -28664,6 +29056,7 @@
 0.0.0.0 supership.jp
 0.0.0.0 supersonic.com
 0.0.0.0 supersportbet.com
+0.0.0.0 superstorywave.top
 0.0.0.0 superzerkalo.casino
 0.0.0.0 suportcloud-us.info
 0.0.0.0 suporte30horas.com
@@ -28682,7 +29075,9 @@
 0.0.0.0 support-utilisateur-navig.com
 0.0.0.0 support9bb.casino
 0.0.0.0 supportactie.nl
+0.0.0.0 supportadminlive.com
 0.0.0.0 supportarchive.com
+0.0.0.0 supportcrpt-client.pro
 0.0.0.0 supported-lcloud.help
 0.0.0.0 supportmicrosoft.nl
 0.0.0.0 supportsrc.com
@@ -28697,7 +29092,6 @@
 0.0.0.0 supremecasinospace.com
 0.0.0.0 supremecasinostation.com
 0.0.0.0 supremecasinox.com
-0.0.0.0 supremenice316.sbs
 0.0.0.0 supremewincasino.com
 0.0.0.0 suprnation.com
 0.0.0.0 surainforseg.com
@@ -28777,7 +29171,6 @@
 0.0.0.0 svminternational.org
 0.0.0.0 svnpay.net
 0.0.0.0 svo-zv.pro
-0.0.0.0 svokei.com
 0.0.0.0 svonm.com
 0.0.0.0 svvvk.top
 0.0.0.0 svvvs.top
@@ -28785,6 +29178,7 @@
 0.0.0.0 swaga.casino
 0.0.0.0 swap-byreal.com
 0.0.0.0 swapnux.com
+0.0.0.0 swatting.wiki
 0.0.0.0 swazilandscapes.com
 0.0.0.0 swedishcasinobonuses.com
 0.0.0.0 sweepnext.com
@@ -28803,7 +29197,6 @@
 0.0.0.0 swiftcasino.io
 0.0.0.0 swiftonyx16.com
 0.0.0.0 swiftpage.marketing
-0.0.0.0 swiftpremiumcapital.com
 0.0.0.0 swiftspiele.de
 0.0.0.0 swiftswebs.com
 0.0.0.0 swiggy.in
@@ -28814,6 +29207,7 @@
 0.0.0.0 swintt.com
 0.0.0.0 swipepages.net
 0.0.0.0 swispostch.com
+0.0.0.0 swiss-signature.com
 0.0.0.0 swisscasinobonuses.com
 0.0.0.0 swisscasinos.ch
 0.0.0.0 swisslos.ch
@@ -28840,6 +29234,7 @@
 0.0.0.0 sxxxk.top
 0.0.0.0 sxz67.com
 0.0.0.0 syalin.com
+0.0.0.0 sybase.top
 0.0.0.0 sycamorequay.live
 0.0.0.0 sycbbs.com
 0.0.0.0 syfiaydytea.live
@@ -28850,6 +29245,7 @@
 0.0.0.0 syh.zybang.com
 0.0.0.0 syhyztb.com
 0.0.0.0 sylquorin79.pro
+0.0.0.0 sylvarion.vip
 0.0.0.0 sylverixstrategy.com
 0.0.0.0 sylviaworld.com
 0.0.0.0 symanticconsulting.com
@@ -28859,16 +29255,13 @@
 0.0.0.0 synacorzimbra.nl
 0.0.0.0 sync-account-invite.com
 0.0.0.0 sync-ads-account.com
-0.0.0.0 sync-ads.com
 0.0.0.0 sync-amz.ads.yieldmo.com
-0.0.0.0 sync-business.com
 0.0.0.0 sync-mcc-account.com
-0.0.0.0 sync-mcc-data.com
 0.0.0.0 sync-mcc-team.com
 0.0.0.0 sync-node-serv.com
 0.0.0.0 sync-payment.com
 0.0.0.0 sync-payments.com
-0.0.0.0 sync-tiktok.com
+0.0.0.0 sync-tangem.com
 0.0.0.0 sync.programmatica.com
 0.0.0.0 syncacc.pro
 0.0.0.0 syncdatavault.com
@@ -28883,6 +29276,7 @@
 0.0.0.0 syndication.teleborsa.it
 0.0.0.0 syndication1.viraladnetwork.net
 0.0.0.0 syndigo.com
+0.0.0.0 synergie.es
 0.0.0.0 synerise.com
 0.0.0.0 synovus.top
 0.0.0.0 synthetix.com
@@ -28891,6 +29285,7 @@
 0.0.0.0 sysdig.com
 0.0.0.0 sysinfotools.com
 0.0.0.0 sysop.link
+0.0.0.0 system-healthadv.com
 0.0.0.0 system-strategy.org
 0.0.0.0 system1.com
 0.0.0.0 systemsharbor.com
@@ -28949,6 +29344,7 @@
 0.0.0.0 ta80.com
 0.0.0.0 taaghcheirani.com
 0.0.0.0 tabbyottercub.com
+0.0.0.0 tabelionatojoinville.com
 0.0.0.0 tablechess.info
 0.0.0.0 tablegame.ph
 0.0.0.0 taboolanews.com
@@ -28979,8 +29375,10 @@
 0.0.0.0 tahgigbazargan.xyz
 0.0.0.0 tahlilsazeha.xyz
 0.0.0.0 taichionline.it
+0.0.0.0 tailoper.at
 0.0.0.0 taiwancivilgovernment.com
 0.0.0.0 taiwanlottery.com
+0.0.0.0 takako-classical-ballet.com
 0.0.0.0 takanterjadilagi.xyz
 0.0.0.0 takbetkade.com
 0.0.0.0 takemyquote.com
@@ -29128,9 +29526,9 @@
 0.0.0.0 teamivf.com
 0.0.0.0 teamivz.com
 0.0.0.0 teampeak.nl
-0.0.0.0 teamrf.homes
-0.0.0.0 teamrh.homes
-0.0.0.0 teamrv.homes
+0.0.0.0 teamrb.homes
+0.0.0.0 teamrl.homes
+0.0.0.0 teamry.homes
 0.0.0.0 teams-iy.com
 0.0.0.0 teams-login.com
 0.0.0.0 teams-lw.com
@@ -29138,6 +29536,7 @@
 0.0.0.0 teams-ra.com
 0.0.0.0 teams-rt.com
 0.0.0.0 teamsvoicepremium.com
+0.0.0.0 teamvaluedvoice.com
 0.0.0.0 teamviewer.com
 0.0.0.0 teamviewerquicksupport.com
 0.0.0.0 teamwalnut.com
@@ -29169,6 +29568,7 @@
 0.0.0.0 techstreamapparel.com
 0.0.0.0 techtalkhelp.com
 0.0.0.0 techwoods.com
+0.0.0.0 tecknovision.in
 0.0.0.0 tecmon.hr
 0.0.0.0 tecnobits.com
 0.0.0.0 tecnofrancoaccesorios.com
@@ -29181,6 +29581,8 @@
 0.0.0.0 tekma-dmp.ai
 0.0.0.0 tekma.io
 0.0.0.0 tekmob.com
+0.0.0.0 tekonpcket.pro
+0.0.0.0 tela.tools
 0.0.0.0 tele-pak.com
 0.0.0.0 tele.fm
 0.0.0.0 teleazuer.com
@@ -29221,7 +29623,6 @@
 0.0.0.0 tencableplug.com
 0.0.0.0 tencent.com
 0.0.0.0 tendanceenvogue.fr
-0.0.0.0 tengyipiano.com
 0.0.0.0 tenis-team-km.com
 0.0.0.0 tenjin.com
 0.0.0.0 tenobetscasinouk.com
@@ -29313,6 +29714,7 @@
 0.0.0.0 the1casino-online.com
 0.0.0.0 the365notify.com
 0.0.0.0 the5states.com
+0.0.0.0 the657.com
 0.0.0.0 theadvertiser.com
 0.0.0.0 theadvisrguide.com
 0.0.0.0 theadwatch.com
@@ -29329,6 +29731,7 @@
 0.0.0.0 thecasinolinks.com
 0.0.0.0 thecasinowizard.com
 0.0.0.0 thechainofcolour.nl
+0.0.0.0 thechasesa.com
 0.0.0.0 thechennaistores.com
 0.0.0.0 theclubhousecasino.com
 0.0.0.0 theclubhousecasino8.com
@@ -29395,6 +29798,7 @@
 0.0.0.0 thepullmanfolkestone.com
 0.0.0.0 therapist.net
 0.0.0.0 theraptormedia.com
+0.0.0.0 therapygeorgia.com
 0.0.0.0 therealbackporch.com
 0.0.0.0 theresegodthelp.nl
 0.0.0.0 therewardinglocker.com
@@ -29418,7 +29822,6 @@
 0.0.0.0 thewitcherplay.ru
 0.0.0.0 thezenads.com
 0.0.0.0 thieme-gmbh.net
-0.0.0.0 thienphucland.net
 0.0.0.0 thimatic-apps.com
 0.0.0.0 think-online.nl
 0.0.0.0 thinkaxion.com
@@ -29485,6 +29888,7 @@
 0.0.0.0 tiktok-2026.cc
 0.0.0.0 tiktok-shop.info
 0.0.0.0 tiktok.com
+0.0.0.0 tiktokael.app
 0.0.0.0 tiktokbrasil.co
 0.0.0.0 tiktokshopvip.com
 0.0.0.0 tilbudmaskin.no
@@ -29530,13 +29934,13 @@
 0.0.0.0 tippland.de
 0.0.0.0 tips-geldverdienen.nl
 0.0.0.0 tipsedu.in
+0.0.0.0 tipsma.xyz
 0.0.0.0 tipsnailpolish.com
 0.0.0.0 tipsport.sk
 0.0.0.0 tiptopcoinop.com
 0.0.0.0 tipwin.dk
 0.0.0.0 tirzahollenhorst.com
 0.0.0.0 titan.com
-0.0.0.0 titanbetcasino.org
 0.0.0.0 titancyberdesk.com
 0.0.0.0 titanembeds.com
 0.0.0.0 titannet.info
@@ -29546,15 +29950,17 @@
 0.0.0.0 tito.io
 0.0.0.0 tivo.bet
 0.0.0.0 tivolicasino.dk
+0.0.0.0 tivorendo.pro
 0.0.0.0 tj.ali213.net
 0.0.0.0 tjalliencoaching.nl
 0.0.0.0 tjconsultingservices.com
 0.0.0.0 tjekditnet.dk
 0.0.0.0 tjorven.nl
+0.0.0.0 tjsnationwideroadsideservice.com
 0.0.0.0 tjstats.com
 0.0.0.0 tjyrx.top
+0.0.0.0 tk-binance.cn
 0.0.0.0 tk.ilius.net
-0.0.0.0 tk1204b.cfd
 0.0.0.0 tkordersvip.com
 0.0.0.0 tkspr1v.com
 0.0.0.0 tkstream123.com
@@ -29563,6 +29969,7 @@
 0.0.0.0 tlcasino507.com
 0.0.0.0 tlcasino510.com
 0.0.0.0 tlcasinodiscount2.com
+0.0.0.0 tldye.vip
 0.0.0.0 tlkt0kshop.com
 0.0.0.0 tlo.com
 0.0.0.0 tm-awx.com
@@ -29605,10 +30012,8 @@
 0.0.0.0 toit9875408.pro
 0.0.0.0 tojiktelecomtj.com
 0.0.0.0 tokaixemcdn8-hk22.cfd
-0.0.0.0 tokaixen-cdn84-hk29.cfd
 0.0.0.0 tokanim-cdn13-hk13.club
 0.0.0.0 tokanim-cdn19-hk19.club
-0.0.0.0 tokemien-cdn6-hk65.click
 0.0.0.0 tokemim-cdn2-hk2.click
 0.0.0.0 tokemim-cdn73-hk73.club
 0.0.0.0 tokemix-cdn07-hk07.club
@@ -29633,6 +30038,7 @@
 0.0.0.0 tokenpzcket.com
 0.0.0.0 tokeonpqaket.com
 0.0.0.0 tokeonptcket.com
+0.0.0.0 tokeonptiket.com
 0.0.0.0 tokeonptoket.com
 0.0.0.0 tokevim-cdn26-hk26.club
 0.0.0.0 tokevim-cdn90-hk90.club
@@ -29640,6 +30046,7 @@
 0.0.0.0 tokkobroker.com
 0.0.0.0 toko-energy.com
 0.0.0.0 tokopedia.pro
+0.0.0.0 toksigirdxiyeri.icu
 0.0.0.0 tokysevrtp-pg.top
 0.0.0.0 tokysevrtp-pj.top
 0.0.0.0 tollfreeforwarding.com
@@ -29720,6 +30127,7 @@
 0.0.0.0 topola.com
 0.0.0.0 toponlinecasino-russia.com
 0.0.0.0 toponlinecasino.ru
+0.0.0.0 toppersaleclub.shop
 0.0.0.0 toprankmarketing.com
 0.0.0.0 toprating.casino
 0.0.0.0 topsearchmarketing.live
@@ -29739,6 +30147,7 @@
 0.0.0.0 torvaris-jackpotpulse.click
 0.0.0.0 torvion.life
 0.0.0.0 total-casino.eu
+0.0.0.0 total-sitevv.lol
 0.0.0.0 totalcasino-site.com
 0.0.0.0 totalcasino.pl
 0.0.0.0 totalcasinoslots.com
@@ -29746,6 +30155,7 @@
 0.0.0.0 totallao.com
 0.0.0.0 totalpower.nl
 0.0.0.0 totalshareware.com
+0.0.0.0 totebagsforwork.com
 0.0.0.0 toto-data.com
 0.0.0.0 toto.nl
 0.0.0.0 totta.nl
@@ -29761,6 +30171,7 @@
 0.0.0.0 tpembars.com
 0.0.0.0 tpg-paywidget.com
 0.0.0.0 tpkpolus.ru
+0.0.0.0 tplzb.com
 0.0.0.0 tpmn.io
 0.0.0.0 tptp.me
 0.0.0.0 tpv-analytics.com
@@ -29785,6 +30196,7 @@
 0.0.0.0 trackall.app
 0.0.0.0 trackbee.ai
 0.0.0.0 trackbn.com
+0.0.0.0 trackbot.eu
 0.0.0.0 trackboxx.com
 0.0.0.0 trackcb.com
 0.0.0.0 trackcollect.com
@@ -29802,6 +30214,7 @@
 0.0.0.0 trackify.info
 0.0.0.0 trackifyy.com
 0.0.0.0 trackily.online
+0.0.0.0 tracking-au.com
 0.0.0.0 tracking-security.com
 0.0.0.0 tracking.cdn.vpsvc.com
 0.0.0.0 tracking.copernica.net
@@ -29833,6 +30246,7 @@
 0.0.0.0 tracklution.com
 0.0.0.0 trackmanbaseball.com
 0.0.0.0 trackmaven.com
+0.0.0.0 trackmykid.be
 0.0.0.0 trackmyway.pl
 0.0.0.0 tracknow.io
 0.0.0.0 trackonomics.net
@@ -29852,6 +30266,7 @@
 0.0.0.0 tradacasino.com
 0.0.0.0 tradealgotcpassettlement.com
 0.0.0.0 tradealgotcpsettlement.com
+0.0.0.0 trademaphk.top
 0.0.0.0 trader.olxgroup.com
 0.0.0.0 tradetracker.com
 0.0.0.0 trading212.com
@@ -29868,6 +30283,7 @@
 0.0.0.0 tralalarkefe.com
 0.0.0.0 tranoeihs-tl.com
 0.0.0.0 tranquilgourmet.com
+0.0.0.0 transactional.net
 0.0.0.0 transactions.armbeer.ru
 0.0.0.0 transactions.bagginscoffee.com
 0.0.0.0 transactions.bms-cloud.ru
@@ -29880,9 +30296,6 @@
 0.0.0.0 transactions.tehnoobzor.com
 0.0.0.0 transactions.velisvet.ru
 0.0.0.0 transactions.yolotents.ru
-0.0.0.0 transakcja840104.sbs
-0.0.0.0 transakcja915829381927417241.sbs
-0.0.0.0 transakcja9191.sbs
 0.0.0.0 transbankdevelopers.cl
 0.0.0.0 transcend.io
 0.0.0.0 transcy.io
@@ -29892,7 +30305,6 @@
 0.0.0.0 transis.ru
 0.0.0.0 transitgridcloud.com
 0.0.0.0 transtrack.id
-0.0.0.0 transweool24.shop
 0.0.0.0 trapiscol.com
 0.0.0.0 travelaudience.com
 0.0.0.0 travelbase.nl
@@ -29905,6 +30317,7 @@
 0.0.0.0 travestiilan.com
 0.0.0.0 traviyo.in
 0.0.0.0 trbna.com
+0.0.0.0 trc006.com
 0.0.0.0 trck.at
 0.0.0.0 trck222.com
 0.0.0.0 trckacbm.com
@@ -29924,6 +30337,7 @@
 0.0.0.0 trengo.com
 0.0.0.0 trengo.eu
 0.0.0.0 tresensa.com
+0.0.0.0 trevea.fi
 0.0.0.0 trews.cfd
 0.0.0.0 trezor-app.net
 0.0.0.0 trezorrussia.ru
@@ -29953,6 +30367,7 @@
 0.0.0.0 trinitymedia.ai
 0.0.0.0 trino-casino.com
 0.0.0.0 trino-casino.org
+0.0.0.0 trip3.top
 0.0.0.0 tripadvisor-photo-view.com
 0.0.0.0 tripfarely.com
 0.0.0.0 tripinupdate.net
@@ -29964,7 +30379,6 @@
 0.0.0.0 triplepro.nl
 0.0.0.0 tripolis.com
 0.0.0.0 tripscasino.com
-0.0.0.0 trirme.com
 0.0.0.0 trisrnareprjdocz.com
 0.0.0.0 tritonclaims.com
 0.0.0.0 triumphcasino.org
@@ -29993,6 +30407,7 @@
 0.0.0.0 trkwwtarget.com
 0.0.0.0 trkzen.com
 0.0.0.0 trmobc.com
+0.0.0.0 tronbid1.top
 0.0.0.0 troncasino.vip
 0.0.0.0 tronscan.org
 0.0.0.0 tronscan.sbs
@@ -30087,9 +30502,11 @@
 0.0.0.0 truvid.com
 0.0.0.0 trxusdt.vip
 0.0.0.0 trybento.co
+0.0.0.0 tryclix.com
 0.0.0.0 tryonyxfinancial.info
 0.0.0.0 tryrealtimemonitoring.org
 0.0.0.0 trzeor.com
+0.0.0.0 ts5025.cc
 0.0.0.0 tsboi.com
 0.0.0.0 tsdlp.com
 0.0.0.0 tshopchinese.com
@@ -30101,12 +30518,11 @@
 0.0.0.0 tt.vg
 0.0.0.0 ttddnnss.com
 0.0.0.0 ttelectronics.com
-0.0.0.0 ttkrewards.vip
 0.0.0.0 ttpsdk.info
+0.0.0.0 ttstoess.cc
 0.0.0.0 tuasesoriadigital.es
 0.0.0.0 tubia.com
 0.0.0.0 tubit.com
-0.0.0.0 tucanjebanistmo.click
 0.0.0.0 tucasinobet.com
 0.0.0.0 tucasinoencasa.com
 0.0.0.0 tucasinovip.com
@@ -30118,6 +30534,7 @@
 0.0.0.0 tuia.cn
 0.0.0.0 tuidang.org
 0.0.0.0 tuigoo.com
+0.0.0.0 tuilianmeng.com
 0.0.0.0 tuitui19999.com
 0.0.0.0 tukeai.com
 0.0.0.0 tulip.co
@@ -30218,6 +30635,7 @@
 0.0.0.0 tyrads.com
 0.0.0.0 tz-dsp.com
 0.0.0.0 tzbgtm.com
+0.0.0.0 u-track-au.com
 0.0.0.0 u.63kc.com
 0.0.0.0 u.gy
 0.0.0.0 u.huoying666.com
@@ -30273,6 +30691,7 @@
 0.0.0.0 ufportal.online
 0.0.0.0 ufs.sh
 0.0.0.0 ugdtimg.com
+0.0.0.0 uggbuty.pl
 0.0.0.0 uggsbootsoutletonlines.us
 0.0.0.0 ugrucoaching.com
 0.0.0.0 ugvip.com
@@ -30299,6 +30718,7 @@
 0.0.0.0 ukit.me
 0.0.0.0 ukonlinecasinoslist.com
 0.0.0.0 uksafetymanagementltd.com
+0.0.0.0 ukupteraz.shop
 0.0.0.0 ukvaluestudy.com
 0.0.0.0 uladech.pe
 0.0.0.0 ulanifresh.com
@@ -30325,9 +30745,11 @@
 0.0.0.0 ultravipcasino.com
 0.0.0.0 ultriva.com
 0.0.0.0 umami.journal.do
+0.0.0.0 umbrecali.pro
 0.0.0.0 umfrageonline.com
 0.0.0.0 umiwi.com
 0.0.0.0 umyai.com
+0.0.0.0 un96hyperdisk.cfd
 0.0.0.0 unable.download
 0.0.0.0 unacast.com
 0.0.0.0 unam.mx
@@ -30366,7 +30788,7 @@
 0.0.0.0 unique-casino-be.com
 0.0.0.0 unique-casino-nl.com
 0.0.0.0 uniquecasino.com
-0.0.0.0 uniquecasinowin.net
+0.0.0.0 unir.net
 0.0.0.0 unitadrentals.com
 0.0.0.0 united-internet-media.de
 0.0.0.0 unitedfundingwave.com
@@ -30394,13 +30816,13 @@
 0.0.0.0 uodoo.com
 0.0.0.0 uouso.com
 0.0.0.0 uouso.net
+0.0.0.0 uoverlazyt.com
 0.0.0.0 up.qingdaonews.com
 0.0.0.0 up.sb
 0.0.0.0 upd-check-soft.top
 0.0.0.0 upd-domain-goloro.com
 0.0.0.0 update-acrobatdc.shop
 0.0.0.0 update-crowdstrike.com
-0.0.0.0 update-dat.com
 0.0.0.0 update-js.com
 0.0.0.0 update-netflix.com
 0.0.0.0 update-notif.com
@@ -30420,6 +30842,7 @@
 0.0.0.0 updt-ms-srv.com
 0.0.0.0 updt-ms-srv.org
 0.0.0.0 updt-ms-srv.site
+0.0.0.0 upfiles.top
 0.0.0.0 upgov.net
 0.0.0.0 upgrade-update.hismarttv.com
 0.0.0.0 uphold.design
@@ -30430,6 +30853,7 @@
 0.0.0.0 uplynk.com
 0.0.0.0 upoint.id
 0.0.0.0 uppromote.com
+0.0.0.0 uppulse.xyz
 0.0.0.0 uprive.com
 0.0.0.0 upsaffiliate.net
 0.0.0.0 upscale-kolo.com
@@ -30511,6 +30935,7 @@
 0.0.0.0 us99.org
 0.0.0.0 usa-banks.info
 0.0.0.0 usa-casino-online.com
+0.0.0.0 usa.cc
 0.0.0.0 usablenet.com
 0.0.0.0 usachvpn.su
 0.0.0.0 usahaindolottery88.info
@@ -30576,6 +31001,7 @@
 0.0.0.0 uspokercasinoparties.com
 0.0.0.0 uspp.biz
 0.0.0.0 usps-email.com
+0.0.0.0 usps-orders.com
 0.0.0.0 usps-prioritymails.com
 0.0.0.0 usps-servicei.help
 0.0.0.0 uspsglobal.delivery
@@ -30617,7 +31043,6 @@
 0.0.0.0 uz4.shop
 0.0.0.0 uzerly.fr
 0.0.0.0 uzfxc.top
-0.0.0.0 uztickets.com
 0.0.0.0 v-care.hk
 0.0.0.0 v-mallo2oo.com
 0.0.0.0 v.gd
@@ -30649,7 +31074,6 @@
 0.0.0.0 vagizov-edu.ru
 0.0.0.0 vahaninfoo.top
 0.0.0.0 vajename.xyz
-0.0.0.0 vakeusplay.com
 0.0.0.0 valci.store
 0.0.0.0 valconmasonry.com
 0.0.0.0 valdeaisne.co
@@ -30662,7 +31086,6 @@
 0.0.0.0 validata.com
 0.0.0.0 validatagroup.com
 0.0.0.0 validatedigitalwallet.com
-0.0.0.0 valigmail.help
 0.0.0.0 valleyviewcasino.com
 0.0.0.0 valor-casino-bet.com
 0.0.0.0 valor-casino-in.com
@@ -30808,6 +31231,7 @@
 0.0.0.0 velocidi.com
 0.0.0.0 velodium.lat
 0.0.0.0 velodynaity.com
+0.0.0.0 veloris.cyou
 0.0.0.0 veloxity.net
 0.0.0.0 velthuysemulder.nl
 0.0.0.0 velvet-beauty.nl
@@ -30845,7 +31269,6 @@
 0.0.0.0 verificacion-pago-cuenta.com
 0.0.0.0 verification-code-js.beer
 0.0.0.0 verification-process.com
-0.0.0.0 verification-security.com
 0.0.0.0 verified-access.com
 0.0.0.0 verifing-server.codes
 0.0.0.0 verifsec-update.top
@@ -30906,10 +31329,11 @@
 0.0.0.0 vervegroup.com
 0.0.0.0 very-well-casino.com
 0.0.0.0 verzorgingsterrein.pro
-0.0.0.0 vesselsystem.xyz
 0.0.0.0 vestthings.cfd
 0.0.0.0 vev.design
 0.0.0.0 vewsraith.com
+0.0.0.0 vexoralis.vip
+0.0.0.0 vexoritha.vip
 0.0.0.0 vextras.com
 0.0.0.0 vfsgloball.net
 0.0.0.0 vgw.marketing
@@ -30933,6 +31357,7 @@
 0.0.0.0 viantinc.com
 0.0.0.0 viapplogs.net
 0.0.0.0 viata.nl
+0.0.0.0 viaverde-portagenspt.com
 0.0.0.0 vibemetrics.com
 0.0.0.0 vibix.tv
 0.0.0.0 vibrationoflife.com
@@ -30964,6 +31389,7 @@
 0.0.0.0 viewclass.com
 0.0.0.0 viewdns.net
 0.0.0.0 viewdocument.live
+0.0.0.0 viewerdoconline.com
 0.0.0.0 viewpackagetracking.com
 0.0.0.0 viewpay.tv
 0.0.0.0 viewstripo.email
@@ -30990,6 +31416,7 @@
 0.0.0.0 vip1xbet.net
 0.0.0.0 vip1xbet.org
 0.0.0.0 vip311.cc
+0.0.0.0 vip66-game.com
 0.0.0.0 vipads.cn
 0.0.0.0 vipaffiliate.com
 0.0.0.0 viparam.com
@@ -31019,6 +31446,7 @@
 0.0.0.0 virtualdailyplanner.pro
 0.0.0.0 virtualdataserver.com
 0.0.0.0 virtualidadescol.bid
+0.0.0.0 virtualine.net
 0.0.0.0 virtualnextpartner.com
 0.0.0.0 virtualsms.io
 0.0.0.0 virtualwebdata.com
@@ -31116,6 +31544,7 @@
 0.0.0.0 vmlogin.us
 0.0.0.0 vmoscloud.com
 0.0.0.0 vmwrvtools.com
+0.0.0.0 vn-aw88.com
 0.0.0.0 vn3.casino
 0.0.0.0 vn4.casino
 0.0.0.0 vnadsrv.com
@@ -31161,6 +31590,7 @@
 0.0.0.0 volacasino76.com
 0.0.0.0 volmira.site
 0.0.0.0 volnacasino-kz.com
+0.0.0.0 volosy.top
 0.0.0.0 voltejeasteis.click
 0.0.0.0 voltix-net.com
 0.0.0.0 voltix.gd
@@ -31180,6 +31610,7 @@
 0.0.0.0 votecompany.com
 0.0.0.0 votecompany.nl
 0.0.0.0 votecontest.casa
+0.0.0.0 votre-sav-rapide.com
 0.0.0.0 votrecapricedujour.fr
 0.0.0.0 votreindispensable.fr
 0.0.0.0 vox-casinos.pl
@@ -31214,6 +31645,7 @@
 0.0.0.0 vrbank.de
 0.0.0.0 vrdccbank.com
 0.0.0.0 vresortsliving.com
+0.0.0.0 vrhkj.com
 0.0.0.0 vriendenloterij.nl
 0.0.0.0 vriendenlotterij.nl
 0.0.0.0 vrijheidsuitgifte.nl
@@ -31224,13 +31656,13 @@
 0.0.0.0 vsetopcasino.com
 0.0.0.0 vsilex.com
 0.0.0.0 vsnoon.com
-0.0.0.0 vtcgh.com
 0.0.0.0 vtcyntrax.us
 0.0.0.0 vtevens.icu
 0.0.0.0 vtivision-fi.com
 0.0.0.0 vtivision.ca
 0.0.0.0 vtp-polymer.ru
 0.0.0.0 vuc.casino
+0.0.0.0 vuefax.com
 0.0.0.0 vuegebjexe.click
 0.0.0.0 vuelogix.ai
 0.0.0.0 vulidity.de
@@ -31259,6 +31691,7 @@
 0.0.0.0 vypusk.kz
 0.0.0.0 w-group.shop
 0.0.0.0 w-o-l-n-o.pl
+0.0.0.0 w-track-au.com
 0.0.0.0 w.soundcloud.com
 0.0.0.0 w0wtrackex.com
 0.0.0.0 w1.gskwai.com
@@ -31275,6 +31708,7 @@
 0.0.0.0 w5q.eu
 0.0.0.0 wa-connect.eu
 0.0.0.0 wa-invite.com
+0.0.0.0 wad66.com
 0.0.0.0 wadesk.io
 0.0.0.0 wagawin.com
 0.0.0.0 wagtrackmailing.com
@@ -31285,6 +31719,7 @@
 0.0.0.0 waitlisted.co
 0.0.0.0 wajdagroup.me
 0.0.0.0 wakalaafricatravel.com
+0.0.0.0 wakanda.com
 0.0.0.0 wakanda33casino.net
 0.0.0.0 wakkermens.info
 0.0.0.0 walkersbluffcasinoresort.com
@@ -31294,8 +31729,11 @@
 0.0.0.0 wallet-veriffy.com
 0.0.0.0 walletconnect.help
 0.0.0.0 walletvalidator.app
+0.0.0.0 wallpaper-engine.pro
 0.0.0.0 wallpapercave.com
 0.0.0.0 wallpapermuseum.com
+0.0.0.0 wallpapers.top
+0.0.0.0 wallpapersengine.com
 0.0.0.0 walmartmastercard.ca
 0.0.0.0 walottery.com
 0.0.0.0 waltz-ai.com
@@ -31321,6 +31759,7 @@
 0.0.0.0 washmasters-center.ru
 0.0.0.0 washyoakville.com
 0.0.0.0 wask.co
+0.0.0.0 watch-apple.ph
 0.0.0.0 watchadvance.com
 0.0.0.0 watchaser.com
 0.0.0.0 watchcolleague.com
@@ -31339,7 +31778,6 @@
 0.0.0.0 wattever.com
 0.0.0.0 wattiofaturas.com
 0.0.0.0 wave-whatsapp.com
-0.0.0.0 wavepan.xyz
 0.0.0.0 waveswomen.com
 0.0.0.0 wawacity.poker
 0.0.0.0 waxa-direct.info
@@ -31370,6 +31808,9 @@
 0.0.0.0 we-are-adot.com
 0.0.0.0 we-assist.io
 0.0.0.0 we88affiliates2.com
+0.0.0.0 wealthharbor.vip
+0.0.0.0 wealthmosaic.top
+0.0.0.0 wealthnode.vip
 0.0.0.0 wealthtrack-joel.ph
 0.0.0.0 weamse.org
 0.0.0.0 wearehearken.eu
@@ -31399,6 +31840,7 @@
 0.0.0.0 webanalyticsteam.com
 0.0.0.0 webapp-portal.com
 0.0.0.0 webasyst.cloud
+0.0.0.0 webauthordev.com
 0.0.0.0 webbct.com
 0.0.0.0 webbgb.com
 0.0.0.0 webbyhng.com
@@ -31434,6 +31876,13 @@
 0.0.0.0 webhyn.com
 0.0.0.0 webinsightmarketing.com
 0.0.0.0 webjavaskript.net
+0.0.0.0 webloyalty.ch
+0.0.0.0 webloyalty.com
+0.0.0.0 webloyalty.es
+0.0.0.0 webloyalty.fr
+0.0.0.0 webloyalty.ie
+0.0.0.0 webloyalty.nl
+0.0.0.0 webmail-eac.com
 0.0.0.0 webmail.cloud
 0.0.0.0 webmaster.extabit.com
 0.0.0.0 webmasterfree.com
@@ -31453,10 +31902,13 @@
 0.0.0.0 webreg.me
 0.0.0.0 webreporting.ch
 0.0.0.0 webropolsurveys.com
+0.0.0.0 webscrapingapi.com
 0.0.0.0 websecure-clients-fr.com
 0.0.0.0 webservices.asia
 0.0.0.0 webshare.io
+0.0.0.0 websitegate.net
 0.0.0.0 websitemakings.com
+0.0.0.0 websiteseguro.com
 0.0.0.0 websitevisitorleads.com
 0.0.0.0 websolutions.llc
 0.0.0.0 websolve.com
@@ -31531,11 +31983,11 @@
 0.0.0.0 wenxuecity.com
 0.0.0.0 weplananalytics.com
 0.0.0.0 weply.chat
+0.0.0.0 werexo.com
 0.0.0.0 werkenbijcompanyinfo.nl
 0.0.0.0 werkenbijeuroforum.nl
 0.0.0.0 werkendoejebij.nl
 0.0.0.0 westat.com
-0.0.0.0 westcasino.io
 0.0.0.0 westcodex.com
 0.0.0.0 westernfuturebnk.com
 0.0.0.0 westernreigns.com
@@ -31653,7 +32105,6 @@
 0.0.0.0 wielixclient.net
 0.0.0.0 wihclicks.com
 0.0.0.0 wiinnitt.nl
-0.0.0.0 wijaya168.net
 0.0.0.0 wijkopenautos.nl
 0.0.0.0 wijwedden.net
 0.0.0.0 wil.one
@@ -31692,7 +32143,6 @@
 0.0.0.0 wincasinos.nl
 0.0.0.0 windcreekcasino.com
 0.0.0.0 windefender.net
-0.0.0.0 windettacasino.io
 0.0.0.0 windows-browser.net
 0.0.0.0 windows12.download
 0.0.0.0 windows12.io
@@ -31785,8 +32235,10 @@
 0.0.0.0 wk6.casino
 0.0.0.0 wka8.com
 0.0.0.0 wl8.casino
+0.0.0.0 wladze-pkobiznes.com
 0.0.0.0 wlinky.com
 0.0.0.0 wlkpa.cn
+0.0.0.0 wlnjn-1-zpg1-uy87qt.live
 0.0.0.0 wlpinnaclesports.eacdn.com
 0.0.0.0 wlwidget.ru
 0.0.0.0 wmcanbu.top
@@ -31794,6 +32246,7 @@
 0.0.0.0 wolaikaj.info
 0.0.0.0 wolfycasino.com
 0.0.0.0 wololo.net
+0.0.0.0 woltimes.top
 0.0.0.0 womenwan.com
 0.0.0.0 wonderchat.io
 0.0.0.0 wonderpush.com
@@ -31823,6 +32276,7 @@
 0.0.0.0 workscasinogo.com
 0.0.0.0 workshop-email-tracking.com
 0.0.0.0 workshopcommunityuservotes.com
+0.0.0.0 workspace-devices.com
 0.0.0.0 world1.casino
 0.0.0.0 world2trust.com
 0.0.0.0 worldaccelerator.com
@@ -31849,6 +32303,7 @@
 0.0.0.0 wqs4y7rd25.top
 0.0.0.0 wrc-info.ru
 0.0.0.0 writing.chelseakomlo.com
+0.0.0.0 wrkoutlinesilverlinepartners.click
 0.0.0.0 ws-connex.de
 0.0.0.0 ws-safety.com
 0.0.0.0 ws.pubble.nl
@@ -31886,12 +32341,12 @@
 0.0.0.0 wwebgtw.com
 0.0.0.0 wweblve.com
 0.0.0.0 wwgoa.com
+0.0.0.0 wwlciodcom.shop
 0.0.0.0 wwopenclick.space
 0.0.0.0 wwopenclick.vip
 0.0.0.0 www--roblox.co
 0.0.0.0 www-888casino.com
 0.0.0.0 www-analytics.esa.int
-0.0.0.0 www-apple.support
 0.0.0.0 www-elperiodic-com.translate.goog
 0.0.0.0 www-fifa.bar
 0.0.0.0 www-fifa.bio
@@ -31907,7 +32362,9 @@
 0.0.0.0 www-fifa.sbs
 0.0.0.0 www-fifa.work
 0.0.0.0 www-fifa.xin
+0.0.0.0 www-roblox.rest
 0.0.0.0 www2-facebook.com
+0.0.0.0 wwwoaretirement.com
 0.0.0.0 wwwrobloxcomredeem.com
 0.0.0.0 wwwv-roblox.co
 0.0.0.0 wx.xwjqr.com
@@ -31927,6 +32384,7 @@
 0.0.0.0 wz8e.casino
 0.0.0.0 wzjijia.com
 0.0.0.0 x-datalabs.de
+0.0.0.0 x-predict.cc
 0.0.0.0 x-productionworkspace.rumemberslogin
 0.0.0.0 x.vipergirls.to
 0.0.0.0 x100casino.ru
@@ -31963,6 +32421,7 @@
 0.0.0.0 xcyoibfhuufz.com
 0.0.0.0 xdadevelopers.browsi.mobi
 0.0.0.0 xdisctracking.pw
+0.0.0.0 xdxijjstifyv.info
 0.0.0.0 xed.casino
 0.0.0.0 xedo.me
 0.0.0.0 xemlaibongda.net
@@ -32003,6 +32462,7 @@
 0.0.0.0 xkr3.casino
 0.0.0.0 xkxkud.com
 0.0.0.0 xl0ph4qz.vip
+0.0.0.0 xl9967.com
 0.0.0.0 xlgmedia.com
 0.0.0.0 xlxzw.com
 0.0.0.0 xm2.casino
@@ -32012,6 +32472,7 @@
 0.0.0.0 xmladsystem.com
 0.0.0.0 xmldation.com
 0.0.0.0 xmode.io
+0.0.0.0 xmr.company
 0.0.0.0 xmshqh.com
 0.0.0.0 xmsnet.nl
 0.0.0.0 xmsqz.com
@@ -32062,8 +32523,10 @@
 0.0.0.0 xt6.casino
 0.0.0.0 xtip.de
 0.0.0.0 xtraffic.plus
+0.0.0.0 xtreamtv.online
 0.0.0.0 xtxa.net
 0.0.0.0 xuastyrdqk.love
+0.0.0.0 xunxproccessooxx.com
 0.0.0.0 xverikstat.us
 0.0.0.0 xvoltenergy.com
 0.0.0.0 xwamq.top
@@ -32071,6 +32534,8 @@
 0.0.0.0 xwidget.com
 0.0.0.0 xwz.casino
 0.0.0.0 xx.com
+0.0.0.0 xx005.shop
+0.0.0.0 xx009.shop
 0.0.0.0 xx35.casino
 0.0.0.0 xx73.casino
 0.0.0.0 xx77.casino
@@ -32093,18 +32558,19 @@
 0.0.0.0 xyssp.com
 0.0.0.0 xytom.com
 0.0.0.0 xyxy01.com
-0.0.0.0 xyz-code.biz
 0.0.0.0 xz9ui756u18ubcn.com
 0.0.0.0 xzphm.top
 0.0.0.0 xztms.com
 0.0.0.0 xzyituo.com
 0.0.0.0 xzzyi.com
+0.0.0.0 y-track-au.com
 0.0.0.0 y.hn
 0.0.0.0 y117.casino
 0.0.0.0 y32me8.com
 0.0.0.0 y50v.top
 0.0.0.0 y91x5l.info
 0.0.0.0 ya.hu
+0.0.0.0 ya4mw.top
 0.0.0.0 yaacasino.com
 0.0.0.0 yaanx.in
 0.0.0.0 yaasscasino.es
@@ -32147,11 +32613,11 @@
 0.0.0.0 yccdn.com
 0.0.0.0 ycipleniepets.ru
 0.0.0.0 ydkwim.targobank.de
+0.0.0.0 ydwk8.com
 0.0.0.0 ye8.casino
 0.0.0.0 yea.uploadimagex.com
 0.0.0.0 yeabble.com
 0.0.0.0 yeah.net
-0.0.0.0 yebocasino.io
 0.0.0.0 yeccoblockchain.com
 0.0.0.0 yeelight.com
 0.0.0.0 yek1.bet
@@ -32197,11 +32663,14 @@
 0.0.0.0 yixui.com
 0.0.0.0 yjbow.top
 0.0.0.0 yjnvdng.net
+0.0.0.0 ylcy888.com
 0.0.0.0 ylunion.com
 0.0.0.0 ymapp.com
 0.0.0.0 ymcdn.cn
 0.0.0.0 ymp.io
 0.0.0.0 ymzk.shop
+0.0.0.0 ynilerineskisiym.com
+0.0.0.0 ynilerineskisiym.net
 0.0.0.0 ynngjm.com
 0.0.0.0 ynu.ac.kr
 0.0.0.0 yoadx.com
@@ -32214,12 +32683,10 @@
 0.0.0.0 yokatv.com
 0.0.0.0 yololook.com
 0.0.0.0 yomail.info
-0.0.0.0 yomsor.com
 0.0.0.0 yonataxi.at
 0.0.0.0 yongv.com
 0.0.0.0 yooli.com
 0.0.0.0 yoqceqmcqoosawsu.com
-0.0.0.0 yospen.com
 0.0.0.0 yotpo.com
 0.0.0.0 yottagames.com
 0.0.0.0 you-track.cloud
@@ -32231,6 +32698,7 @@
 0.0.0.0 youfumei.com
 0.0.0.0 yougov.com
 0.0.0.0 youku.com
+0.0.0.0 youlunhongkong.top
 0.0.0.0 youmsdbenefits.com
 0.0.0.0 youngcodelord.com
 0.0.0.0 younity.com
@@ -32250,6 +32718,7 @@
 0.0.0.0 yoursfind.com
 0.0.0.0 yoursurveynow.com
 0.0.0.0 yourtaxdepot.com
+0.0.0.0 yourwebs.app
 0.0.0.0 yourwoo.com
 0.0.0.0 yousee.com
 0.0.0.0 youshouldask.ai
@@ -32264,6 +32733,7 @@
 0.0.0.0 yrxtrk.com
 0.0.0.0 ysjwj.com
 0.0.0.0 ytemplate.com
+0.0.0.0 ytfls.xyz
 0.0.0.0 ytguowang.com
 0.0.0.0 ytsonline.net
 0.0.0.0 ytx-file.110route.cn
@@ -32271,6 +32741,7 @@
 0.0.0.0 yug-holod.ru
 0.0.0.0 yug8.com
 0.0.0.0 yugalpachori.in
+0.0.0.0 yugernaut.com
 0.0.0.0 yuhvgbzsa66biqeatbmdvfo5b5jjefcmz5t2vjuvco5qtdkshfpabyid.onion
 0.0.0.0 yukongold-casino.io
 0.0.0.0 yukongold.casino
@@ -32286,7 +32757,6 @@
 0.0.0.0 yxsnkq.com
 0.0.0.0 yxz.casino
 0.0.0.0 yy.com
-0.0.0.0 yygs999.com
 0.0.0.0 yyp17.com
 0.0.0.0 yyzbw.com
 0.0.0.0 yzfpdq.com
@@ -32338,6 +32808,7 @@
 0.0.0.0 zawodtyper.com
 0.0.0.0 zawodtyper.pl
 0.0.0.0 zaxacy.com
+0.0.0.0 zayro.lol
 0.0.0.0 zazymko.com
 0.0.0.0 zbebwk.ai
 0.0.0.0 zbs-casino.online
@@ -32347,6 +32818,7 @@
 0.0.0.0 zcasino.org
 0.0.0.0 zcdsp.com
 0.0.0.0 zcnet.net
+0.0.0.0 zco.mx
 0.0.0.0 zcve37mdx09.rest
 0.0.0.0 zd.lc
 0.0.0.0 zd22casino.com
@@ -32387,6 +32859,7 @@
 0.0.0.0 zentara-1.com
 0.0.0.0 zentexa.com
 0.0.0.0 zentury.io
+0.0.0.0 zenvo.lol
 0.0.0.0 zeofast.cn
 0.0.0.0 zephr.com
 0.0.0.0 zephyrhall.cfd
@@ -32483,6 +32956,7 @@
 0.0.0.0 zhantuzs.com
 0.0.0.0 zhanzhang.net
 0.0.0.0 zhaoshang8.com
+0.0.0.0 zhcnn.com
 0.0.0.0 zhengjian.org
 0.0.0.0 zhifabiao.com
 0.0.0.0 zhifenjie.com
@@ -32493,6 +32967,7 @@
 0.0.0.0 zhiong.net
 0.0.0.0 zhiyuanteam.com
 0.0.0.0 zhongchouyan.com
+0.0.0.0 zhqparlids.shop
 0.0.0.0 zhuichaguoji.org
 0.0.0.0 zhuifengzhe.com
 0.0.0.0 zhuifengzhe.top
@@ -32538,7 +33013,6 @@
 0.0.0.0 znctrack.net
 0.0.0.0 zo07ze.top
 0.0.0.0 zo66.com
-0.0.0.0 zobtep.com
 0.0.0.0 zodiac.casino
 0.0.0.0 zodiacbet.com
 0.0.0.0 zodiacbet100.com
@@ -32551,7 +33025,6 @@
 0.0.0.0 zohoinsights.com
 0.0.0.0 zohostratus.eu
 0.0.0.0 zolotoy.club
-0.0.0.0 zonaderegalos.click
 0.0.0.0 zone-telechargement.feedback
 0.0.0.0 zone-telechargement.poker
 0.0.0.0 zonecasinonow.com
@@ -32572,6 +33045,7 @@
 0.0.0.0 zotabetcasino.org
 0.0.0.0 zotabox.com
 0.0.0.0 zovera.com
+0.0.0.0 zovik.lol
 0.0.0.0 zoyrd.com
 0.0.0.0 zpartners.com
 0.0.0.0 zpjrt.cn
@@ -32579,6 +33053,7 @@
 0.0.0.0 zq88.casino
 0.0.0.0 zqwxw.com
 0.0.0.0 zrheblirsy.me
+0.0.0.0 zromborent.com
 0.0.0.0 zrs-wooding.com
 0.0.0.0 zrt.casino
 0.0.0.0 zscaleranalytics.net
@@ -32596,6 +33071,7 @@
 0.0.0.0 zuko.io
 0.0.0.0 zulacasino.com
 0.0.0.0 zumo.bet
+0.0.0.0 zunelp.vip
 0.0.0.0 zurl.kr
 0.0.0.0 zuspoftin.info
 0.0.0.0 zustellzentrumfurpakete5x.ink
@@ -32606,14 +33082,18 @@
 0.0.0.0 zwemmershop.nl
 0.0.0.0 zws.avvo.com
 0.0.0.0 zx6.casino
+0.0.0.0 zxedu.vip
 0.0.0.0 zxr.casino
+0.0.0.0 zxtxu5ytdonline.center
 0.0.0.0 zya.me
 0.0.0.0 zyexx.com
+0.0.0.0 zylokrantispdobe.org
 0.0.0.0 zymro.com
 0.0.0.0 zync-stream.com
 0.0.0.0 zynga.com
 0.0.0.0 zyngapoker.com
 0.0.0.0 zynimg.com
+0.0.0.0 zyravella.vip
 0.0.0.0 zyxscn.com
 0.0.0.0 zzbaowen.com
 0.0.0.0 zzkko.com

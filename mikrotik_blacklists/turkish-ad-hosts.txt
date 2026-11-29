@@ -76,7 +76,6 @@
 0.0.0.0 assosdiamond.revotas.com
 0.0.0.0 assospirlanta.revotas.com
 0.0.0.0 b.a11k.com
-0.0.0.0 b.pub.network
 0.0.0.0 b-cdn.cnnturk.com
 0.0.0.0 b-cdn.hurriyet.com.tr
 0.0.0.0 b-cdn.milliyet.com.tr

@@ -9,7 +9,6 @@
 0.0.0.0 167-148-195-171.sslip.io
 0.0.0.0 178-83-121-204.cprapid.com
 0.0.0.0 198-144-179-82-host.colocrossing.com
-0.0.0.0 198macros.org
 0.0.0.0 1pcsa.nu
 0.0.0.0 1rvrental.com
 0.0.0.0 2.57.122.176.nip.io
@@ -50,7 +49,7 @@
 0.0.0.0 andbake.cam
 0.0.0.0 andrewtreks.com
 0.0.0.0 angefundsu.sbs
-0.0.0.0 apapg.com
+0.0.0.0 aolgepacklng.com
 0.0.0.0 api-relay.cc
 0.0.0.0 api.recapcha.fun
 0.0.0.0 api.stellarcedar.live
@@ -72,7 +71,6 @@
 0.0.0.0 b.9-9-11.com
 0.0.0.0 b.clu-e.eu
 0.0.0.0 baainbw-vergabe.de
-0.0.0.0 bankruptcyrhodeisland.com
 0.0.0.0 bb2c6-42dfkea8-9fhh47-927aebce12d4.fasterflogging.cc
 0.0.0.0 beacon.ltdglobal.co.uk
 0.0.0.0 beinke-aufzuege.de
@@ -99,7 +97,6 @@
 0.0.0.0 caizom.eu.cc
 0.0.0.0 cakkaao.com
 0.0.0.0 campus-engine-neural-chorus.trycloudflare.com
-0.0.0.0 capricecapitalpartners.com
 0.0.0.0 caterprosoftware.com
 0.0.0.0 ccoffice.site
 0.0.0.0 cda.omsules.life
@@ -127,6 +124,8 @@
 0.0.0.0 circuits-partners-resolved-peas.trycloudflare.com
 0.0.0.0 cli.clipdghhs.top
 0.0.0.0 clod.lippasswer.top
+0.0.0.0 cloubflare.net
+0.0.0.0 cloubflare.top
 0.0.0.0 cloud-sharing.com
 0.0.0.0 cloudeliveryenterprise.com
 0.0.0.0 cloudsenterprise26.com
@@ -195,7 +194,6 @@
 0.0.0.0 daxogon.top
 0.0.0.0 dcfpp.com
 0.0.0.0 dd4c2c-12bc35233b71.reunionstream.cc
-0.0.0.0 deathboundcraft.com
 0.0.0.0 deffnelreports.bramblequarz.ru
 0.0.0.0 delii.icu
 0.0.0.0 delphiaonline.top
@@ -218,7 +216,7 @@
 0.0.0.0 dolphlinksan.online
 0.0.0.0 dolphsa.cloud
 0.0.0.0 donutclients.cc
-0.0.0.0 donutclientsmods.xyz
+0.0.0.0 donutclients.top
 0.0.0.0 donutsmpclients.store
 0.0.0.0 donutsmpdupe.com
 0.0.0.0 donutsmpdupes.lol
@@ -243,13 +241,12 @@
 0.0.0.0 elev.mcgrorys.top
 0.0.0.0 elitecheatsx.live
 0.0.0.0 elrianda.com
-0.0.0.0 elrneba.com
 0.0.0.0 emeraldstonegc.blog
 0.0.0.0 emphasis-friday-even-administrator.trycloudflare.com
+0.0.0.0 epsinf.com
 0.0.0.0 evacompltd.site
 0.0.0.0 evergabe-bund.de
 0.0.0.0 excelnt.ai
-0.0.0.0 exec-roblox.com
 0.0.0.0 executorhub.space
 0.0.0.0 expirience.icu
 0.0.0.0 ext.xweny.lol
@@ -259,7 +256,6 @@
 0.0.0.0 faceit.syncacc.pro
 0.0.0.0 fahrzeugvergabe.de
 0.0.0.0 fairsexsecutor.xyz
-0.0.0.0 familyaddons.org
 0.0.0.0 fastsetup.lol
 0.0.0.0 fastsrunners.com
 0.0.0.0 fat-tracking-josh-strongly.trycloudflare.com
@@ -278,7 +274,6 @@
 0.0.0.0 fiscalizarais.xyz
 0.0.0.0 fitbodnz.com
 0.0.0.0 fkjhsdfg478fdm.com
-0.0.0.0 floppaclient.org
 0.0.0.0 flycheats.xyz
 0.0.0.0 for-what-u-check-it-bro.lol
 0.0.0.0 forge-ridge.com
@@ -311,7 +306,6 @@
 0.0.0.0 get.ctivated.win
 0.0.0.0 get.sctivated.win
 0.0.0.0 ggi.dietondemand.com
-0.0.0.0 ghost-new-live.ink
 0.0.0.0 giafroge.biz
 0.0.0.0 github-software.su
 0.0.0.0 gitrm.cfd
@@ -344,16 +338,16 @@
 0.0.0.0 imap.usslimsounds.com
 0.0.0.0 immortales.fun
 0.0.0.0 implantdentistrytx.com
+0.0.0.0 injurylawsocal.com
 0.0.0.0 internetlouisiana.com
 0.0.0.0 internetmissouri.com
 0.0.0.0 ioknet.kehma.online
 0.0.0.0 iploglab.store
 0.0.0.0 itbakersfield.com
 0.0.0.0 iyn4ce9o.casero.store
+0.0.0.0 jagexlauncher.net
 0.0.0.0 java.omsules.life
 0.0.0.0 javb.omsules.life
-0.0.0.0 johnsonsvalves.cam
-0.0.0.0 jointaxel.online
 0.0.0.0 jokely.icu
 0.0.0.0 jswen.com
 0.0.0.0 k3p8wz1n.bvcbx.store
@@ -388,6 +382,7 @@
 0.0.0.0 manita.lol
 0.0.0.0 manmenduster.online
 0.0.0.0 massgravel.dev
+0.0.0.0 massgravel.net
 0.0.0.0 maxxlavalink.cyou
 0.0.0.0 melonandworld.top
 0.0.0.0 metabolism-effectively-logo-chrome.trycloudflare.com
@@ -403,22 +398,17 @@
 0.0.0.0 nd.tdpqnf.com
 0.0.0.0 ndigitals.in
 0.0.0.0 nebula-client.com
-0.0.0.0 nebula-client.org
 0.0.0.0 netlfjs.shop
 0.0.0.0 new.omsules.life
 0.0.0.0 nfadealer.top
 0.0.0.0 nfshgu.top
-0.0.0.0 niggersmp.net
 0.0.0.0 nn.mcgrorys.top
-0.0.0.0 nordertextil.de
 0.0.0.0 nordmann-automobilgruppe.de
-0.0.0.0 nota-fical-online.lat
 0.0.0.0 noxxclient.org
 0.0.0.0 npnl34ww.xyz
 0.0.0.0 nsci.space
 0.0.0.0 nw.almfwb.com
 0.0.0.0 oct.kantales.life
-0.0.0.0 odinmod.org
 0.0.0.0 ohhhhhmoney.com
 0.0.0.0 ohwcadvisor.com
 0.0.0.0 oj44472.com
@@ -468,7 +458,6 @@
 0.0.0.0 qsx.renwr.life
 0.0.0.0 questionnaire-buzz-row-trainer.trycloudflare.com
 0.0.0.0 quietsurfwi.help
-0.0.0.0 qwfwhg4.lol
 0.0.0.0 qxb.renwr.life
 0.0.0.0 rabbids.cc
 0.0.0.0 rabbitfuns.su
@@ -487,13 +476,11 @@
 0.0.0.0 robloxscript.top
 0.0.0.0 roptik.com
 0.0.0.0 rup.ksoftir.cc
-0.0.0.0 ruthaiv.com
 0.0.0.0 ryzhe.com
 0.0.0.0 safe-pdf-viewer.lat
 0.0.0.0 sail.autolabsouthgate.com
-0.0.0.0 sandiegomobiletire.com
+0.0.0.0 santaclaracountyproperties.com
 0.0.0.0 save.nosehhankjh.top
-0.0.0.0 sayosay.cc
 0.0.0.0 sc.c1s.su
 0.0.0.0 screen.lixiiimunchiihamzzz.live
 0.0.0.0 scribblebubblebibi.top
@@ -505,7 +492,6 @@
 0.0.0.0 severidades.cfd
 0.0.0.0 sevt.mcgrorys.top
 0.0.0.0 sex.gemlogin.space
-0.0.0.0 sigmaclient.org
 0.0.0.0 signaturenib.rest
 0.0.0.0 simplecheck.online
 0.0.0.0 simpludelicios.md
@@ -544,7 +530,6 @@
 0.0.0.0 support.connectuser.store
 0.0.0.0 surround-tough-method-zinc.trycloudflare.com
 0.0.0.0 survivomatic.com
-0.0.0.0 swatting.wiki
 0.0.0.0 sx.mcgrorys.top
 0.0.0.0 systhub.top
 0.0.0.0 t-trustresnew.com
@@ -552,7 +537,6 @@
 0.0.0.0 teleabonent.ru
 0.0.0.0 telpak.icu
 0.0.0.0 tetris-supdate.xyz
-0.0.0.0 therapygeorgia.com
 0.0.0.0 tokidsa.com
 0.0.0.0 tom2.mitechsystems.net
 0.0.0.0 tool.nffnj.workers.dev
@@ -565,7 +549,6 @@
 0.0.0.0 true-soft.su
 0.0.0.0 trustchecknes.com
 0.0.0.0 truswallet.foundation
-0.0.0.0 tryclix.com
 0.0.0.0 tttkkkssww.com
 0.0.0.0 tuiskr.com
 0.0.0.0 tvel.mcgrorys.top
