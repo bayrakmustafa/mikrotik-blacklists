@@ -10,6 +10,7 @@
 0.0.0.0 ad.emlakeki.com
 0.0.0.0 ad.logro.com.tr
 0.0.0.0 ad.mygamesol.com
+0.0.0.0 ad.reklam.xyz
 0.0.0.0 ad.reklamnative.com
 0.0.0.0 ad.sigortagundem.biz
 0.0.0.0 ad.webservis.gen.tr
@@ -48,6 +49,7 @@
 0.0.0.0 ads.videonap.com
 0.0.0.0 ads.wordego.com
 0.0.0.0 ads.yenimedya.net
+0.0.0.0 ads.zamunda.net
 0.0.0.0 adsbetkoy.com
 0.0.0.0 adserver.adklik.com.tr
 0.0.0.0 adserver.advrstcdn.com
@@ -60,6 +62,7 @@
 0.0.0.0 advs2sonline.goforandroid.com
 0.0.0.0 adx.ligadx.com
 0.0.0.0 ae.dmxleo.com
+0.0.0.0 aff2.gittigidiyor.com
 0.0.0.0 affiliates.babylon.com
 0.0.0.0 affiliates.scorbet12.com
 0.0.0.0 aj2373.online
@@ -69,13 +72,13 @@
 0.0.0.0 analytics.cervellio.com
 0.0.0.0 analytics.olay.com.tr
 0.0.0.0 api.adintext.net
+0.0.0.0 api.data.ciceksepeti.com
 0.0.0.0 api.opencandy.com
 0.0.0.0 api.recommendedsw.com
 0.0.0.0 api.rubic.com.tr
 0.0.0.0 appengage-video.sponsorpay.com
 0.0.0.0 asdqweq.com
 0.0.0.0 avlsh.visilabs.net
-0.0.0.0 axbet20.com
 0.0.0.0 axbetb.com
 0.0.0.0 axbetb2.com
 0.0.0.0 ayandns.com
@@ -92,6 +95,7 @@
 0.0.0.0 betendads.com
 0.0.0.0 betzeplinreklam.com
 0.0.0.0 binaryad.com
+0.0.0.0 block.s2block.com
 0.0.0.0 bornobid.com
 0.0.0.0 buzzreklam.com
 0.0.0.0 cdn-highwinds.unityads.unity3d.com
@@ -130,6 +134,7 @@
 0.0.0.0 cpatrendreklam.com
 0.0.0.0 dmcdn.yieldbird.com
 0.0.0.0 downads.com
+0.0.0.0 dskfv.de
 0.0.0.0 dygassets.dygdigital.com
 0.0.0.0 edgead.woomedya.com
 0.0.0.0 eotech-yoqblou5gqrdrn.netdna-ssl.com
@@ -175,6 +180,7 @@
 0.0.0.0 kralseo.info
 0.0.0.0 krmwbimfpndwui.top
 0.0.0.0 launchingonsetwhirlwind.com
+0.0.0.0 lightning.boomerangtv.com.tr
 0.0.0.0 log.clarity.ms
 0.0.0.0 log.newsbreak.com.tr
 0.0.0.0 logger-01.vty.dailymotion.com
@@ -237,12 +243,15 @@
 0.0.0.0 ref.gitadres.com
 0.0.0.0 regadsgx.com
 0.0.0.0 rek.hepaffiliates.com
+0.0.0.0 rek2.tascatlasa.com
+0.0.0.0 reklam.bahisanaliz.com
 0.0.0.0 reklam.vogel.com.tr
 0.0.0.0 reklambanner.net
 0.0.0.0 reklamcdn.com
 0.0.0.0 reklamfit.com
 0.0.0.0 reklamint.com
 0.0.0.0 reklamooz.com
+0.0.0.0 reklampazar.com
 0.0.0.0 reklamsoft.com
 0.0.0.0 rotabetaffiliates.com
 0.0.0.0 rp.yefeneri2.com
@@ -254,6 +263,7 @@
 0.0.0.0 s.adklik.com.tr
 0.0.0.0 sadecereklam.net
 0.0.0.0 sam.setimedia.com
+0.0.0.0 sanalytics.boomerangtv.com.tr
 0.0.0.0 savoybettingcustomer.com
 0.0.0.0 sdk.privacy-center.org
 0.0.0.0 searchanalytics.turkcell.com.tr
@@ -272,6 +282,7 @@
 0.0.0.0 stairtuy.com
 0.0.0.0 stage-api-rotorfon.go.dogt.xyz
 0.0.0.0 static-ads.akamaized.net
+0.0.0.0 static.everyplay.com
 0.0.0.0 stats.acunn.com
 0.0.0.0 stats.posta.com.tr
 0.0.0.0 stats.yenicaggazetesi.com.tr
@@ -302,7 +313,6 @@
 0.0.0.0 uzreklam.com
 0.0.0.0 v.jwpcdn.com
 0.0.0.0 vdaffiliates.com
-0.0.0.0 veracdn.xyz
 0.0.0.0 videogenetic.com
 0.0.0.0 videoustu.com
 0.0.0.0 viralvideos.pw
@@ -317,12 +327,13 @@
 0.0.0.0 xyztanitim.com
 0.0.0.0 ycreklam.com
 0.0.0.0 yebadu.com
+0.0.0.0 yedimedia.net
 0.0.0.0 yes999.cf
 0.0.0.0 yes999.ga
 0.0.0.0 yes999.gq
 0.0.0.0 yes999.ml
 0.0.0.0 yes999.tk
 0.0.0.0 yfzbn.com
+0.0.0.0 yoursitestatstube.ru
 0.0.0.0 youtube.2cnt.net
-0.0.0.0 youtubex.top
 0.0.0.0 zafrc.5780.site

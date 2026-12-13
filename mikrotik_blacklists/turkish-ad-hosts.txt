@@ -182,6 +182,7 @@
 0.0.0.0 ductquest.com
 0.0.0.0 eb42afa9716f.cdn4.forter.com
 0.0.0.0 ebncbasvuru.com
+0.0.0.0 edge.fullstory.com
 0.0.0.0 edge-sentry-box.otelz.com
 0.0.0.0 eezegrip.net
 0.0.0.0 egitimhanekurumum.net
@@ -212,7 +213,6 @@
 0.0.0.0 glochatuji.com
 0.0.0.0 go.goaserv.com
 0.0.0.0 googlereklamsayfalari.com
-0.0.0.0 greekroo.xyz
 0.0.0.0 guldurenreklam.com
 0.0.0.0 hepsiburada01.wt-eu02.net
 0.0.0.0 hls.ekremimamoglu.click
@@ -360,6 +360,7 @@
 0.0.0.0 reklamonline.site
 0.0.0.0 reklamonlines.site
 0.0.0.0 reklamseverinsanlar.net
+0.0.0.0 resalag.com
 0.0.0.0 resolver.msg.xiaomi.net
 0.0.0.0 rest.segmentify.com
 0.0.0.0 ri.eightvowrinkle.com
@@ -436,7 +437,6 @@
 0.0.0.0 sync.richaudience.com
 0.0.0.0 syndication.magsrv.com
 0.0.0.0 t8.prnx.net
-0.0.0.0 tacticschangebabysitting.com
 0.0.0.0 tag.clearbitscripts.com
 0.0.0.0 tag.oko.net
 0.0.0.0 tags.qortex.ai
