@@ -87,6 +87,7 @@
 0.0.0.0 bam-cell.nr-data.net
 0.0.0.0 bande2az.com
 0.0.0.0 bbc.gscontxt.net
+0.0.0.0 besmeargleor.com
 0.0.0.0 bireysel-reklam-sayfamiz.tk
 0.0.0.0 bitcireklam.com
 0.0.0.0 bncsdestekgiristr.com
@@ -164,6 +165,7 @@
 0.0.0.0 cr.frontend.weborama.fr
 0.0.0.0 csm.nl3.eu.criteo.net
 0.0.0.0 cumhuriyet.rtb.pixad.com.tr
+0.0.0.0 d3c.life
 0.0.0.0 d692b70a4e.a6dc99d1a8.com
 0.0.0.0 d899faa8b1.79b1c4498b.com
 0.0.0.0 da37c08c29.36b7ca5028.com
@@ -209,6 +211,7 @@
 0.0.0.0 gamescdnfor.com
 0.0.0.0 geo.ads.audio.thisisdax.com
 0.0.0.0 gercekkampanyareklami.com
+0.0.0.0 ghb.spotim.market
 0.0.0.0 gk.achatecogida.com
 0.0.0.0 glochatuji.com
 0.0.0.0 go.goaserv.com
@@ -295,6 +298,7 @@
 0.0.0.0 nquw.adj.st
 0.0.0.0 ntm.netmera-web.com
 0.0.0.0 o.gez.io
+0.0.0.0 oaphoace.net
 0.0.0.0 oglenreklamiiaa.net
 0.0.0.0 oglenreklamiixs.net
 0.0.0.0 oglenvaktireklamms.net
@@ -321,6 +325,7 @@
 0.0.0.0 platform-onlinereklam-vakif-com.tk
 0.0.0.0 playbuzzltd-d.openx.net
 0.0.0.0 player.apester.com
+0.0.0.0 player.spotim.market
 0.0.0.0 pnpjceawvmeu.cdnvideo3.com
 0.0.0.0 polat-geldi-reklam-basvurusu-com.ml
 0.0.0.0 pornhdr.cf
@@ -338,6 +343,7 @@
 0.0.0.0 px.arcspire.io
 0.0.0.0 px-conf.perimeterx.net
 0.0.0.0 r.admob.com
+0.0.0.0 rauvoaty.net
 0.0.0.0 redis-end.tfla.xyz
 0.0.0.0 reklam-bimcell.tk
 0.0.0.0 reklam-finansman-mortgage-danismanlik.blogspot.com.tr
@@ -364,8 +370,10 @@
 0.0.0.0 resolver.msg.xiaomi.net
 0.0.0.0 rest.segmentify.com
 0.0.0.0 ri.eightvowrinkle.com
+0.0.0.0 rndskittytor.com
 0.0.0.0 rosenberg.appmetrica.yandex.net
 0.0.0.0 router.miwifi.com
+0.0.0.0 rpdn.relateddigital.com
 0.0.0.0 rr3s4p9hfoptgmhna.ay.delivery
 0.0.0.0 rt.visilabs.net
 0.0.0.0 rtb.programattik.com
@@ -389,6 +397,7 @@
 0.0.0.0 sbhreklamvakti.net
 0.0.0.0 scripts.cleverwebserver.com
 0.0.0.0 scripts.pubnation.com
+0.0.0.0 sdk.conscent.in
 0.0.0.0 sdk.iad-05.braze.com
 0.0.0.0 sdkapi.dsp-api.moloco.com
 0.0.0.0 sdki.truepush.com
@@ -426,12 +435,14 @@
 0.0.0.0 statics.olx.com.tr
 0.0.0.0 stats.hprofits.com
 0.0.0.0 stats.vlitag.com
+0.0.0.0 stootsou.net
 0.0.0.0 storage.multstorage.com
 0.0.0.0 strmrdrfrokd.site
 0.0.0.0 stun.fpapi.io
 0.0.0.0 stun.voiparound.com
 0.0.0.0 subesiz-vakifonlinbasvuru.chickenkiller.com
 0.0.0.0 sw.wpu.sh
+0.0.0.0 sync.1dmp.io
 0.0.0.0 sync.bumlam.com
 0.0.0.0 sync.dmp.otm-r.com
 0.0.0.0 sync.richaudience.com
@@ -460,6 +471,7 @@
 0.0.0.0 trreklamlarcom.xyz
 0.0.0.0 ts.cvastico.com
 0.0.0.0 tubestatic.usco1621-b.com
+0.0.0.0 twinrdsyte.com
 0.0.0.0 twitterhalkreklam.com
 0.0.0.0 tx.n11.com
 0.0.0.0 u1102.com
@@ -478,6 +490,7 @@
 0.0.0.0 use1.fptls2.com
 0.0.0.0 utoken.umeng.com
 0.0.0.0 v.vidghjlgkuyfk.site
+0.0.0.0 vaikijie.net
 0.0.0.0 vakif-onllline-reklam-platform.cf
 0.0.0.0 vakifbank-onlinegiris-reklam-web.tk
 0.0.0.0 vakifbank-onlinegiriss-reklam-web.tk
@@ -498,7 +511,9 @@
 0.0.0.0 widgets.jobbio.com
 0.0.0.0 widgets.pinterest.com
 0.0.0.0 wikihow-com.videoplayerhub.com
+0.0.0.0 wps.relateddigital.com
 0.0.0.0 write.trackonomics.net
+0.0.0.0 ww1.image.us
 0.0.0.0 ww38.main.termux-mirror.ml
 0.0.0.0 ww5.w3xs.com
 0.0.0.0 x.blueduckredapple.com
@@ -510,4 +525,5 @@
 0.0.0.0 yandex-dmp-sync.rutarget.ru
 0.0.0.0 yandex-sync.rutarget.ru
 0.0.0.0 youtube.cleverads.vn
+0.0.0.0 zeekaihu.net
 0.0.0.0 zpbpenn.com

@@ -10,7 +10,6 @@
 0.0.0.0 ad.emlakeki.com
 0.0.0.0 ad.logro.com.tr
 0.0.0.0 ad.mygamesol.com
-0.0.0.0 ad.reklam.xyz
 0.0.0.0 ad.reklamnative.com
 0.0.0.0 ad.sigortagundem.biz
 0.0.0.0 ad.webservis.gen.tr
@@ -23,8 +22,6 @@
 0.0.0.0 adbreak.ubeei.com
 0.0.0.0 adbuzz.com.tr
 0.0.0.0 adgain-publisher.com
-0.0.0.0 adimage.media
-0.0.0.0 admax.com.tr
 0.0.0.0 admdspc.com
 0.0.0.0 admitlead.ru
 0.0.0.0 adnet.com.tr
@@ -49,7 +46,6 @@
 0.0.0.0 ads.videonap.com
 0.0.0.0 ads.wordego.com
 0.0.0.0 ads.yenimedya.net
-0.0.0.0 ads.zamunda.net
 0.0.0.0 adsbetkoy.com
 0.0.0.0 adserver.adklik.com.tr
 0.0.0.0 adserver.advrstcdn.com
@@ -58,6 +54,7 @@
 0.0.0.0 adshare3.freedocast.com
 0.0.0.0 adsonflags.com
 0.0.0.0 adsupp.network
+0.0.0.0 adv.letitbit.net
 0.0.0.0 advonline.goforandroid.com
 0.0.0.0 advs2sonline.goforandroid.com
 0.0.0.0 adx.ligadx.com
@@ -161,13 +158,16 @@
 0.0.0.0 hizlipop.com
 0.0.0.0 howmanyview.com
 0.0.0.0 hyprshr.com
+0.0.0.0 ilividnewtab.com
 0.0.0.0 img.adnet.com.tr
 0.0.0.0 indirads.work
 0.0.0.0 indirdirek.org
 0.0.0.0 ingest.sentry.io
 0.0.0.0 inrool.com
 0.0.0.0 installadpro.com
+0.0.0.0 installads.org
 0.0.0.0 installads2.com
+0.0.0.0 installer.filebulldog.com
 0.0.0.0 iosexy.com
 0.0.0.0 ipcheck.tmgrup.com.tr
 0.0.0.0 istat.nktcdn.com
@@ -229,6 +229,8 @@
 0.0.0.0 pebed.dm.gg
 0.0.0.0 personaclick.com
 0.0.0.0 phorm.com.tr
+0.0.0.0 piaads.com
+0.0.0.0 pre.footprintpredict.com
 0.0.0.0 prebid.a-mo.net
 0.0.0.0 ptreklam.com
 0.0.0.0 ptreklam.com.tr
@@ -269,6 +271,7 @@
 0.0.0.0 searchanalytics.turkcell.com.tr
 0.0.0.0 serve-sys.com
 0.0.0.0 slhgfdsir.com
+0.0.0.0 smaclick.com
 0.0.0.0 smrtbnr.club
 0.0.0.0 smrtbnr.com
 0.0.0.0 smrtbnr.info
@@ -278,6 +281,7 @@
 0.0.0.0 smrtbnr.top
 0.0.0.0 smrtbnr.xyz
 0.0.0.0 smrtcdn.club
+0.0.0.0 sohbetpaneli.xyz
 0.0.0.0 spaceshipads.com
 0.0.0.0 stairtuy.com
 0.0.0.0 stage-api-rotorfon.go.dogt.xyz

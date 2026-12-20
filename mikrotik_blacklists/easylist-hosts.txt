@@ -1,5 +1,5 @@
 # Easylist, parsed and mirrored by https://firebog.net
-# Updated 24OCT26 from https://easylist.to/easylist/easylist.txt
+# Updated 19DEC26 from https://easylist.to/easylist/easylist.txt
 
 # This is sourced from an "adblock" style list which is flat-out NOT designed to work with DNS sinkholes
 # There WILL be mistakes with how this is parsed, due to how domain names are extracted and exceptions handled
@@ -7,68 +7,74 @@
 
 # If your issue IS STILL PRESENT when using uBlock/ABP/etc, you should request a correction at https://github.com/easylist/easylist#list-issues
 
+0.0.0.0 4strokemedia.com
+0.0.0.0 a.bids.ws
 0.0.0.0 ad.moe.video
 0.0.0.0 alitems.com
 0.0.0.0 a.omappapi.com
+0.0.0.0 apresemboss.click
 0.0.0.0 asg.prettytube.net
-0.0.0.0 badgertulip.com
-0.0.0.0 bellicuneal.qpon
-0.0.0.0 bonnilyfurnish.qpon
+0.0.0.0 a.smartfloralab.com
+0.0.0.0 bgtwknxqlpp.com
 0.0.0.0 buyeasy.by
+0.0.0.0 cachoumuckily.rest
 0.0.0.0 cdn.nuqwe.com
+0.0.0.0 cdn.tds.bid
 0.0.0.0 cdn.thrad.ai
 0.0.0.0 cdn.viowrel.com
-0.0.0.0 cntsmkfxhorvt.site
+0.0.0.0 clmwwmzceoswb.website
 0.0.0.0 cpm.appocean.media
-0.0.0.0 cpufcccvnbyvo.website
-0.0.0.0 djhanucviqf.com
+0.0.0.0 cykifekaponufu.com
+0.0.0.0 dismitflux.com
+0.0.0.0 ecpjknx5ukywjt89y4zhv.cfd
 0.0.0.0 engine.eroge.com
-0.0.0.0 engsinseeovaria.cfd
-0.0.0.0 epswiopwxylwi.site
 0.0.0.0 f5w.prettytube.net
 0.0.0.0 fl.corniercuffed.qpon
 0.0.0.0 gamingadlt.comdocument
+0.0.0.0 glozesyuanlamda.cyou
 0.0.0.0 go.bloxplay.com
-0.0.0.0 hogubqiagoail.space
-0.0.0.0 htaptaidjcase.online
-0.0.0.0 iikkhsvwsiobw.space
-0.0.0.0 ijryyfexcfknw.online
+0.0.0.0 heuchszelkovareships.cfd
 0.0.0.0 imasdk.googleapis.com
-0.0.0.0 iqjgwbkeqkpix.online
-0.0.0.0 jmbxsgugxfied.space
-0.0.0.0 kirkifyfoam.qpon
-0.0.0.0 kwmtfcylgivln.space
+0.0.0.0 instruments.tds.bid
+0.0.0.0 isomeryfainly.rest
+0.0.0.0 j.bids.ws
+0.0.0.0 juraragrabens.cfd
+0.0.0.0 klimkzuhp38rccme9h9we.rest
 0.0.0.0 link.link.ru
 0.0.0.0 loadercdn.com
-0.0.0.0 lowwoodtanner.cfd
+0.0.0.0 mogueyplinker.rest
 0.0.0.0 monetag.com
 0.0.0.0 mweb-hb.presage.io
+0.0.0.0 niwugewicyzire.com
+0.0.0.0 openrtb.tds.bid
+0.0.0.0 perukekeeks.com
+0.0.0.0 phidiacpodetia.com
 0.0.0.0 pips.taboola.com
 0.0.0.0 pirogad.tophosting101.com
 0.0.0.0 prebid.cwi.re
 0.0.0.0 proto2ad.durasite.net
-0.0.0.0 qrnjezhqzokqz.website
-0.0.0.0 qwtrmnaewnctq.space
+0.0.0.0 quintarbustian.cyou
 0.0.0.0 record.betzillopartners.com
 0.0.0.0 record.thepokiespartners.com
 0.0.0.0 retailmedia-static.criteo.com
-0.0.0.0 robinggnathic.cfd
-0.0.0.0 rpgghmnptqhhi.online
+0.0.0.0 riyalsoboists.cyou
+0.0.0.0 rtlruevcebmkzb.com
+0.0.0.0 rxtmacovshgri.online
 0.0.0.0 s.dsabva.com
 0.0.0.0 s.dsnucs.com
+0.0.0.0 squirrels.getsquirrel.co
 0.0.0.0 srv.tunefindforfans.com
 0.0.0.0 sync.gsyndication.com
+0.0.0.0 tajesjupes.rest
 0.0.0.0 targeting.vdo.ai
-0.0.0.0 temptedpitta.cfd
-0.0.0.0 tritonaneling.qpon
-0.0.0.0 unedgedshank.com
+0.0.0.0 tmkvimjxvhmnv.com
+0.0.0.0 tomuaalso.com
+0.0.0.0 tracksunrise.com
+0.0.0.0 tuzysafefejydi.com
 0.0.0.0 unpin.hothomefuck.com
-0.0.0.0 vfcakwrxiaaws.site
 0.0.0.0 vi1.prettytube.net
 0.0.0.0 videoplaza.tv
-0.0.0.0 vwsuoczefptjr.website
-0.0.0.0 wangunszeguha.qpon
-0.0.0.0 wareggasehyo.cfd
+0.0.0.0 wintersfluxivesalify.cyou
 0.0.0.0 wpnrtnmrewunrtok.xyz
-0.0.0.0 xdcxjbptkyzol.space
-0.0.0.0 zowjwdmzntmyn.online
+0.0.0.0 ytsvoulejpurn.space
+0.0.0.0 zfqqozlikqwdd.online
