@@ -22,6 +22,7 @@
 0.0.0.0 adbreak.ubeei.com
 0.0.0.0 adbuzz.com.tr
 0.0.0.0 adgain-publisher.com
+0.0.0.0 adimage.media
 0.0.0.0 admdspc.com
 0.0.0.0 admitlead.ru
 0.0.0.0 adnet.com.tr
@@ -64,6 +65,7 @@
 0.0.0.0 affiliates.scorbet12.com
 0.0.0.0 aj2373.online
 0.0.0.0 ajansblue.net
+0.0.0.0 amplifinder.biz
 0.0.0.0 analytic.piri.net
 0.0.0.0 analytic.turkiyefinans.com.tr
 0.0.0.0 analytics.cervellio.com
@@ -98,6 +100,7 @@
 0.0.0.0 cdn-highwinds.unityads.unity3d.com
 0.0.0.0 cdn.adhouse.pro
 0.0.0.0 cdn.bispd.com
+0.0.0.0 cdn.bisrv.com
 0.0.0.0 cdn.cdndp.com
 0.0.0.0 cdn.dpdownload.com
 0.0.0.0 cdn.file2desktop.com
@@ -125,7 +128,6 @@
 0.0.0.0 cntadvertising.com
 0.0.0.0 code.createjs.com
 0.0.0.0 code.jivosite.com
-0.0.0.0 collect-test.arabam.com
 0.0.0.0 cookiebar.eticaret.com
 0.0.0.0 cookiepro.com
 0.0.0.0 cpatrendreklam.com
@@ -317,6 +319,7 @@
 0.0.0.0 uzreklam.com
 0.0.0.0 v.jwpcdn.com
 0.0.0.0 vdaffiliates.com
+0.0.0.0 veracdn.xyz
 0.0.0.0 videogenetic.com
 0.0.0.0 videoustu.com
 0.0.0.0 viralvideos.pw
@@ -340,4 +343,5 @@
 0.0.0.0 yfzbn.com
 0.0.0.0 yoursitestatstube.ru
 0.0.0.0 youtube.2cnt.net
+0.0.0.0 yx-ads6.com
 0.0.0.0 zafrc.5780.site

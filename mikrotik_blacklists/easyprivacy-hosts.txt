@@ -1,5 +1,5 @@
 # Easyprivacy, parsed and mirrored by https://firebog.net
-# Updated 19DEC26 from https://easylist.to/easylist/easyprivacy.txt
+# Updated 25DEC26 from https://easylist.to/easylist/easyprivacy.txt
 
 # This is sourced from an "adblock" style list which is flat-out NOT designed to work with DNS sinkholes
 # There WILL be mistakes with how this is parsed, due to how domain names are extracted and exceptions handled
@@ -2867,6 +2867,7 @@
 0.0.0.0 analytics.traderlink.com
 0.0.0.0 analytics.trust.page
 0.0.0.0 analytics.uxmetrics.com
+0.0.0.0 analytics-v2.eip.telegraph.co.uk
 0.0.0.0 analytics.vanilla-project.guide
 0.0.0.0 analytics.vdo.ai
 0.0.0.0 analytics.vgtimes.com
@@ -8586,6 +8587,7 @@
 0.0.0.0 log.rhythmtowers.com
 0.0.0.0 logs.adplay.ru
 0.0.0.0 logs.game.qq.com
+0.0.0.0 log.shortbread.analytics.console.aws.a2z.com
 0.0.0.0 logs.kaya.delfi.ee
 0.0.0.0 logs.naukri.com
 0.0.0.0 logstash-3.radio-canada.ca
@@ -9361,6 +9363,7 @@
 0.0.0.0 metrics.t-mobilemoney.com
 0.0.0.0 metrics.toolbox.inter-ikea.com
 0.0.0.0 metrics.tp.edu.sg
+0.0.0.0 metrics.tresorit.com
 0.0.0.0 metrics.uhc.com
 0.0.0.0 metrics.usopen.org
 0.0.0.0 metrics.vademecum.es
@@ -10332,7 +10335,6 @@
 0.0.0.0 pxlstat.com
 0.0.0.0 px.pandora.com
 0.0.0.0 pxsg.pandora.com
-0.0.0.0 px.srvcs.tumblr.com
 0.0.0.0 px.tds.bid
 0.0.0.0 pydnsv.ejobs.ro
 0.0.0.0 pyrexar.actonservice.com
@@ -12048,6 +12050,7 @@
 0.0.0.0 statsmp2.emol.com
 0.0.0.0 stats.musicuniverse.education
 0.0.0.0 stats.myherocard.com
+0.0.0.0 stats.myibtimes.com
 0.0.0.0 stats.nddmed.com
 0.0.0.0 stats.newsweek.com
 0.0.0.0 stats.nhk.or.jp
@@ -12654,6 +12657,7 @@
 0.0.0.0 tongji.techweb.com.cn
 0.0.0.0 tongji.xinmin.cn
 0.0.0.0 tongkhohangnhat.abphotos.link
+0.0.0.0 tools.shortbread.analytics.console.aws.a2z.com
 0.0.0.0 toonboom.actonservice.com
 0.0.0.0 toonboomanimation.actonservice.com
 0.0.0.0 top3.inhaabit.com

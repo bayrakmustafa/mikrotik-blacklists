@@ -181,7 +181,6 @@
 0.0.0.0 dm.hybrid.ai
 0.0.0.0 dmg.digitaltarget.ru
 0.0.0.0 dp2.33across.com
-0.0.0.0 ductquest.com
 0.0.0.0 eb42afa9716f.cdn4.forter.com
 0.0.0.0 ebncbasvuru.com
 0.0.0.0 edge.fullstory.com
@@ -208,10 +207,8 @@
 0.0.0.0 fri4esianewheywr90itrage.com
 0.0.0.0 futureplc-com.videoplayerhub.com
 0.0.0.0 game.starswalker.site
-0.0.0.0 gamescdnfor.com
 0.0.0.0 geo.ads.audio.thisisdax.com
 0.0.0.0 gercekkampanyareklami.com
-0.0.0.0 ghb.spotim.market
 0.0.0.0 gk.achatecogida.com
 0.0.0.0 glochatuji.com
 0.0.0.0 go.goaserv.com
@@ -298,7 +295,6 @@
 0.0.0.0 nquw.adj.st
 0.0.0.0 ntm.netmera-web.com
 0.0.0.0 o.gez.io
-0.0.0.0 oaphoace.net
 0.0.0.0 oglenreklamiiaa.net
 0.0.0.0 oglenreklamiixs.net
 0.0.0.0 oglenvaktireklamms.net
@@ -325,7 +321,6 @@
 0.0.0.0 platform-onlinereklam-vakif-com.tk
 0.0.0.0 playbuzzltd-d.openx.net
 0.0.0.0 player.apester.com
-0.0.0.0 player.spotim.market
 0.0.0.0 pnpjceawvmeu.cdnvideo3.com
 0.0.0.0 polat-geldi-reklam-basvurusu-com.ml
 0.0.0.0 pornhdr.cf
@@ -370,7 +365,6 @@
 0.0.0.0 resolver.msg.xiaomi.net
 0.0.0.0 rest.segmentify.com
 0.0.0.0 ri.eightvowrinkle.com
-0.0.0.0 rndskittytor.com
 0.0.0.0 rosenberg.appmetrica.yandex.net
 0.0.0.0 router.miwifi.com
 0.0.0.0 rpdn.relateddigital.com
@@ -451,7 +445,6 @@
 0.0.0.0 tag.clearbitscripts.com
 0.0.0.0 tag.oko.net
 0.0.0.0 tags.qortex.ai
-0.0.0.0 taxismaned.top
 0.0.0.0 terms.internet.apps.samsung.com
 0.0.0.0 tg1.playstream.media
 0.0.0.0 the.gatekeeperconsent.com
@@ -486,11 +479,9 @@
 0.0.0.0 unsubscribe.prod.leanplum.com
 0.0.0.0 up.clickiocdn.com
 0.0.0.0 urbandictionary-com.videoplayerhub.com
-0.0.0.0 us-west1.cdngcloud.com
 0.0.0.0 use1.fptls2.com
 0.0.0.0 utoken.umeng.com
 0.0.0.0 v.vidghjlgkuyfk.site
-0.0.0.0 vaikijie.net
 0.0.0.0 vakif-onllline-reklam-platform.cf
 0.0.0.0 vakifbank-onlinegiris-reklam-web.tk
 0.0.0.0 vakifbank-onlinegiriss-reklam-web.tk
@@ -506,7 +497,6 @@
 0.0.0.0 vue.comm100.com
 0.0.0.0 watchnewpics.space
 0.0.0.0 web-sdk.smartlook.com
-0.0.0.0 whulsaux.com
 0.0.0.0 widgets.engageya.com
 0.0.0.0 widgets.jobbio.com
 0.0.0.0 widgets.pinterest.com
